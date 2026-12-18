@@ -1,0 +1,189 @@
+<div class="tmcat-kafe">
+<style>
+.tmcat-kafe{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-kafe h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-kafe h2:first-of-type{margin-top:8px;}
+.tmcat-kafe h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-kafe p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-kafe p strong,.tmcat-kafe li strong{color:var(--tm-dark);}
+.tmcat-kafe a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-kafe a:hover{text-decoration:underline;}
+.tmcat-kafe ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-kafe ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-kafe .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-kafe .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-kafe .tm-tldr p:last-child{margin:0;}
+.tmcat-kafe .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-kafe .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-kafe .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-kafe .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-kafe table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-kafe table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-kafe table.tm-table tr{display:table-row!important;}
+.tmcat-kafe table.tm-table th,.tmcat-kafe table.tm-table td{display:table-cell!important;}
+.tmcat-kafe table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-kafe table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-kafe table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-kafe table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-kafe table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-kafe .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-kafe .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-kafe .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-kafe .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-kafe .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-kafe .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-kafe .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-kafe .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-kafe .tm-arielli p:last-child{margin:0;}
+.tmcat-kafe .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-kafe .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-kafe .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-kafe .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-kafe .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-kafe .tm-faq-item p{margin:0;}
+.tmcat-kafe .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-kafe .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-kafe .tm-footer p:last-child{margin:0;}
+.tmcat-kafe .tm-footer strong{color:#fff;}
+.tmcat-kafe .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-kafe h2{font-size:20px;margin-top:32px;}
+.tmcat-kafe .tm-toc ol{columns:1;}
+.tmcat-kafe .tm-tldr,.tmcat-kafe .tm-footer,.tmcat-kafe .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> В категория Кафемашини на Техмарт има около 43 модела от марки като Philips, De'Longhi, Arielli, Krups, Rohnson, Sencor, Bosch, Catler и Xiaomi. Тук са еспресо машините с ръкохватка, машините за шварц (филтърно) кафе и разпенителите за мляко. Цените са от около 33 € до около 750 €, а типичната цена е около 127 €.</p>
+<p>Ако искате кафе с едно натискане от зърна, вижте <a href="https://techmart.bg/kafeavtomati">кафеавтоматите</a>. За капсули вижте <a href="https://techmart.bg/kafemashini-s-kapsuli">кафемашините с капсули</a>. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Машините може да видите и в 14-те магазина Техмарт.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#vidove">Видове кафемашини и цени</a></li>
+<li><a href="#espreso">Еспресо машина с ръкохватка</a></li>
+<li><a href="#shvarc">Машина за шварц кафе</a></li>
+<li><a href="#mlyako">Мляко, капучино и лате</a></li>
+<li><a href="#voda">Вода, варовик и почистване</a></li>
+<li><a href="#razhod">Колко струва чаша кафе</a></li>
+<li><a href="#marki">Марки кафемашини в Техмарт</a></li>
+<li><a href="#dostavka">Доставка и плащане</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="vidove">Видове кафемашини и колко струват</h2>
+<p>Първият въпрос е какво кафе пиете: еспресо и капучино или голяма чаша филтърно кафе. Вторият е колко работа сте готови да свършите сутрин.</p>
+<table class="tm-table">
+<tbody>
+<tr><th>Вид</th><th>За кого е</th><th>Как работи</th><th>Ориентировъчна цена</th></tr>
+<tr><td>Машина за шварц кафе</td><td>Пиете голяма чаша, правите кафе за няколко души</td><td>Гореща вода капе през хартиен или постоянен филтър</td><td class="tm-num">около 33–90 €</td></tr>
+<tr><td>Еспресо машина с ръкохватка</td><td>Искате истинско еспресо и капучино и сте готови да се научите</td><td>Пълните смляно кафе в ръкохватката, машината го пресова с налягане</td><td class="tm-num">от около 65 €</td></tr>
+<tr><td>Разпенител за мляко</td><td>Допълнение за капучино, лате и горещ шоколад</td><td>Затопля и разбива млякото сам</td><td class="tm-num">около 35–80 €</td></tr>
+<tr><td><a href="https://techmart.bg/kafeavtomati">Кафеавтомат</a></td><td>Искате кафе от зърна с едно натискане</td><td>Сам мели, пресова, вари и изхвърля утайката</td><td class="tm-num">199 – 2 150 €</td></tr>
+<tr><td><a href="https://techmart.bg/kafemashini-s-kapsuli">С капсули</a></td><td>Бързо и чисто, без мелене и пълнене</td><td>Капсула за всяка чаша</td><td class="tm-num">59 – 148 €</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Цените са към декември 2026 г. и се променят с промоциите. Актуалната цена е на страницата на всеки модел.</p>
+
+<div class="tm-grid">
+<div class="tm-card"><b>Шварц кафе</b><span>Най-простият и евтин начин за много кафе. Каната е обикновено 1–1,5 л, тоест около 10–15 чаши. Кафето е по-леко от еспресото и се пие на големи глътки.</span></div>
+<div class="tm-card"><b>Еспресо с ръкохватка</b><span>Пълен контрол върху кафето: смилане, количество, пресоване. Повечето имат парна дюза за мляко. Иска малко практика, но резултатът се усеща.</span></div>
+</div>
+
+<h2 id="espreso">Еспресо машина с ръкохватка: какво да гледате</h2>
+<p><strong>За добро еспресо са важни стабилната температура и прясно смляното кафе, а не бройката бар на кутията.</strong> Самото еспресо се прави при около 9 бара налягане. Помпите на домашните машини обикновено са с 15–20 бара, за да имат запас.</p>
+<ul class="tm-list">
+<li><strong>Филтър с двойно дъно (под налягане):</strong> прощава грешки в смилането и пресоването. Подходящ е за готово смляно кафе и за начинаещи.</li>
+<li><strong>Обикновен филтър (единично дъно):</strong> дава повече контрол и по-добро еспресо, но иска прясно и фино смляно кафе. Тогава ви трябва добра <a href="https://techmart.bg/kafevarki-i-kafemelachki">кафемелачка</a>.</li>
+<li><strong>Нагряване:</strong> термоблокът загрява за около минута. Бойлерът загрява по-бавно, но държи по-стабилна температура.</li>
+<li><strong>Размер на ръкохватката:</strong> професионалната е 58 мм. Повечето домашни машини са с 51–54 мм, което е напълно достатъчно.</li>
+<li><strong>Чаши:</strong> проверете височината под ръкохватката, ако пиете от висока чаша.</li>
+</ul>
+<p><strong>Ориентир за еспресо:</strong> около 7–9 г кафе за единично и 14–18 г за двойно, време на изтичане около 25–30 секунди. Ако кафето тече много бързо, смелете по-фино или пресовайте по-силно.</p>
+
+<h2 id="shvarc">Машина за шварц кафе: какво да гледате</h2>
+<p><strong>Изберете обема на каната според това за колко души правите кафе.</strong> За 1–2 души стига кана до около 0,6 л. За семейство или офис вземете 1,2–1,5 л.</p>
+<ul class="tm-list">
+<li><strong>Мощност:</strong> около 1 000 W вари каната за 6–10 минути. По-мощните машини загряват водата по-добре.</li>
+<li><strong>Стъклена или термо кана:</strong> стъклената стои на нагрята плоча. Термо каната пази кафето топло без плоча и то не загаря.</li>
+<li><strong>Таймер:</strong> заредете вечерта и кафето е готово сутрин.</li>
+<li><strong>Капкоспирач:</strong> позволява да вземете каната по време на варене, без да капе по плочата.</li>
+<li><strong>Филтър:</strong> постоянният филтър пести хартиени филтри. Хартиените дават по-чист вкус.</li>
+<li><strong>Автоматично изключване:</strong> важно е за безопасност и пести ток.</li>
+</ul>
+<p>Ориентир за количество: около 6–8 г смляно кафе на чаша от 125 мл. Регулирайте по вкус.</p>
+
+<h2 id="mlyako">Мляко, капучино и лате</h2>
+<p><strong>За капучино у дома ви трябва парна дюза или отделен разпенител.</strong> Парната дюза на еспресо машината затопля и разбива млякото с пара. С практика правите плътна пяна.</p>
+<p><strong>Отделният разпенител</strong> е по-лесен. Наливате мляко, натискате бутон и след 1–2 минути имате топла или студена пяна. Работи и с еспресо от капсули. Най-добре се разпенва студено пълномаслено мляко, а растителните напитки с надпис „barista“ също пенят добре.</p>
+
+<h2 id="voda">Вода, варовик и почистване</h2>
+<p><strong>Махайте варовика редовно, обикновено на 1–3 месеца.</strong> Това е най-важното за дългия живот на кафемашината. Честотата зависи от твърдостта на водата и от това колко кафе правите.</p>
+<ul class="tm-list">
+<li>Ползвайте препарат против варовик за кафемашини, по инструкцията на производителя.</li>
+<li>Филтрираната вода намалява варовика и подобрява вкуса. Вижте <a href="https://techmart.bg/prechistvane-na-voda">каните и филтрите за вода</a>.</li>
+<li>След всяко кафе изчуквайте утайката и изплаквайте ръкохватката.</li>
+<li>Парната дюза се избърсва веднага след млякото и се продухва за секунда.</li>
+<li>Каната за шварц кафе се мие всеки ден, иначе маслата от кафето горчат.</li>
+</ul>
+<p>Препарати, филтри и кафе има и в раздела <a href="https://techmart.bg/kafe-i-aksesoari">кафе и аксесоари</a>.</p>
+
+<h2 id="razhod">Колко струва чаша кафе у дома</h2>
+<p><strong>Шварц машината и еспресо машината с ръкохватка дават най-евтиното кафе на чаша.</strong> Цената зависи основно от кафето, което купувате, а не от машината.</p>
+<ul class="tm-list">
+<li><strong>Еспресо:</strong> за една чаша отиват около 7–9 г кафе. От пакет от 1 кг излизат над 100 еспресо.</li>
+<li><strong>Шварц кафе:</strong> за чаша от 125 мл отиват около 6–8 г кафе, тоест от пакет от 250 г излизат около 30–40 чаши.</li>
+<li><strong>Ток:</strong> машина за шварц от около 1 000 W вари каната за около 10 минути, или около 0,17 kWh. Ориентировъчно това е около 2–3 евроцента при цена около 0,14 €/kWh. Топлата плоча харчи още, ако каната стои на нея дълго.</li>
+</ul>
+<p>За сравнение, кафето с капсули обикновено излиза по-скъпо на чаша, но е по-бързо и по-чисто. Ако пиете по няколко кафета на ден и не искате да мелите и пресовате, сметнете и <a href="https://techmart.bg/kafeavtomati">кафеавтомат</a>.</p>
+
+<h2 id="marki">Марки кафемашини в Техмарт</h2>
+<table class="tm-table">
+<tbody>
+<tr><th>Марка</th><th>Какво има в категорията</th><th>Модели</th></tr>
+<tr><td><a href="https://techmart.bg/philips">Philips</a></td><td>Машини за шварц кафе и разпенители за мляко</td><td class="tm-num">12</td></tr>
+<tr><td><a href="https://techmart.bg/delonghi">De'Longhi</a></td><td>Еспресо машини с ръкохватка и други модели</td><td class="tm-num">12</td></tr>
+<tr><td><a href="https://techmart.bg/arielli">Arielli</a></td><td>Еспресо машини с ръкохватка, някои с тъч панел</td><td class="tm-num">5</td></tr>
+<tr><td>Krups</td><td>Еспресо машини и други модели</td><td class="tm-num">4</td></tr>
+<tr><td>Rohnson</td><td>Еспресо и шварц машини</td><td class="tm-num">3</td></tr>
+<tr><td>Sencor, <a href="https://techmart.bg/bosch">Bosch</a></td><td>Машини за шварц кафе; Sencor и разпенител</td><td class="tm-num">по 2</td></tr>
+<tr><td>Catler, <a href="https://techmart.bg/xiaomi">Xiaomi</a>, Ninja</td><td>По един модел</td><td class="tm-num">по 1</td></tr>
+</tbody>
+</table>
+
+<div class="tm-arielli">
+<span class="tm-badge">Само в Техмарт</span>
+<p><strong>Arielli</strong> е собствената марка на Техмарт. В категорията има 5 модела Arielli, сред тях еспресо машини с ръкохватка, някои с тъч панел.</p>
+<p>Работим директно с производителите, без посредници. Затова Arielli кафемашините са на по-ниски цени. Подходящи са, ако искате да започнете с еспресо и капучино у дома, без да харчите много.</p>
+</div>
+
+<h2 id="dostavka">Доставка, плащане и първо пускане</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> при онлайн поръчка над 50 €, до 5 работни дни. Вижте <a href="https://techmart.bg/usloviq-za-onlajn-pazaruvane">условията за онлайн пазаруване</a>.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина Техмарт</strong>. Вижте <a href="https://techmart.bg/store/">адресите на магазините</a>.</li>
+<li><strong>Гаранция:</strong> посочена на страницата на всеки модел. Има и <a href="https://techmart.bg/udylzhena-garanciq">удължена гаранция</a>.</li>
+</ul>
+<p><strong>Преди първото кафе прекарайте вода през машината.</strong> Пуснете 1–2 резервоара вода без кафе, за да изплакнете системата. При еспресо машините загрейте и чашите. Първите няколко кафета нагласете смилането и количеството по вкус.</p>
+
+<h2 id="vaprosi">Често задавани въпроси за кафемашините</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Коя кафемашина е най-добра за дома?</h3><p>Зависи какво кафе пиете. За голяма чаша филтърно кафе изберете машина за шварц. За еспресо и капучино с контрол изберете машина с ръкохватка. За кафе с едно натискане вземете кафеавтомат или машина с капсули.</p></div>
+<div class="tm-faq-item"><h3>Колко бара трябва да е еспресо машината?</h3><p>15 бара на помпата са напълно достатъчни. Еспресото се прави при около 9 бара, а по-голямото число на кутията не прави кафето по-добро. По-важни са стабилната температура и смилането.</p></div>
+<div class="tm-faq-item"><h3>Каква е разликата между кафемашина и кафеавтомат?</h3><p>При кафемашината с ръкохватка вие пълните смляно кафе, пресовате го и стартирате. Кафеавтоматът няма ръкохватка, сам мели зърната, вари кафето и изхвърля утайката. Кафеавтоматът е по-удобен, машината с ръкохватка дава повече контрол.</p></div>
+<div class="tm-faq-item"><h3>Мога ли да ползвам готово смляно кафе?</h3><p>Да. Машината с филтър с двойно дъно работи добре с готово смляно кафе за еспресо. За най-добър вкус смилайте зърната непосредствено преди варене.</p></div>
+<div class="tm-faq-item"><h3>Колко често да махам варовика?</h3><p>Обикновено на 1–3 месеца, според водата и броя кафета. Някои машини сами показват кога е време. Използвайте препарат за кафемашини и следвайте инструкцията.</p></div>
+<div class="tm-faq-item"><h3>Как да направя капучино без кафеавтомат?</h3><p>С парната дюза на еспресо машината или с отделен разпенител за мляко. Направете еспресо, разпенете около 100–150 мл студено мляко и го налейте отгоре.</p></div>
+<div class="tm-faq-item"><h3>Колко кафе да слагам в машината за шварц?</h3><p>Около 6–8 г смляно кафе на чаша от 125 мл, тоест около една мерителна лъжичка. За по-силно кафе добавете още, вместо да намалявате водата.</p></div>
+<div class="tm-faq-item"><h3>Термо кана или стъклена кана за шварц кафе?</h3><p>Термо каната пази кафето топло около час без нагряване, а то не загаря. Стъклената кана стои на нагрята плоча и кафето се променя на вкус след около 30–40 минути. Ако пиете кафето постепенно през сутринта, термо каната е по-добра.</p></div>
+<div class="tm-faq-item"><h3>Защо кафето излиза горчиво?</h3><p>Най-често от много фино смилане, прекалено дълго варене или стара утайка в машината. Почистете ръкохватката и каната и опитайте с по-едро смляно кафе. При шварц машината не оставяйте кафето на плочата дълго.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Кафемашини в Техмарт:</strong> 43 модела от Philips, De'Longhi, Arielli, Krups, Rohnson, Sencor, Bosch и други марки. Еспресо машини с ръкохватка, машини за шварц кафе и разпенители за мляко.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>

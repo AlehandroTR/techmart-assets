@@ -1,0 +1,194 @@
+<div class="tmcat-bobem">
+<style>
+.tmcat-bobem{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-bobem h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-bobem h2:first-of-type{margin-top:8px;}
+.tmcat-bobem h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-bobem p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-bobem p strong,.tmcat-bobem li strong{color:var(--tm-dark);}
+.tmcat-bobem a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-bobem a:hover{text-decoration:underline;}
+.tmcat-bobem ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-bobem ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-bobem .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-bobem .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-bobem .tm-tldr p:last-child{margin:0;}
+.tmcat-bobem .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-bobem .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-bobem .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-bobem .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-bobem table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-bobem table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-bobem table.tm-table tr{display:table-row!important;}
+.tmcat-bobem table.tm-table th,.tmcat-bobem table.tm-table td{display:table-cell!important;}
+.tmcat-bobem table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-bobem table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-bobem table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-bobem table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-bobem table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-bobem .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-bobem .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-bobem .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-bobem .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-bobem .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-bobem .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-bobem .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-bobem .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-bobem .tm-arielli p:last-child{margin:0;}
+.tmcat-bobem .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-bobem .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-bobem .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-bobem .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-bobem .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-bobem .tm-faq-item p{margin:0;}
+.tmcat-bobem .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-bobem .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-bobem .tm-footer p:last-child{margin:0;}
+.tmcat-bobem .tm-footer strong{color:#fff;}
+.tmcat-bobem .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-bobem h2{font-size:20px;margin-top:32px;}
+.tmcat-bobem .tm-toc ol{columns:1;}
+.tmcat-bobem .tm-tldr,.tmcat-bobem .tm-footer,.tmcat-bobem .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> В Техмарт има 77 обемни бойлера от 5 марки: ELDOM, TESY, Ariston, Bosch и Tedan. Цените са от около 97 € за малък бойлер над или под мивка до около 505 €, а типичната цена е около 200 €. Изборът включва модели от 10–15 л за кухня до 120 л за голямо семейство, вертикални, хоризонтални, тесни и плоски бойлери, с неръждаем казан, със серпентина и с Wi-Fi.</p>
+<p>Най-търсеният обем е 80 литра – за домакинство от 2–4 души. С нагревател 3 kW той загрява водата от 15 до 60 °C за около 1 час и 25 минути. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Бойлерите могат да се видят и в 14-те магазина Техмарт в страната.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#vidove">Видове обемни бойлери и цени</a></li>
+<li><a href="#obem">Колко литра ви трябват</a></li>
+<li><a href="#zagryavane">Мощност и време за загряване</a></li>
+<li><a href="#kazan">Казан, анод и изолация</a></li>
+<li><a href="#montazh">Монтаж стъпка по стъпка</a></li>
+<li><a href="#tehnologii">Функции, които си струват</a></li>
+<li><a href="#marki">Марки в Техмарт</a></li>
+<li><a href="#dostavka">Доставка и поддръжка</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="vidove">Видове обемни бойлери и колко струват</h2>
+<p>Обемният бойлер загрява водата в изолиран казан и я пази топла, докато ви потрябва. Различават се по обем, форма и начин на монтаж:</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Вид</th><th>За какво е</th><th>Обем</th><th>Цени от</th></tr>
+<tr><td>Над или под мивка</td><td>Кухня, мивка в баня, офис</td><td class="tm-num">10–15 л</td><td class="tm-num">от около 97 €</td></tr>
+<tr><td>Тесен (Slim)</td><td>Малка баня, ниша, тясна стена</td><td class="tm-num">30–80 л</td><td class="tm-num">от около 145 €</td></tr>
+<tr><td>Стандартен вертикален</td><td>Баня с душ, най-честият избор</td><td class="tm-num">50–120 л</td><td class="tm-num">от около 150 €</td></tr>
+<tr><td>Хоризонтален</td><td>Над вана, врата или при нисък таван</td><td class="tm-num">50–80 л</td><td class="tm-num">от около 170 €</td></tr>
+<tr><td>Плосък</td><td>Модерна баня, където бойлерът е на видимо място</td><td class="tm-num">50–100 л</td><td class="tm-num">от около 285 €</td></tr>
+<tr><td>Със серпентина</td><td>Връзка към соларен панел, котел или термопомпа</td><td class="tm-num">80–120 л</td><td class="tm-num">от около 265 €</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Цените са ориентировъчни, към декември 2026 г., и се променят с промоциите. Актуалната цена е на страницата на всеки модел.</p>
+
+<h2 id="obem">Колко литра бойлер ви трябват</h2>
+<p><strong>Смятайте около 25–35 литра на човек, но не под 50 литра за баня с душ.</strong> Един 8–10-минутен душ взима около 35–45 л вода от бойлера при 60 °C, смесена със студена до около 40 °C.</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Домакинство</th><th>Обем</th><th>Колко душа поред</th></tr>
+<tr><td>Кухненска мивка</td><td class="tm-num">10–15 л</td><td>Само за миене на съдове и ръце</td></tr>
+<tr><td>1–2 души</td><td class="tm-num">50 л</td><td class="tm-num">около 1–2</td></tr>
+<tr><td>2–3 души</td><td class="tm-num">80 л</td><td class="tm-num">около 2–3</td></tr>
+<tr><td>3–4 души</td><td class="tm-num">100 л</td><td class="tm-num">около 3</td></tr>
+<tr><td>4–5 души или вана</td><td class="tm-num">120 л</td><td class="tm-num">около 3–4 или една вана</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Броят душове е ориентировъчен и зависи от дебита на душа, температурата на водата от мрежата и вашите навици.</p>
+<p>Две неща увеличават реалния запас: по-висока зададена температура (водата се смесва с повече студена) и по-мощен нагревател, който догрява по-бързо между два душа.</p>
+
+<h2 id="zagryavane">Мощност и колко време загрява бойлерът</h2>
+<p><strong>Нагревател 3 kW загрява бойлер 80 л за около 1 ч 25 мин, а нагревател 2 kW – за около 2 часа.</strong> Изчислението е за загряване от 15 до 60 °C, без загубите:</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Обем</th><th>При 2 kW</th><th>При 3 kW</th><th>Цена на едно загряване</th></tr>
+<tr><td>10–15 л</td><td class="tm-num">около 15–25 мин</td><td class="tm-num">–</td><td class="tm-num">около 0,07–0,11 €</td></tr>
+<tr><td>50 л</td><td class="tm-num">около 1 ч 20 мин</td><td class="tm-num">около 55 мин</td><td class="tm-num">около 0,37 €</td></tr>
+<tr><td>80 л</td><td class="tm-num">около 2 ч 5 мин</td><td class="tm-num">около 1 ч 25 мин</td><td class="tm-num">около 0,59 €</td></tr>
+<tr><td>100 л</td><td class="tm-num">около 2 ч 40 мин</td><td class="tm-num">около 1 ч 45 мин</td><td class="tm-num">около 0,73 €</td></tr>
+<tr><td>120 л</td><td class="tm-num">около 3 ч 10 мин</td><td class="tm-num">около 2 ч 5 мин</td><td class="tm-num">около 0,88 €</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Ориентировъчно, при цена на тока около 0,14 €/kWh. За загряването на 1 литър вода с 1 °C са нужни около 1,16 Wh.</p>
+<p>Мощността определя скоростта, не сметката: за едно и също количество вода 2 kW и 3 kW харчат почти еднакво. Изберете 3 kW, ако се къпете един след друг. Изберете 2 kW или по-малко, ако инсталацията е стара или бойлерът е в къща, където много уреди работят едновременно. Бойлер 3 kW тегли около 13 A и се включва на линия с кабел поне 2,5 мм² и предпазител 16 A.</p>
+
+<h2 id="kazan">Казан, магнезиев анод и изолация</h2>
+<p><strong>Животът на бойлера зависи основно от казана и от това дали анодът се сменя навреме.</strong></p>
+<div class="tm-grid">
+<div class="tm-card"><b>Емайлиран или стъклокерамичен казан</b><span>Най-разпространеният вариант. Покритието пази стоманата, а магнезиевият анод поема корозията на местата, където покритието има микропори.</span></div>
+<div class="tm-card"><b>Неръждаем казан</b><span>По-устойчив на корозия и по-лек. В Техмарт има модели с неръждаем казан при ELDOM и Tedan. Те са по-скъпи, но са добър избор при агресивна вода.</span></div>
+<div class="tm-card"><b>Магнезиев анод</b><span>Изхабява се, за да не ръждясва казанът. Проверка на всеки 1–2 години, при твърда вода – всяка година. Изтънелият анод се сменя заедно с почистване от котлен камък.</span></div>
+<div class="tm-card"><b>Изолация</b><span>Обикновено полиуретанова пяна. По-дебелата изолация задържа водата топла по-дълго и намалява разхода. Разликата се вижда в енергийния клас.</span></div>
+</div>
+<p>Енергийният етикет на бойлерите е по скалата от A+ до F. Повечето електрически обемни бойлери са в клас C или B. По-високият клас обикновено идва от по-добра изолация и от умно управление, което загрява водата само когато ще я ползвате.</p>
+
+<h2 id="montazh">Монтаж на обемен бойлер стъпка по стъпка</h2>
+<p><strong>Бойлерът се монтира на масивна стена, задължително с предпазен клапан, и се пълни с вода преди да се включи.</strong></p>
+<ul class="tm-list">
+<li><strong>Стената:</strong> пълен бойлер 80 л тежи над 100 кг, а 120 л – около 150 кг. Използвайте подходящи дюбели за тухла или бетон. Гипскартон без носеща конструкция не става.</li>
+<li><strong>Предпазен клапан:</strong> монтира се на входа за студена вода. Той пази казана от свръхналягане. Капенето при загряване е нормално – отведете го с маркуч към канал.</li>
+<li><strong>Налягане в мрежата:</strong> ако е по-високо от посоченото в инструкцията, сложете редуцир вентил. Иначе клапанът ще тече постоянно, а казанът се натоварва.</li>
+<li><strong>Пълнене:</strong> отворете крана за топла вода на смесителя и пуснете водата към бойлера, докато от крана потече струя без въздух. Чак тогава включете тока.</li>
+<li><strong>Електричество:</strong> бойлерът се свързва към заземен контакт или директно към линията, според инструкцията. В баня се спазват зоните за безопасност.</li>
+<li><strong>Място за сервиз:</strong> оставете достъп до долния капак, през който се сменят анодът и нагревателят.</li>
+</ul>
+<p>За връзка към соларен панел, котел или <a href="https://techmart.bg/termopompeni-sistemi">термопомпа</a> изберете бойлер със серпентина. Серпентината трябва да е съобразена с мощността на източника.</p>
+
+<h2 id="tehnologii">Функции, които си струва да имате</h2>
+<div class="tm-grid">
+<div class="tm-card"><b>Wi-Fi управление</b><span>Има при TESY, Ariston и Tedan. Загрявате нощем на по-евтината тарифа и включвате бойлера във вилата преди да пристигнете.</span></div>
+<div class="tm-card"><b>Електронен термостат и дисплей</b><span>Показва температурата или колко душа ви остават. По-точно поддържа зададената температура от механичния термостат.</span></div>
+<div class="tm-card"><b>ECO режим</b><span>Бойлерът запомня кога ползвате вода и загрява точно преди това. Пести от загубите за поддържане.</span></div>
+<div class="tm-card"><b>Загряване на нощна тарифа</b><span>При двутарифен електромер загрявайте нощем. Ако бойлерът няма таймер или Wi-Fi, електротехник може да добави таймер в ел. таблото.</span></div>
+</div>
+
+<h2 id="marki">Марки обемни бойлери в Техмарт</h2>
+<table class="tm-table">
+<tbody>
+<tr><th>Марка</th><th>С какво е известна</th><th>Модели</th></tr>
+<tr><td><a href="https://techmart.bg/eldom">ELDOM</a></td><td>Български производител; най-широк избор при нас, от 10 л над мивка до 120 л, включително с неръждаем казан</td><td class="tm-num">34</td></tr>
+<tr><td><a href="https://techmart.bg/tesy">TESY</a></td><td>Български производител; модели Compact над и под мивка, тесни Slim, със серпентина и с Wi-Fi</td><td class="tm-num">26</td></tr>
+<tr><td>Ariston</td><td>Италианска марка; малки бойлери Andris и плоски бойлери Velis, включително с Wi-Fi</td><td class="tm-num">8</td></tr>
+<tr><td><a href="https://techmart.bg/bosch">Bosch</a></td><td>Бойлери 80 и 100 л</td><td class="tm-num">5</td></tr>
+<tr><td>Tedan</td><td>Плоски бойлери с Wi-Fi и модели с неръждаем казан</td><td class="tm-num">4</td></tr>
+</tbody>
+</table>
+
+<h2 id="dostavka">Доставка, плащане и поддръжка</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> до всяка точка на страната при онлайн поръчка над 50 €. Срокът е до 5 работни дни.</li>
+<li><strong>Качване до етаж</strong> срещу такса в градовете, в които има магазин Техмарт.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната</strong> – вижте <a href="https://techmart.bg/store/">адресите на магазините</a>.</li>
+<li><strong>Гаранция:</strong> посочена е на страницата на всеки модел. Често е различна за казана и за електрическите части.</li>
+</ul>
+<p><strong>Профилактика:</strong> на всеки 1–2 години източете бойлера, почистете котления камък и проверете анода. Ако водата е с мирис, бойлерът шуми при загряване или загрява по-бавно от преди, профилактиката е закъсняла. Ако търсите бойлер без казан, вижте <a href="https://techmart.bg/protochni-bojleri">проточните бойлери</a>, а всички видове са в категория <a href="https://techmart.bg/bojleri">Бойлери</a>.</p>
+
+<h2 id="vaprosi">Често задавани въпроси за обемните бойлери</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Колко литра бойлер за семейство от 4 души?</h3><p>Около 100 литра, а ако всички се къпят вечер един след друг или имате вана – 120 л. С 80 л също може, ако душовете са разпределени през деня и нагревателят е 3 kW.</p></div>
+<div class="tm-faq-item"><h3>Колко време загрява бойлер 80 литра?</h3><p>Около 1 час и 25 минути при 3 kW и около 2 часа при 2 kW, от 15 до 60 °C. През зимата, когато водата от мрежата е по-студена, загряването отнема повече.</p></div>
+<div class="tm-faq-item"><h3>Колко струва едно загряване на бойлера?</h3><p>За бойлер 80 л от 15 до 60 °C са нужни около 4,2 kWh, тоест около 0,59 € при 0,14 €/kWh (ориентировъчно). За 50 л са около 0,37 €, а за 120 л около 0,88 €.</p></div>
+<div class="tm-faq-item"><h3>Да изключвам ли бойлера, когато не го ползвам?</h3><p>Ако не ползвате топла вода няколко дни – да. За ежедневна употреба е по-удобно бойлерът да е включен с умерена температура около 55 °C или да се управлява с таймер или Wi-Fi.</p></div>
+<div class="tm-faq-item"><h3>Колко често се сменя магнезиевият анод?</h3><p>Проверява се на всеки 1–2 години, а при твърда вода – всяка година, и се сменя, когато е изтънял. Редовната проверка е условие за гаранцията при някои производители.</p></div>
+<div class="tm-faq-item"><h3>Какво е бойлер със серпентина?</h3><p>Това е бойлер с вградена тръбна спирала, през която минава топла вода от соларен панел, котел или термопомпа. Така водата в бойлера се загрява и без ток.</p></div>
+<div class="tm-faq-item"><h3>Неръждаем или емайлиран казан?</h3><p>Неръждаемият е по-устойчив на корозия и по-лек, но е по-скъп. Емайлираният или стъклокерамичният казан с редовно сменян анод също служи дълги години.</p></div>
+<div class="tm-faq-item"><h3>Защо бойлерът шуми при загряване?</h3><p>Най-често заради натрупан котлен камък върху нагревателя. Решението е профилактика: източване, почистване и проверка на анода.</p></div>
+<div class="tm-faq-item"><h3>Мога ли да монтирам вертикален бойлер хоризонтално?</h3><p>Само ако производителят го позволява – моделите с универсален монтаж. Стандартният вертикален бойлер не се обръща хоризонтално.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Обемни бойлери в Техмарт:</strong> 77 модела от ELDOM, TESY, Ariston, Bosch и Tedan – от 10–15 л над и под мивка до 120 л, вертикални, хоризонтални, тесни, плоски, със серпентина и с Wi-Fi.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>

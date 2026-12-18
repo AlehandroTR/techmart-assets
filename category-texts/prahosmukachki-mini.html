@@ -1,0 +1,136 @@
+<div class="tmcat-pmini">
+<style>
+.tmcat-pmini{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-pmini h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-pmini h2:first-of-type{margin-top:8px;}
+.tmcat-pmini h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-pmini p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-pmini p strong,.tmcat-pmini li strong{color:var(--tm-dark);}
+.tmcat-pmini a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-pmini a:hover{text-decoration:underline;}
+.tmcat-pmini ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-pmini ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-pmini .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-pmini .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-pmini .tm-tldr p:last-child{margin:0;}
+.tmcat-pmini .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-pmini .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-pmini .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-pmini .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-pmini table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-pmini table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-pmini table.tm-table tr{display:table-row!important;}
+.tmcat-pmini table.tm-table th,.tmcat-pmini table.tm-table td{display:table-cell!important;}
+.tmcat-pmini table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-pmini table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-pmini table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-pmini table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-pmini table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-pmini .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-pmini .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-pmini .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-pmini .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-pmini .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-pmini .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-pmini .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-pmini .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-pmini .tm-arielli p:last-child{margin:0;}
+.tmcat-pmini .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-pmini .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-pmini .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-pmini .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-pmini .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-pmini .tm-faq-item p{margin:0;}
+.tmcat-pmini .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-pmini .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-pmini .tm-footer p:last-child{margin:0;}
+.tmcat-pmini .tm-footer strong{color:#fff;}
+.tmcat-pmini .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-pmini h2{font-size:20px;margin-top:32px;}
+.tmcat-pmini .tm-toc ol{columns:1;}
+.tmcat-pmini .tm-tldr,.tmcat-pmini .tm-footer,.tmcat-pmini .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> Мини прахосмукачките в Техмарт са от марки като Kärcher, Bosch, Xiaomi, Sencor, Gorenje и Shark. В момента цените са от около 28 € до около 135 €, а типичната цена е около 75 €.</p>
+<p>В категорията има ръчни прахосмукачки за трохи, кола и мека мебел, както и уреди срещу акари за матраци с UV лампа. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Може да ги видите и в 14-те магазина Техмарт.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#vidove">Видове мини прахосмукачки</a></li>
+<li><a href="#izbor">Как да изберете</a></li>
+<li><a href="#akari">Уреди срещу акари</a></li>
+<li><a href="#marki">Марки в Техмарт</a></li>
+<li><a href="#dostavka">Доставка и поддръжка</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="vidove">Видове мини прахосмукачки</h2>
+<p>Мини прахосмукачката не замества голямата. Тя е за бързите неща: трохи около масата, пясък в колата, козина по дивана.</p>
+<table class="tm-table">
+<tbody>
+<tr><th>Вид</th><th>За какво е</th><th>Какво да гледате</th><th>Ориентировъчна цена</th></tr>
+<tr><td>Безжична ръчна</td><td>Трохи, маса, кухненски плот, кола</td><td>Време на батерията, тегло</td><td class="tm-num">около 28–100 €</td></tr>
+<tr><td>Уред срещу акари</td><td>Матраци, възглавници, мека мебел</td><td>UV лампа, вибрираща четка, HEPA</td><td class="tm-num">около 65–100 €</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Диапазоните са ориентировъчни, по цените в Техмарт към декември 2026 г. Цените се променят с промоциите.</p>
+
+<h2 id="izbor">Как да изберете мини прахосмукачка</h2>
+<p><strong>Първо решете за какво ще я ползвате най-често.</strong> За кухнята стига лек модел с 10–15 минути батерия. За кола и дивани търсете по-силно смукане и повече накрайници.</p>
+<ul class="tm-list">
+<li><strong>Батерия:</strong> 10–20 минути е обичайно. За почистване на цяла кола търсете по-горната граница.</li>
+<li><strong>Тегло:</strong> до около 1,5 кг се държи удобно с една ръка.</li>
+<li><strong>Зареждане:</strong> USB-C е удобно, защото ползвате зарядно от телефона. Други модели имат стойка за стената.</li>
+<li><strong>Накрайници:</strong> тесен накрайник за процепи между седалките и четка за тапицерия.</li>
+<li><strong>Филтър:</strong> миещ се филтър пести разходи. Изпразвайте контейнера след всяко ползване, защото е малък.</li>
+<li><strong>Течности:</strong> не всяка ръчна прахосмукачка смуче вода. Ако ви трябва, изберете модел, обявен за сухо и мокро почистване.</li>
+</ul>
+<p>Ако искате една прахосмукачка за всичко, вижте <a href="https://techmart.bg/prahosmukachki-vertikalni">вертикалните прахосмукачки</a>. Повечето имат сваляща се ръчна част и стават мини прахосмукачка.</p>
+
+<h2 id="akari">Уреди срещу акари за матраци</h2>
+<p><strong>Уредът срещу акари е полезен при алергия към домашен прах.</strong> Той има вибрираща или въртяща се четка, която изтръсква праха от матраца, силно смукане и обикновено UV лампа. Някои модели загряват въздуха, за да изсушат влагата в тъканта.</p>
+<p>Минавайте матраца бавно, около веднъж на седмица или две, от двете страни. Добре е да почиствате и възглавниците и дивана. Уредът не замества прането на спалното бельо на висока температура.</p>
+
+<h2 id="marki">Марки мини прахосмукачки в Техмарт</h2>
+<table class="tm-table">
+<tbody>
+<tr><th>Марка</th><th>Какво предлага</th></tr>
+<tr><td>Kärcher</td><td>Ръчни безжични прахосмукачки, включително модел с UV лампа</td></tr>
+<tr><td><a href="https://techmart.bg/bosch">Bosch</a></td><td>Ръчни безжични прахосмукачки Move</td></tr>
+<tr><td><a href="https://techmart.bg/xiaomi">Xiaomi</a></td><td>Уреди срещу акари Dust Mite с UV лампа</td></tr>
+<tr><td>Sencor, <a href="https://techmart.bg/gorenje">Gorenje</a>, Shark</td><td>Компактни ръчни модели за дома и колата</td></tr>
+</tbody>
+</table>
+
+<h2 id="dostavka">Доставка, плащане и поддръжка</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> при онлайн поръчка над 50 €, до 5 работни дни. Вижте <a href="https://techmart.bg/usloviq-za-onlajn-pazaruvane">условията за онлайн пазаруване</a>.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина Техмарт</strong>. Вижте <a href="https://techmart.bg/store/">адресите на магазините</a>.</li>
+<li><strong>Гаранция:</strong> посочена на страницата на всеки модел.</li>
+</ul>
+<p><strong>Малкият контейнер се пълни бързо, затова го изпразвайте всеки път.</strong> Изтупвайте филтъра след няколко ползвания и го мийте според инструкцията. Сушете го напълно, преди да го върнете. Не оставяйте уреда в колата през лятото, защото високата температура вреди на батерията.</p>
+
+<h2 id="vaprosi">Често задавани въпроси за мини прахосмукачките</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Става ли мини прахосмукачка за кола?</h3><p>Да, това е едно от основните ѝ приложения. Изберете модел с тесен накрайник и поне 15 минути батерия. За дълбоко почистване на килимчета по-силна е вертикална прахосмукачка в ръчен режим.</p></div>
+<div class="tm-faq-item"><h3>Колко издържа батерията на ръчната прахосмукачка?</h3><p>Обикновено 10–20 минути. Това стига за кухнята, дивана или салона на колата. На по-висока степен времето е по-кратко.</p></div>
+<div class="tm-faq-item"><h3>Помага ли уредът срещу акари при алергия?</h3><p>Помага да махнете прах, кожни частици и алергени от матраците. Не решава проблема сам, но е добро допълнение към прането на спалното бельо и проветряването. При алергия търсете модел с HEPA филтър.</p></div>
+<div class="tm-faq-item"><h3>Може ли мини прахосмукачката да смуче вода?</h3><p>Само ако е обявена за сухо и мокро почистване. Обикновените ръчни модели се повреждат от течности. Проверете характеристиките преди покупка.</p></div>
+<div class="tm-faq-item"><h3>Мини или вертикална прахосмукачка?</h3><p>Мини, ако ви трябва само за трохи и кола. Вертикална, ако искате да чистите и пода. Повечето вертикални модели имат ръчна част, която върши работата на мини прахосмукачка.</p></div>
+<div class="tm-faq-item"><h3>Каква мини прахосмукачка за кухнята?</h3><p>Лека безжична с широк накрайник и контейнер, който се изпразва с едно движение. Добре е да има стойка на стената, за да е подръка. 10–15 минути батерия са достатъчни за трохи около масата и плота.</p></div>
+<div class="tm-faq-item"><h3>Колко време се зарежда?</h3><p>Обикновено 2–5 часа според модела. Тези с USB-C се зареждат от обикновено зарядно за телефон, включително в колата.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Мини прахосмукачки в Техмарт:</strong> ръчни безжични модели и уреди срещу акари от Kärcher, Bosch, Xiaomi, Sencor, Gorenje и Shark, на цени от около 28 € до около 135 €.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>
