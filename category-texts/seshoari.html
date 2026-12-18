@@ -1,0 +1,209 @@
+<div class="tmcat-sesh">
+<style>
+.tmcat-sesh{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-sesh h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-sesh h2:first-of-type{margin-top:8px;}
+.tmcat-sesh h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-sesh p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-sesh p strong,.tmcat-sesh li strong{color:var(--tm-dark);}
+.tmcat-sesh a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-sesh a:hover{text-decoration:underline;}
+.tmcat-sesh ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-sesh ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-sesh .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-sesh .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-sesh .tm-tldr p:last-child{margin:0;}
+.tmcat-sesh .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-sesh .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-sesh .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-sesh .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-sesh table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-sesh table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-sesh table.tm-table tr{display:table-row!important;}
+.tmcat-sesh table.tm-table th,.tmcat-sesh table.tm-table td{display:table-cell!important;}
+.tmcat-sesh table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-sesh table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-sesh table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-sesh table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-sesh table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-sesh .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-sesh .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-sesh .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-sesh .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-sesh .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-sesh .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-sesh .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-sesh .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-sesh .tm-arielli p:last-child{margin:0;}
+.tmcat-sesh .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-sesh .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-sesh .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-sesh .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-sesh .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-sesh .tm-faq-item p{margin:0;}
+.tmcat-sesh .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-sesh .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-sesh .tm-footer p:last-child{margin:0;}
+.tmcat-sesh .tm-footer strong{color:#fff;}
+.tmcat-sesh .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-sesh h2{font-size:20px;margin-top:32px;}
+.tmcat-sesh .tm-toc ol{columns:1;}
+.tmcat-sesh .tm-tldr,.tmcat-sesh .tm-footer,.tmcat-sesh .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> В Техмарт има 53 сешоара от 9 марки: Rowenta, Philips, Remington, Dreame, Dyson, AENO, Xiaomi, Shark и Sencor. Цените са от около 18 € до около 610 €. Типичната цена е около 55 €.</p>
+<p>Rowenta е марката с най-много модели, 14, следвана от Philips с 12. Сешоарите с безчетков дигитален мотор, като тези на Dyson и Dreame, са в горната част на ценовия диапазон. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Сешоарите може да видите и в 14-те магазина на Техмарт.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#vidove">Видове сешоари</a></li>
+<li><a href="#motor">Мотор: AC, DC или безчетков</a></li>
+<li><a href="#moshtnost">Мощност и въздушен поток</a></li>
+<li><a href="#temperatura">Температура и йонизация</a></li>
+<li><a href="#nakrayniczi">Накрайници според косата</a></li>
+<li><a href="#udobstvo">Тегло, кабел и удобство</a></li>
+<li><a href="#tehnologii">Функции, които си струват</a></li>
+<li><a href="#marki">Марки в Техмарт</a></li>
+<li><a href="#dostavka">Доставка и грижа</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="vidove">Видове сешоари</h2>
+<p>Сешоарите се различават най-вече по мотора, по теглото и по това колко бързо и колко внимателно сушат. Ето основните видове:</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Тип</th><th>За кого е</th><th>Ключова характеристика</th></tr>
+<tr><td>Класически сешоар</td><td>За всеки ден, къса и средна коса</td><td>Около 1 800–2 200 W, 2–3 степени на температура и скорост</td></tr>
+<tr><td>Сешоар с AC мотор</td><td>Дълга и гъста коса, честа употреба</td><td>По-силен въздушен поток, по-голяма издръжливост, по-тежък</td></tr>
+<tr><td>Компактен или пътен сешоар</td><td>Пътувания, фитнес, малка баня</td><td>Сгъваема дръжка, по-малка мощност</td></tr>
+<tr><td>Сешоар с безчетков дигитален мотор</td><td>Който суши всеки ден и иска бързина и по-малко тегло</td><td>Много високи обороти, лек корпус, контрол на температурата</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Цените в Техмарт са от около 18 € до около 610 € към декември 2026 г. и се променят с промоциите. Актуалната цена е на страницата на всеки модел.</p>
+
+<div class="tm-grid">
+<div class="tm-card"><b>Класически</b><span>Най-голямата група. Добър избор, ако сушите косата няколко пъти седмично и нямате специални изисквания.</span><span class="tm-meta">Типична цена в категорията около 55 €</span></div>
+<div class="tm-card"><b>С AC мотор</b><span>Моторът е като при сешоарите в салоните. Издържа на ежедневна продължителна работа. Обикновено е по-тежък и по-шумен.</span></div>
+<div class="tm-card"><b>С безчетков мотор</b><span>Малък и лек мотор с много високи обороти. Суши бързо с по-ниска температура. Цената е значително по-висока.</span></div>
+</div>
+<p>За оформяне след сушене вижте <a href="https://techmart.bg/presi-za-kosa">пресите за коса</a> и <a href="https://techmart.bg/mashi-i-chetki-za-kosa">машите и четките за коса</a>.</p>
+
+<h2 id="motor">Мотор: AC, DC или безчетков</h2>
+<p><strong>Ако сушите дълга коса всеки ден, вземете сешоар с AC или безчетков мотор.</strong> За къса коса и по-рядка употреба стига обикновеният DC мотор.</p>
+<table class="tm-table">
+<tbody>
+<tr><th>Мотор</th><th>Плюсове</th><th>Минуси</th></tr>
+<tr><td>DC (постоянен ток)</td><td>Лек, компактен, на ниска цена</td><td>По-кратък живот при ежедневна продължителна работа</td></tr>
+<tr><td>AC (променлив ток)</td><td>Силен поток, издръжлив, ползва се в салоните</td><td>По-тежък и по-шумен</td></tr>
+<tr><td>Безчетков дигитален</td><td>Много високи обороти, лек, бързо сушене при по-ниска температура</td><td>Най-висока цена</td></tr>
+</tbody>
+</table>
+<p>Типът мотор обикновено е посочен в характеристиките. Ако не е, AC моторите се познават по по-голямото тегло и по задната част на корпуса, която е по-обемна.</p>
+
+<h2 id="moshtnost">Мощност и въздушен поток</h2>
+<p><strong>Мощност около 2 000–2 200 W е разумна за повечето хора.</strong> Под около 1 600 W сешоарът е по-скоро за пътуване или за къса коса.</p>
+<p>Мощността във ватове показва основно колко силен е нагревателят. Скоростта на сушене зависи и от силата на въздушния поток. Затова сешоар с безчетков мотор около 1 600 W може да суши по-бързо от обикновен с 2 200 W: той духа по-силно и не трябва да нагрява толкова.</p>
+<ul class="tm-list">
+<li><strong>Къса коса:</strong> около 1 600–2 000 W или компактен модел.</li>
+<li><strong>Средна до дълга коса:</strong> около 2 000–2 200 W и поне 2 скорости.</li>
+<li><strong>Много гъста и дълга коса:</strong> AC мотор или безчетков мотор.</li>
+</ul>
+<p>Ориентировъчно: 10 минути сушене със сешоар около 2 000 W харчат около 0,33 kWh, тоест около 5 цента при 0,14 €/kWh.</p>
+
+<h2 id="temperatura">Температура и йонизация</h2>
+<p><strong>Изберете сешоар с поне 2–3 степени на температура и бутон за студен въздух.</strong> Най-горещата степен не е най-добрата за косата: тя е за бързо сваляне на водата в началото.</p>
+<ul class="tm-list">
+<li><strong>Тънка, боядисана или изтощена коса:</strong> средна или ниска температура и по-голямо разстояние.</li>
+<li><strong>Гъста и груба коса:</strong> висока температура в началото, средна в края.</li>
+<li><strong>Студен въздух:</strong> натиснете в края, за да фиксирате прическата и да затворите кутикулата. Косата изглежда по-блестяща.</li>
+<li><strong>Йонизация:</strong> сешоарът отделя отрицателни йони, които намаляват статичното електричество и накъдрянето. Полезна е при суха и пухкава коса.</li>
+<li><strong>Контрол на температурата:</strong> при някои модели сензор следи температурата на въздуха и не позволява прегряване.</li>
+</ul>
+<p>Дръжте сешоара на около 15 см от косата и го движете постоянно. Използвайте спрей за термозащита, ако сушите всеки ден.</p>
+
+<h2 id="nakrayniczi">Накрайници според косата</h2>
+<p><strong>Концентраторът е за права коса, а дифузерът за къдрава.</strong> Повечето сешоари имат поне концентратор, а много модели и дифузер.</p>
+<div class="tm-grid">
+<div class="tm-card"><b>Концентратор</b><span>Тесен накрайник, който насочва въздуха. Ползва се с четка за изправяне и оформяне. Колкото по-тесен е отворът, толкова по-прецизно оформяте.</span></div>
+<div class="tm-card"><b>Дифузер</b><span>Широк накрайник с „пръсти“. Разпръсква въздуха и запазва формата на къдриците, без да ги разрошва. За чуплива и къдрава коса.</span></div>
+<div class="tm-card"><b>Накрайник за изглаждане</b><span>При някои по-скъпи модели. Суши и изглажда едновременно, с по-малко накъдряне.</span></div>
+</div>
+
+<h2 id="udobstvo">Тегло, кабел и удобство</h2>
+<p><strong>Ако сушите дълга коса, теглото е толкова важно, колкото мощността.</strong> Сешоарите обикновено тежат около 300–700 г без кабела. За 10–15 минути сушене разликата се усеща в ръката.</p>
+<ul class="tm-list">
+<li><strong>Кабел:</strong> около 1,8 м е обичайно. При контакт далеч от огледалото търсете около 2,5–3 м.</li>
+<li><strong>Въртящ се кабел</strong> не се усуква при работа.</li>
+<li><strong>Халка за окачване</strong> е удобна в малка баня.</li>
+<li><strong>Сгъваема дръжка</strong> пести място в куфара. Вижте и дали сешоарът работи само на 230 V, ако пътувате извън Европа.</li>
+<li><strong>Шум:</strong> мощните сешоари са по-шумни. Някои модели имат тих режим за сушене вечер.</li>
+</ul>
+
+<h3>Как да сушите косата по-бързо и по-щадящо</h3>
+<ul class="tm-list">
+<li>Първо попийте водата с кърпа, без да търкате. Мократа коса е по-уязвима.</li>
+<li>Започнете на висока температура и силен поток без накрайник, докато косата стане около 70–80% суха.</li>
+<li>Сложете концентратора или дифузера и довършете на средна температура.</li>
+<li>Насочвайте въздуха от корените към краищата. Така кутикулата лежи гладко и косата блести.</li>
+<li>Завършете с бутона за студен въздух.</li>
+</ul>
+
+<h2 id="tehnologii">Функции, които си струват</h2>
+<div class="tm-grid">
+<div class="tm-card"><b>Подвижен филтър</b><span>Филтърът отзад събира прах и косми. Чист филтър пази мотора от прегряване. Ако се сваля, почиствате го за секунди.</span></div>
+<div class="tm-card"><b>Бутон за студен въздух</b><span>Фиксира прическата и намалява риска от прегряване на косата. Задължителен, ако оформяте с четка.</span></div>
+<div class="tm-card"><b>Памет на настройките</b><span>При някои модели сешоарът запомня последната температура и скорост.</span></div>
+<div class="tm-card"><b>Магнитни накрайници</b><span>Слагат се и се въртят лесно. Срещат се при сешоарите с безчетков мотор.</span></div>
+</div>
+
+<h2 id="marki">Марки сешоари в Техмарт</h2>
+<table class="tm-table">
+<tbody>
+<tr><th>Марка</th><th>С какво е известна</th><th>Модели</th></tr>
+<tr><td><a href="https://techmart.bg/rowenta">Rowenta</a></td><td>Широк избор сешоари за всеки ден; марката прави и професионални модели с AC мотор</td><td class="tm-num">14</td></tr>
+<tr><td><a href="https://techmart.bg/philips">Philips</a></td><td>Сешоари за всеки ден, много с йонизация и грижа за косата</td><td class="tm-num">12</td></tr>
+<tr><td>Remington</td><td>Сешоари с различни покрития и накрайници</td><td class="tm-num">8</td></tr>
+<tr><td>Dreame</td><td>Сешоари с високооборотен безчетков мотор</td><td class="tm-num">5</td></tr>
+<tr><td>Dyson</td><td>Сешоари с дигитален мотор и магнитни накрайници</td><td class="tm-num">5</td></tr>
+<tr><td>AENO</td><td>Сешоари с модерен дизайн</td><td class="tm-num">4</td></tr>
+<tr><td><a href="https://techmart.bg/xiaomi">Xiaomi</a></td><td>Леки сешоари с минималистичен дизайн</td><td class="tm-num">2</td></tr>
+<tr><td>Shark</td><td>Сешоари с безчетков мотор</td><td class="tm-num">2</td></tr>
+<tr><td>Sencor</td><td>Сешоар за всеки ден</td><td class="tm-num">1</td></tr>
+</tbody>
+</table>
+
+<h2 id="dostavka">Доставка, плащане и грижа за сешоара</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> при онлайн поръчка над 50 €. Срокът е до 5 работни дни.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната.</strong> Вижте <a href="https://techmart.bg/store/">адресите на магазините</a>.</li>
+<li><strong>Гаранция:</strong> срокът е посочен на страницата на всеки модел.</li>
+</ul>
+<p><strong>Почиствайте филтъра поне веднъж месечно.</strong> Запушеният филтър намалява потока и кара сешоара да прегрява и да се изключва. Не навивайте кабела стегнато около корпуса, защото с времето проводникът се къса при дръжката. Не оставяйте сешоара включен в контакта до мивка или вана.</p>
+
+<h2 id="vaprosi">Често задавани въпроси за сешоарите</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Каква мощност да е сешоарът?</h3><p>За повечето хора около 2 000–2 200 W. За къса коса и пътуване стигат около 1 200–1 600 W. При сешоарите с безчетков мотор мощността е по-ниска, но потокът е силен, затова сушат бързо.</p></div>
+<div class="tm-faq-item"><h3>Струва ли си сешоар с йонизация?</h3><p>Да, ако косата ви се накъдря, пухти или се наелектризира. Йонизацията намалява статичното електричество и прави косата по-гладка. Много съвременни сешоари я имат; вижте характеристиките на модела.</p></div>
+<div class="tm-faq-item"><h3>Защо сешоарите с безчетков мотор са толкова скъпи?</h3><p>Моторът е малък, много бърз и сложен за производство. Дава силен поток при ниско тегло, а сензорите контролират температурата. Ако сушите дълга коса всеки ден, разликата се усеща, но сешоар около 2 000 W върши работа на много по-ниска цена.</p></div>
+<div class="tm-faq-item"><h3>Кой накрайник е за къдрава коса?</h3><p>Дифузерът. Той разпръсква въздуха и запазва формата на къдриците. Използвайте средна температура и ниска скорост.</p></div>
+<div class="tm-faq-item"><h3>Вреди ли сешоарът на косата?</h3><p>Прекалено горещият въздух от близо вреди. Сушете на около 15 см, на средна температура, с движение и с термозащита. Студеният въздух в края намалява щетите.</p></div>
+<div class="tm-faq-item"><h3>Защо сешоарът се изключва сам?</h3><p>Най-често заради запушен филтър или закрит отвор за въздух, при което се задейства защитата от прегряване. Изключете го, почистете филтъра, оставете го да изстине и опитайте пак.</p></div>
+<div class="tm-faq-item"><h3>Какъв сешоар да взема за път?</h3><p>Компактен сешоар със сгъваема дръжка, лек и с по-къс кабел. Ако пътувате извън Европа, вижте дали поддържа и 110–120 V.</p></div>
+<div class="tm-faq-item"><h3>Колко ток харчи сешоарът?</h3><p>Ориентировъчно около 0,3 kWh за 10 минути при около 2 000 W, тоест около 5 цента при 0,14 €/kWh.</p></div>
+<div class="tm-faq-item"><h3>Какъв сешоар за дълга и гъста коса?</h3><p>Модел около 2 200 W с AC мотор или сешоар с безчетков мотор, поне 2 скорости и концентратор. Важни са и ниското тегло и бутонът за студен въздух, защото сушенето трае по-дълго.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Сешоари в Техмарт:</strong> 53 модела от Rowenta, Philips, Remington, Dreame, Dyson, AENO, Xiaomi, Shark и Sencor, от около 18 € до около 610 €. Типична цена около 55 €.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>

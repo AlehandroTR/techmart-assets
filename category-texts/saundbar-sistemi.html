@@ -1,0 +1,169 @@
+<div class="tmcat-sbar">
+<style>
+.tmcat-sbar{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-sbar h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-sbar h2:first-of-type{margin-top:8px;}
+.tmcat-sbar h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-sbar p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-sbar p strong,.tmcat-sbar li strong{color:var(--tm-dark);}
+.tmcat-sbar a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-sbar a:hover{text-decoration:underline;}
+.tmcat-sbar ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-sbar ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-sbar .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-sbar .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-sbar .tm-tldr p:last-child{margin:0;}
+.tmcat-sbar .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-sbar .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-sbar .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-sbar .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-sbar table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-sbar table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-sbar table.tm-table tr{display:table-row!important;}
+.tmcat-sbar table.tm-table th,.tmcat-sbar table.tm-table td{display:table-cell!important;}
+.tmcat-sbar table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-sbar table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-sbar table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-sbar table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-sbar table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-sbar .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-sbar .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-sbar .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-sbar .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-sbar .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-sbar .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-sbar .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-sbar .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-sbar .tm-arielli p:last-child{margin:0;}
+.tmcat-sbar .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-sbar .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-sbar .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-sbar .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-sbar .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-sbar .tm-faq-item p{margin:0;}
+.tmcat-sbar .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-sbar .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-sbar .tm-footer p:last-child{margin:0;}
+.tmcat-sbar .tm-footer strong{color:#fff;}
+.tmcat-sbar .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-sbar h2{font-size:20px;margin-top:32px;}
+.tmcat-sbar .tm-toc ol{columns:1;}
+.tmcat-sbar .tm-tldr,.tmcat-sbar .tm-footer,.tmcat-sbar .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> В Техмарт има 29 саундбара от 6 марки: LG, Sony, JBL, Fenda, Samsung и Xiaomi. Цените са от около 100 € до около 1 700 €. Типичната цена на саундбар при нас е около 300 €.</p>
+<p>Най-много модели има LG – 10 саундбара. Саундбарът се свързва с телевизора през HDMI eARC/ARC или оптичен кабел и се управлява с дистанционното на телевизора. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Можете да ги чуете в 14-те ни магазина в страната.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#vidove">Видове саундбари по канали</a></li>
+<li><a href="#svarzvane">Свързване с телевизора</a></li>
+<li><a href="#dolby-atmos">Dolby Atmos и съраунд</a></li>
+<li><a href="#razmer">Размер и място</a></li>
+<li><a href="#tehnologii">Функции, които си струват</a></li>
+<li><a href="#marki">Марки в Техмарт</a></li>
+<li><a href="#dostavka">Доставка и плащане</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="vidove">Видове саундбари по канали</h2>
+<p>Числата като 2.1 или 5.1.2 показват колко канала има системата. Първото число са основните канали, второто – субуфер, а третото – говорители, насочени към тавана за Dolby Atmos.</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Конфигурация</th><th>За кого е</th><th>Какво получавате</th></tr>
+<tr><td>2.0 / 2.1</td><td>Спалня, малък хол, по-ясен звук от телевизора</td><td>Стерео звук; при 2.1 – отделен субуфер за бас</td></tr>
+<tr><td>3.1</td><td>Хора, които трудно разбират диалога във филмите</td><td>Отделен централен канал за гласове</td></tr>
+<tr><td>5.1 и повече</td><td>Хол, филми и сериали</td><td>Задни колони за звук около вас</td></tr>
+<tr><td>x.x.2 / x.x.4 (Dolby Atmos)</td><td>Домашно кино</td><td>Говорители нагоре за звук отгоре, например хеликоптер над главата</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Цените в категорията са от около 100 € до около 1 700 €, към декември 2026 г., и се променят с промоциите. Актуалната цена е на страницата на всеки модел.</p>
+
+<div class="tm-grid">
+<div class="tm-card"><b>Саундбар със субуфер</b><span>Най-честият избор. Субуферът е отделна кутия, обикновено безжична, която се слага на пода до дивана или телевизора.</span></div>
+<div class="tm-card"><b>Саундбар „всичко в едно“</b><span>Без отделен субуфер. Заема по-малко място и е по-лесен за монтаж. Басът е по-слаб, но за спалня и малък хол често е достатъчен.</span></div>
+<div class="tm-card"><b>Система със задни колони</b><span>Към саундбара и субуфера има две малки колони зад дивана. При някои модели задните колони се купуват отделно по-късно.</span></div>
+</div>
+
+<h2 id="svarzvane">Свързване с телевизора</h2>
+<p><strong>Свържете саундбара към HDMI входа на телевизора, обозначен с eARC или ARC.</strong> Така звукът минава по един кабел, а саундбарът се включва и сменя силата си с дистанционното на телевизора (функция HDMI-CEC).</p>
+<table class="tm-table">
+<tbody>
+<tr><th>Връзка</th><th>Какво пренася</th><th>Кога да я ползвате</th></tr>
+<tr><td>HDMI eARC</td><td>Всички формати, включително Dolby Atmos без компресия</td><td>Най-добрият вариант при нов телевизор</td></tr>
+<tr><td>HDMI ARC</td><td>Звук с компресия, при много модели и Dolby Atmos в Dolby Digital Plus</td><td>По-стари телевизори без eARC</td></tr>
+<tr><td>Оптичен кабел</td><td>Стерео и съраунд 5.1 с компресия; без Dolby Atmos</td><td>Телевизор без ARC</td></tr>
+<tr><td>Bluetooth</td><td>Музика от телефона; при някои модели и звук от телевизора</td><td>Слушане на музика</td></tr>
+</tbody>
+</table>
+<p>Ако имате конзола или приемник, свържете ги към телевизора, а саундбара – към неговия eARC/ARC вход. Някои саундбари имат и HDMI вход за пренасочване на картината.</p>
+
+<h2 id="dolby-atmos">Dolby Atmos и съраунд звук</h2>
+<p><strong>Dolby Atmos добавя звук отгоре и около вас, но ефектът зависи от стаята и от говорителите.</strong> Най-убедителен е при саундбари с говорители, насочени нагоре (x.x.2 или x.x.4), и таван на нормална височина. Наклонен, много висок или дървен таван отразява звука по-слабо.</p>
+<p>За Dolby Atmos са нужни три неща: съдържание в Atmos (например в Netflix или Disney+ при съответния абонамент, или на Blu-ray), телевизор, който го подава, и eARC или поддържан ARC. DTS:X е подобен формат, който се среща на Blu-ray дискове. Проверете в характеристиките дали саундбарът го поддържа.</p>
+
+<h2 id="razmer">Размер и място</h2>
+<p><strong>Изберете саундбар, който не е по-широк от телевизора.</strong> 55-инчовият телевизор е широк около 122–124 см, а 65-инчовият – около 145 см. По-малкият саундбар изглежда добре, но твърде широкият стърчи.</p>
+<ul class="tm-list">
+<li><strong>Височина:</strong> ако саундбарът стои пред телевизора на шкафа, премерете разстоянието от шкафа до долния ръб на екрана. Висок саундбар може да закрие част от картината или IR сензора на телевизора.</li>
+<li><strong>Монтаж на стена:</strong> много модели идват със скоба за стена. Поставете го на 5–10 см под телевизора.</li>
+<li><strong>Субуфер:</strong> стои на пода. Близо до стена или в ъгъл басът е по-силен.</li>
+</ul>
+
+<h2 id="tehnologii">Функции, които си струват</h2>
+<div class="tm-grid">
+<div class="tm-card"><b>Подобряване на диалога</b><span>Режим, който усилва гласовете спрямо музиката и ефектите. Полезен вечер и за по-възрастни хора.</span></div>
+<div class="tm-card"><b>Нощен режим</b><span>Намалява разликата между тихите и силните сцени, за да не будите съседите.</span></div>
+<div class="tm-card"><b>Калибриране за стаята</b><span>Саундбарът измерва стаята с микрофон и нагласява звука. Различните марки го наричат различно.</span></div>
+<div class="tm-card"><b>Работа заедно с телевизора</b><span>При телевизор и саундбар от една марка някои модели използват и говорителите на телевизора едновременно. При Samsung функцията е Q-Symphony, при LG – WOW Orchestra.</span></div>
+<div class="tm-card"><b>Wi-Fi, Chromecast, AirPlay</b><span>Музика от стрийминг услуги директно през Wi-Fi, с по-добро качество от Bluetooth. Наличността зависи от модела.</span></div>
+</div>
+
+<h2 id="marki">Марки саундбари в Техмарт</h2>
+<table class="tm-table">
+<tbody>
+<tr><th>Марка</th><th>С какво е известна</th><th>Модели</th></tr>
+<tr><td><a href="https://techmart.bg/lg">LG</a></td><td>Саундбари от 2.1 до системи с Dolby Atmos; работят заедно с телевизорите LG</td><td class="tm-num">10</td></tr>
+<tr><td><a href="https://techmart.bg/sony">Sony</a></td><td>Саундбари с обработка за съраунд звук; съвместимост с телевизорите BRAVIA</td><td class="tm-num">8</td></tr>
+<tr><td>JBL</td><td>Мощен звук и модели с подвижни задни колони при някои серии</td><td class="tm-num">4</td></tr>
+<tr><td>Fenda</td><td>Саундбари за телевизор и компютър</td><td class="tm-num">3</td></tr>
+<tr><td><a href="https://techmart.bg/samsung">Samsung</a></td><td>Q-Symphony с телевизорите Samsung, модели с Dolby Atmos</td><td class="tm-num">3</td></tr>
+<tr><td><a href="https://techmart.bg/xiaomi">Xiaomi</a></td><td>Още вариант на саундбар в категорията</td><td class="tm-num">1</td></tr>
+</tbody>
+</table>
+<p>Още не сте избрали телевизор? Вижте <a href="https://techmart.bg/televizori">телевизорите</a> в Техмарт. За музика в стаята без телевизор вижте <a href="https://techmart.bg/audio-sistemi">аудио системите</a>.</p>
+
+<h2 id="dostavka">Доставка и плащане</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> до всяка точка на страната при онлайн поръчка над 50 €. Срокът е до 5 работни дни.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната.</strong> Вижте <a href="https://techmart.bg/store/">адресите на магазините</a>.</li>
+<li><strong>Гаранция:</strong> срокът зависи от марката и модела. Посочен е на страницата на всеки саундбар.</li>
+</ul>
+<p><strong>След свързване изключете високоговорителите на телевизора</strong> или изберете в менюто за звук „външни говорители / HDMI ARC“. Включете HDMI-CEC в настройките на телевизора – при различните марки се казва различно, например Anynet+, SimpLink или BRAVIA Sync. Обновете софтуера на саундбара от приложението му, ако има такова.</p>
+
+<h2 id="vaprosi">Често задавани въпроси за саундбарите</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Струва ли си саундбар?</h3><p>Да, ако гледате филми, спорт или сериали. Говорителите на тънкия телевизор са малки и звукът им е слаб, особено басът и диалогът. Дори саундбар 2.1 прави ясна разлика.</p></div>
+<div class="tm-faq-item"><h3>Трябва ли ми субуфер?</h3><p>За филми и музика с бас – да. Без субуфер експлозиите и музиката звучат по-плоско. Ако живеете в панелен блок или ползвате саундбара в спалня, модел без субуфер или с регулируем бас може да е по-подходящ.</p></div>
+<div class="tm-faq-item"><h3>Кой саундбар да взема за телевизор LG или Samsung?</h3><p>Всеки саундбар с HDMI ARC работи с всеки телевизор с ARC. Саундбарът от същата марка обаче дава допълнителни функции, като общо използване на говорителите и по-лесно управление.</p></div>
+<div class="tm-faq-item"><h3>Какво е eARC и има ли разлика с ARC?</h3><p>eARC е по-новата версия с по-голяма пропускателна способност. Пренася звук без компресия, включително Dolby Atmos в TrueHD. Обикновеният ARC пренася звук с компресия.</p></div>
+<div class="tm-faq-item"><h3>Мога ли да свържа саундбар към телевизор без HDMI ARC?</h3><p>Да, с оптичен кабел, ако телевизорът има оптичен изход. Някои модели се свързват и по Bluetooth. Тогава управлението с дистанционното на телевизора може да не работи.</p></div>
+<div class="tm-faq-item"><h3>Колко голям саундбар да избера?</h3><p>Не по-широк от телевизора. За 55″ това е до около 120 см, за 65″ – до около 145 см. Премерете и височината, за да не закрива екрана.</p></div>
+<div class="tm-faq-item"><h3>Защо звукът изостава от картината?</h3><p>Причината обикновено е обработката на звука. В настройките на саундбара или телевизора има синхронизация на звука (AV Sync или Lip Sync). Помага и свързване през HDMI eARC/ARC вместо Bluetooth.</p></div>
+<div class="tm-faq-item"><h3>Мога ли да слушам музика от телефона на саундбара?</h3><p>Да, почти всички модели имат Bluetooth. По-скъпите имат и Wi-Fi с Chromecast или AirPlay за по-добро качество.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Саундбари в Техмарт:</strong> 29 модела от LG, Sony, JBL, Fenda, Samsung и Xiaomi. От компактни 2.1 модели до системи с Dolby Atmos и задни колони.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>

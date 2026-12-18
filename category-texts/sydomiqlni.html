@@ -1,0 +1,213 @@
+<div class="tmcat-sdm">
+<style>
+.tmcat-sdm{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-sdm h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-sdm h2:first-of-type{margin-top:8px;}
+.tmcat-sdm h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-sdm p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-sdm p strong,.tmcat-sdm li strong{color:var(--tm-dark);}
+.tmcat-sdm a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-sdm a:hover{text-decoration:underline;}
+.tmcat-sdm ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-sdm ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-sdm .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-sdm .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-sdm .tm-tldr p:last-child{margin:0;}
+.tmcat-sdm .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-sdm .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-sdm .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-sdm .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-sdm table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-sdm table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-sdm table.tm-table tr{display:table-row!important;}
+.tmcat-sdm table.tm-table th,.tmcat-sdm table.tm-table td{display:table-cell!important;}
+.tmcat-sdm table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-sdm table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-sdm table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-sdm table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-sdm table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-sdm .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-sdm .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-sdm .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-sdm .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-sdm .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-sdm .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-sdm .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-sdm .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-sdm .tm-arielli p:last-child{margin:0;}
+.tmcat-sdm .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-sdm .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-sdm .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-sdm .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-sdm .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-sdm .tm-faq-item p{margin:0;}
+.tmcat-sdm .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-sdm .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-sdm .tm-footer p:last-child{margin:0;}
+.tmcat-sdm .tm-footer strong{color:#fff;}
+.tmcat-sdm .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-sdm h2{font-size:20px;margin-top:32px;}
+.tmcat-sdm .tm-toc ol{columns:1;}
+.tmcat-sdm .tm-tldr,.tmcat-sdm .tm-footer,.tmcat-sdm .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> В Техмарт има 67 съдомиялни машини от 7 марки: 30 свободностоящи и 37 за вграждане. Марките са Whirlpool, Bosch, Gorenje, AEG, Electrolux, Samsung и собствената ни марка Arielli. Свободностоящите съдомиялни струват от около 215 € до около 630 €, а типичната цена на 60-сантиметров модел е около 395 €. Съдомиялните за вграждане са от около 270 € до около 1 150 €.</p>
+<p>Най-много модели има при <a href="https://techmart.bg/sydomiqlni-za-vgr.-60sm">съдомиялните за вграждане 60 см</a> – 21 модела. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Съдомиялните могат да се видят на живо в 14-те магазина Техмарт в страната.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#vidove">Видове съдомиялни и цени</a></li>
+<li><a href="#shirina">60 или 45 см: колко комплекта</a></li>
+<li><a href="#vgrazhdane">Свободностояща или за вграждане</a></li>
+<li><a href="#energien-klas">Ток, вода и енергиен клас</a></li>
+<li><a href="#shum">Колко шумна е машината</a></li>
+<li><a href="#tehnologii">Функции, които си струват</a></li>
+<li><a href="#marki">Марки съдомиялни в Техмарт</a></li>
+<li><a href="#svarzvane">Свързване и първо пускане</a></li>
+<li><a href="#dostavka">Доставка и плащане</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="vidove">Видове съдомиялни и колко струват</h2>
+<p>Първо решете две неща: каква ширина ви трябва и дали машината ще стои свободно, или ще се скрие в кухненския шкаф. Ето какво има в Техмарт:</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Тип</th><th>За кого е</th><th>Капацитет</th><th>Цени в Техмарт</th></tr>
+<tr><td><a href="https://techmart.bg/sydomiqlni-60sm">Свободностояща 60 см</a></td><td>Семейства от 3 и повече души</td><td class="tm-num">обикновено 12–15 комплекта</td><td class="tm-num">299 – 630 €</td></tr>
+<tr><td><a href="https://techmart.bg/sydomiqlni-45sm">Свободностояща 45 см</a></td><td>1–3 души, тесни кухни</td><td class="tm-num">обикновено 9–11 комплекта</td><td class="tm-num">285 – 590 €</td></tr>
+<tr><td><a href="https://techmart.bg/sydomiqlni-kompaktni">Компактна (настолна)</a></td><td>1–2 души, квартира, вила, офис</td><td class="tm-num">обикновено 6 комплекта</td><td class="tm-num">214 – 409 €</td></tr>
+<tr><td><a href="https://techmart.bg/sydomiqlni-za-vgr.-60sm">За вграждане 60 см</a></td><td>Нова кухня с единен вид, семейства</td><td class="tm-num">обикновено 12–15 комплекта</td><td class="tm-num">269 – 1 150 €</td></tr>
+<tr><td><a href="https://techmart.bg/sydomiqlni-za-vgr.-45sm">За вграждане 45 см</a></td><td>Малки кухни с вграден модул 45 см</td><td class="tm-num">обикновено 9–11 комплекта</td><td class="tm-num">299 – 740 €</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Цените са към декември 2026 г. и се променят с промоциите. Актуалната цена е на страницата на всеки модел.</p>
+
+<div class="tm-grid">
+<div class="tm-card"><b>Свободностояща 60 см</b><span>Стандартният размер 60 × 60 × 85 см. Побира съдовете от целия ден на семейство от четирима. Има собствен горен плот и стои като отделен уред.</span><span class="tm-meta">13 модела · средна цена около 395 €</span></div>
+<div class="tm-card"><b>Свободностояща 45 см</b><span>Със същата височина и дълбочина, но по-тясна. Пуска се по-често, но заема с 15 см по-малко място. Подходяща за двойка или малко семейство.</span><span class="tm-meta">12 модела · средна цена около 370 €</span></div>
+<div class="tm-card"><b>Компактна</b><span>Стои на кухненския плот, висока е около 45 см. Не изисква шкаф и се свързва към крана на мивката. Удобна е, когато няма място за голяма машина.</span><span class="tm-meta">средна цена около 225 €</span></div>
+<div class="tm-card"><b>За вграждане</b><span>Влиза в ниша под плота и се покрива с вратата на кухнята. Купува се по размера на нишата: 60 или 45 см ширина. Вижте и всички <a href="https://techmart.bg/sydomiqlni-za-vgrazhdane">съдомиялни за вграждане</a>.</span><span class="tm-meta">37 модела · 21 за ниша 60 см, 16 за ниша 45 см</span></div>
+</div>
+
+<h2 id="shirina">60 или 45 см: колко комплекта ви трябват</h2>
+<p><strong>За 3 и повече души вземете 60 см, за 1–2 души стига 45 см или компактна.</strong> Капацитетът се мери в стандартни комплекти. Един комплект е приборите и съдовете на един човек за едно хранене: чинии, чаша, прибори.</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Домакинство</th><th>Капацитет</th><th>Подходящ тип</th></tr>
+<tr><td>1–2 души</td><td class="tm-num">6–9 комплекта</td><td>Компактна или 45 см</td></tr>
+<tr><td>2–3 души</td><td class="tm-num">9–11 комплекта</td><td>45 см свободностояща или за вграждане</td></tr>
+<tr><td>3–5 души</td><td class="tm-num">12–14 комплекта</td><td>60 см свободностояща или за вграждане</td></tr>
+<tr><td>5+ души, много готвене</td><td class="tm-num">14–16 комплекта</td><td>60 см с трета кошница</td></tr>
+</tbody>
+</table>
+<p>Тенджерите и тавите заемат много място. Ако готвите всеки ден, по-широката машина е по-удобна, дори за двама. По-голямата машина не харчи двойно: 60-сантиметровият модел изразходва малко повече вода и ток на цикъл, но мие повече съдове наведнъж.</p>
+
+<h2 id="vgrazhdane">Свободностояща или за вграждане</h2>
+<p><strong>Ако кухнята вече е готова, вземете свободностояща. Ако правите нова кухня, планирайте модел за вграждане.</strong> Свободностоящата има собствен плот и панели и може да се премести. Моделът за вграждане няма външен корпус и се монтира в ниша под работния плот.</p>
+<ul class="tm-list">
+<li><strong>Напълно вграждаема:</strong> вратата е изцяло покрита с панел от кухнята. Панелът за управление е на горния ръб на вратата и се вижда само когато е отворена.</li>
+<li><strong>Частично вграждаема:</strong> панелът за управление остава видим отпред, а под него се слага мебелна вратичка.</li>
+<li><strong>Ниша:</strong> ширина 60 или 45 см, височина обикновено 82–87 см (регулира се с крачетата), дълбочина около 55 см. Точните мерки са в инструкцията за монтаж на всеки модел.</li>
+</ul>
+<p>Някои свободностоящи модели имат сваляем горен плот и влизат под работен плот. Проверете височината без плота в характеристиките.</p>
+
+<h2 id="energien-klas">Колко ток и вода харчи съдомиялната</h2>
+<p><strong>Модерна 60-сантиметрова съдомиялна изразходва около 9–11 литра вода и под 1 kWh ток на цикъл в програма Eco.</strong> От 2021 г. енергийният етикет в ЕС е по скалата от A до G. На него пише разходът на ток за 100 цикъла, литрите вода на цикъл, продължителността на програмата Eco, капацитетът в комплекти и шумът.</p>
+<p>Ориентировъчно сметка за 60-сантиметрова машина с 13 комплекта, пусната около 250 пъти годишно (5 пъти седмично), при цена около 0,14 €/kWh:</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Енергиен клас</th><th>Ток на 100 цикъла</th><th>Сметка за ток годишно</th></tr>
+<tr><td>B</td><td class="tm-num">около 60 kWh</td><td class="tm-num">около 21 €</td></tr>
+<tr><td>C</td><td class="tm-num">около 70 kWh</td><td class="tm-num">около 25 €</td></tr>
+<tr><td>D</td><td class="tm-num">около 80 kWh</td><td class="tm-num">около 28 €</td></tr>
+<tr><td>E</td><td class="tm-num">около 90 kWh</td><td class="tm-num">около 32 €</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Изчислението е ориентировъчно. Точният разход е на енергийния етикет на модела, а цената на тока зависи от тарифата ви.</p>
+<p>Разликата между два съседни класа е около 3–4 € годишно. За 10 години това са 30–40 €. Ако по-икономичният модел е много по-скъп, той няма да се изплати само от тока. Важи и обратното: при близки цени вземете по-ниския разход.</p>
+<p>Програмата Eco е най-икономичната, но и най-дългата – често 3–4 часа. Тя пести ток, защото мие на по-ниска температура и по-дълго. За ежедневно миене това е правилният избор.</p>
+
+<h2 id="shum">Колко шумна е съдомиялната</h2>
+<p><strong>Под 44 dB машината е тиха, а под 42 dB е подходяща и за отворена кухня към хола.</strong> Шумът е на енергийния етикет с клас от A до D. По регламента на ЕС клас A е под 39 dB, B е от 39 до 44 dB, C е от 45 до 50 dB, а D е 51 dB и повече.</p>
+<p>Ако пускате машината нощем или живеете в малко жилище, сравнявайте първо по шума. Нощната или тихата програма, ако я има, намалява шума още с няколко децибела за сметка на по-дълго миене.</p>
+
+<h2 id="tehnologii">Функции, които си струва да имате</h2>
+<div class="tm-grid">
+<div class="tm-card"><b>Защита от теч (AquaStop)</b><span>Клапан на маркуча спира водата, ако маркучът се спука или в основата на машината протече вода. Особено важно е при модел за вграждане, където теч се забелязва късно.</span></div>
+<div class="tm-card"><b>Трета кошница или чекмедже</b><span>Плитко чекмедже най-отгоре за прибори и черпаци. Освобождава долната кошница за чинии и тенджери.</span></div>
+<div class="tm-card"><b>Автоматична програма</b><span>Сензор отчита колко е замърсена водата и сам избира температура и време. Не мислите коя програма да пуснете.</span></div>
+<div class="tm-card"><b>Половин зареждане</b><span>Мие само горната или само долната кошница. Полезно е, когато няма съдове за цяла машина, а не искате да чакате.</span></div>
+<div class="tm-card"><b>Отваряне на вратата накрая</b><span>В края на програмата вратата се открехва сама. Парата излиза и съдовете съхнат по-добре, особено пластмасата.</span></div>
+<div class="tm-card"><b>Отложен старт</b><span>Пускате машината вечер, а тя тръгва след няколко часа. Удобно е при двутарифен електромер.</span></div>
+</div>
+<p>При напълно вграждаемите модели вижте дали има <strong>светлинен индикатор на пода</strong>. Вратата е затворена и не виждате дисплея, а светлината показва, че машината работи.</p>
+
+<h2 id="marki">Марки съдомиялни в Техмарт</h2>
+<p>Съдомиялните в Техмарт са от 7 марки. Броят включва свободностоящите и моделите за вграждане:</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Марка</th><th>Какво предлага</th><th>Модели</th></tr>
+<tr><td><a href="https://techmart.bg/whirlpool">Whirlpool</a></td><td>Най-много модели за вграждане 60 см при нас, плюс свободностоящи 45 и 60 см</td><td class="tm-num">17</td></tr>
+<tr><td><a href="https://techmart.bg/bosch">Bosch</a></td><td>Германска марка; голям избор за вграждане 45 и 60 см</td><td class="tm-num">15</td></tr>
+<tr><td><a href="https://techmart.bg/gorenje">Gorenje</a></td><td>Словенска марка; свободностоящи 45 и 60 см и модели за вграждане</td><td class="tm-num">12</td></tr>
+<tr><td><a href="https://techmart.bg/arielli">Arielli</a></td><td>Собствената марка на Техмарт; във всички формати, включително компактни</td><td class="tm-num">10</td></tr>
+<tr><td><a href="https://techmart.bg/aeg">AEG</a></td><td>Свободностоящи, компактна и модели за вграждане</td><td class="tm-num">8</td></tr>
+<tr><td><a href="https://techmart.bg/electrolux">Electrolux</a></td><td>Модели за вграждане 45 и 60 см</td><td class="tm-num">4</td></tr>
+<tr><td><a href="https://techmart.bg/samsung">Samsung</a></td><td>Модел за вграждане 60 см</td><td class="tm-num">1</td></tr>
+</tbody>
+</table>
+
+<div class="tm-arielli">
+<span class="tm-badge">Само в Техмарт</span>
+<p><strong>Arielli</strong> е собствената марка на Техмарт. При съдомиялните я има във всички формати: компактни, свободностоящи 45 и 60 см и за вграждане. Сред компактните тя е с най-много модели.</p>
+<p>Купуваме Arielli директно от производителите, без посредници. Затова цената е по-ниска от тази на сравним модел с известно име. Добър вариант е за наем, вила или първо жилище.</p>
+</div>
+
+<h2 id="svarzvane">Свързване и първо пускане</h2>
+<p><strong>Съдомиялната се свързва към студена вода, към канализацията и към контакт със заземяване.</strong> Подгответе трите връзки преди доставката:</p>
+<ul class="tm-list">
+<li><strong>Вода:</strong> кран за студена вода с резба ¾" под мивката. Някои модели допускат и топла вода – вижте инструкцията.</li>
+<li><strong>Отток:</strong> маркучът се връзва към сифона на мивката с отклонение или към отделен канал. Маркучите обикновено са около 1,5 м, затова машината е най-удобно до мивката.</li>
+<li><strong>Ток:</strong> отделен контакт със заземяване. Не ползвайте разклонител – машината загрява вода и тегли голяма мощност.</li>
+</ul>
+<p><strong>Преди първото миене сложете специална сол</strong> в резервоара на дъното, ако машината има омекотител. Настройте твърдостта на водата според информацията от местното ВиК. Солта пази нагревателя от котлен камък, а препаратът за изплакване помага на съдовете да изсъхнат без петна. <a href="https://techmart.bg/preparati">Таблетки, сол и препарати</a> има в Техмарт.</p>
+<p>Почиствайте филтъра на дъното на 1–2 седмици. Веднъж месечно пуснете празна машина на гореща програма с препарат за почистване. Така няма миризма и водата се оттича нормално.</p>
+
+<h2 id="dostavka">Доставка, качване и плащане</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> до всяка точка на страната при онлайн поръчка над 50 €. Срокът е до 5 работни дни.</li>
+<li><strong>Качване до етаж</strong> срещу такса в градовете, в които има магазин Техмарт.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната.</strong> Вижте <a href="https://techmart.bg/store/">адресите на магазините</a>.</li>
+<li><strong>Гаранция:</strong> срокът е посочен на страницата на всеки модел. Може да се добави и <a href="https://techmart.bg/udylzhena-garanciq">удължена гаранция</a>.</li>
+</ul>
+
+<h2 id="vaprosi">Често задавани въпроси за съдомиялните</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Коя съдомиялна да избера за семейство от 4 души?</h3><p>Съдомиялна 60 см с 13–14 комплекта. Тя побира съдовете от целия ден и обикновено се пуска веднъж дневно. В Техмарт свободностоящите 60-сантиметрови модели са от около 300 €, а за вграждане – от около 270 €.</p></div>
+<div class="tm-faq-item"><h3>Съдомиялната пести ли вода в сравнение с миенето на ръка?</h3><p>Да, когато е пълна. Модерна 60-сантиметрова машина използва около 9–11 литра на цикъл в програма Eco за 12–14 комплекта. При миене на ръка под течаща вода за същото количество съдове обикновено отива много повече.</p></div>
+<div class="tm-faq-item"><h3>Колко ток харчи съдомиялната на месец?</h3><p>При 20 пускания месечно в Eco една 60-сантиметрова машина харчи около 12–18 kWh, тоест около 1,7–2,5 € при цена около 0,14 €/kWh. Сметката е ориентировъчна. Точният разход на 100 цикъла е на енергийния етикет.</p></div>
+<div class="tm-faq-item"><h3>Защо програмата Eco продължава 3–4 часа?</h3><p>Защото мие на по-ниска температура и по-дълго, което пести ток. Съдовете излизат също толкова чисти. Ако бързате, ползвайте бърза програма, но тя харчи повече ток.</p></div>
+<div class="tm-faq-item"><h3>Мога ли да вградя свободностояща съдомиялна?</h3><p>Само ако моделът има сваляем горен плот и мерките позволяват. Тогава влиза под работния плот, но вратата ѝ остава видима. За пълно скриване зад мебелна врата ви трябва модел за вграждане.</p></div>
+<div class="tm-faq-item"><h3>Трябва ли сол, ако ползвам таблетки „всичко в едно“?</h3><p>При твърда вода – да. Таблетките омекотяват водата само частично. Солта поддържа омекотителя на машината и пази нагревателя от котлен камък.</p></div>
+<div class="tm-faq-item"><h3>Колко шумна трябва да е съдомиялната за отворена кухня?</h3><p>Под 42 dB. Машини около 44 dB са тихи, но се чуват в стая с телевизор. Шумът е на енергийния етикет и в характеристиките на всеки модел.</p></div>
+<div class="tm-faq-item"><h3>Какво означава „комплект“ съдове?</h3><p>Това е стандартна мярка за капацитет: съдовете и приборите на един човек за едно хранене. Машина с 13 комплекта побира приблизително толкова. Тенджерите и тавите намаляват реалния капацитет.</p></div>
+<div class="tm-faq-item"><h3>Мога ли да мия тигани, ножове и дървени дъски?</h3><p>Дървото и чугунът не се мият в съдомиялна – напукват се или ръждясват. Острите ножове губят острота по-бързо. За тиганите с покритие вижте указанията на производителя на съда.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Съдомиялни в Техмарт:</strong> 67 модела от Whirlpool, Bosch, Gorenje, AEG, Electrolux, Samsung и Arielli. Свободностоящи 60 и 45 см, компактни настолни и модели за вграждане в ниша 60 и 45 см.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>

@@ -1,0 +1,143 @@
+<div class="tmcat-akol">
+<style>
+.tmcat-akol{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-akol h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-akol h2:first-of-type{margin-top:8px;}
+.tmcat-akol h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-akol p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-akol p strong,.tmcat-akol li strong{color:var(--tm-dark);}
+.tmcat-akol a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-akol a:hover{text-decoration:underline;}
+.tmcat-akol ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-akol ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-akol .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-akol .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-akol .tm-tldr p:last-child{margin:0;}
+.tmcat-akol .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-akol .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-akol .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-akol .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-akol table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-akol table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-akol table.tm-table tr{display:table-row!important;}
+.tmcat-akol table.tm-table th,.tmcat-akol table.tm-table td{display:table-cell!important;}
+.tmcat-akol table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-akol table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-akol table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-akol table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-akol table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-akol .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-akol .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-akol .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-akol .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-akol .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-akol .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-akol .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-akol .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-akol .tm-arielli p:last-child{margin:0;}
+.tmcat-akol .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-akol .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-akol .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-akol .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-akol .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-akol .tm-faq-item p{margin:0;}
+.tmcat-akol .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-akol .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-akol .tm-footer p:last-child{margin:0;}
+.tmcat-akol .tm-footer strong{color:#fff;}
+.tmcat-akol .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-akol h2{font-size:20px;margin-top:32px;}
+.tmcat-akol .tm-toc ol{columns:1;}
+.tmcat-akol .tm-tldr,.tmcat-akol .tm-footer,.tmcat-akol .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> Активните колони имат вграден усилвател и се включват директно към компютър, телевизор, телефон или грамофон с предусилвател. В момента в Техмарт има модели на Fenda и XMART на цени от около 60 € до около 185 €.</p>
+<p>За бюро стигат компактни колони 2.0, а за стая с повече бас – система 2.1 със субуфер. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Имаме 14 магазина в страната.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#kakvo-sa">Какво са активните колони</a></li>
+<li><a href="#vidove">2.0 или 2.1</a></li>
+<li><a href="#vrazki">Връзки и Bluetooth</a></li>
+<li><a href="#moshtnost">Мощност и размер</a></li>
+<li><a href="#postavyane">Как да ги поставите</a></li>
+<li><a href="#dostavka">Доставка и плащане</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="kakvo-sa">Какво са активните колони</h2>
+<p><strong>Активна колона е колона с вграден усилвател.</strong> Включвате я в контакта и я свързвате с източника на звук – не ви трябва отделен усилвател или ресийвър. Пасивните колони, обратно, работят само с външен усилвател.</p>
+<p>Активните колони са удобни за компютър, лаптоп, телевизор без саундбар, грамофон с вграден предусилвател и музика от телефона. Обикновено едната колона съдържа усилвателя и бутоните, а другата се свързва с нея с кабел.</p>
+
+<div class="tm-grid">
+<div class="tm-card"><b>Колони за бюро</b><span>Малки колони 2.0 до монитора. Много по-добър звук от вградените говорители на лаптопа и монитора.</span></div>
+<div class="tm-card"><b>Колони за рафт</b><span>По-големи колони за стая. Свирят музика от телефона по Bluetooth или от телевизора по кабел.</span></div>
+<div class="tm-card"><b>Колона за събирания</b><span>Единично тяло с повече мощност, понякога със светлини и вход за микрофон. За по-голям избор вижте <a href="https://techmart.bg/audio-sistemi">аудио системите</a>.</span></div>
+</div>
+<p class="tm-note">Цените са към декември 2026 г. и се променят с промоциите. Актуалната цена е на страницата на всеки модел.</p>
+
+<h2 id="vidove">2.0 или 2.1</h2>
+<p><strong>За бюро и малка стая изберете 2.0, за филми и музика с бас – 2.1.</strong> Системата 2.0 има две колони – лява и дясна. При 2.1 към тях има и субуфер – отделна кутия за ниските тонове, която обикновено стои на пода.</p>
+<table class="tm-table">
+<tbody>
+<tr><th>Система</th><th>За кого е</th><th>Плюсове</th><th>Минуси</th></tr>
+<tr><td>2.0</td><td>Бюро, спалня, малък хол</td><td>Заема малко място, чисто стерео</td><td>По-малко бас при малките модели</td></tr>
+<tr><td>2.1</td><td>Игри, филми, електронна музика</td><td>Плътен бас, малки сателитни колони</td><td>Субуферът заема място на пода</td></tr>
+</tbody>
+</table>
+
+<h2 id="vrazki">Връзки и Bluetooth</h2>
+<p><strong>Проверете какви изходи има уредът, който ще свързвате.</strong> Най-честите връзки са:</p>
+<ul class="tm-list">
+<li><strong>3,5 мм жак (AUX):</strong> за компютър, лаптоп и телефон с жак за слушалки.</li>
+<li><strong>RCA (червен и бял чинч):</strong> за грамофон с предусилвател, CD плейър и по-стари уреди.</li>
+<li><strong>Оптичен вход:</strong> за телевизор; цифров звук без шум.</li>
+<li><strong>Bluetooth:</strong> музика от телефона без кабел, обикновено до около 10 м.</li>
+<li><strong>USB:</strong> при някои модели – захранване от компютъра или възпроизвеждане от флашка.</li>
+</ul>
+<p>Свързвате ги с грамофон? Ако грамофонът няма вграден предусилвател (phono stage), ще ви трябва отделен. Вижте <a href="https://techmart.bg/gramofoni">грамофоните</a> в Техмарт.</p>
+
+<h2 id="moshtnost">Мощност и размер</h2>
+<p><strong>Гледайте RMS мощността – тя показва реалната продължителна мощност.</strong> За бюро 10–30 W RMS общо са напълно достатъчни, защото слушате от по-малко от метър. За стая от 15–20 м² търсете колони с по-голям нискочестотен говорител и няколко десетки вата RMS.</p>
+<p>По-големият нискочестотен говорител (вуфер) дава по-плътен бас. Колоните с 4-инчов вуфер са подходящи за бюро, а с 5–6-инчов – за стая. Пиковата мощност (PMPO) често е многократно по-голямо число и не е добро сравнение.</p>
+
+<h2 id="postavyane">Как да поставите колоните</h2>
+<p><strong>Поставете колоните на височината на ушите и ги насочете към вас.</strong> Така чувате най-ясно високите тонове и стереото е най-точно.</p>
+<ul class="tm-list">
+<li>На бюро разстоянието между колоните и до вас е добре да е приблизително еднакво – като равностранен триъгълник.</li>
+<li>Колони с отвор отзад (bass reflex) не трябва да опират в стената. Оставете 10–20 см, иначе басът боботи.</li>
+<li>Субуферът може да стои под бюрото. Ниските тонове почти не се усещат откъде идват.</li>
+<li>Не слагайте колоните директно върху кухо бюро – малки подложки намаляват вибрациите.</li>
+</ul>
+<p>За звук към телевизора по-удобен вариант е <a href="https://techmart.bg/saundbar-sistemi">саундбар</a>. За музика навън вижте <a href="https://techmart.bg/prenosimi-tonkoloni">преносимите тонколони</a> с батерия.</p>
+
+<h2 id="dostavka">Доставка и плащане</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> до всяка точка на страната при онлайн поръчка над 50 €. Срокът е до 5 работни дни.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната.</strong> Вижте <a href="https://techmart.bg/store/">адресите на магазините</a>.</li>
+<li><strong>Гаранция:</strong> срокът зависи от марката и модела. Посочен е на страницата на всеки продукт.</li>
+</ul>
+
+<h2 id="vaprosi">Често задавани въпроси за активните колони</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Каква е разликата между активни и пасивни колони?</h3><p>Активните имат вграден усилвател и се включват директно в контакта и в източника. Пасивните нямат усилвател и работят само с външен усилвател или ресийвър. За компютър и телевизор активните са по-лесни.</p></div>
+<div class="tm-faq-item"><h3>Мога ли да свържа активни колони към телевизора?</h3><p>Да, през оптичния изход, жака за слушалки или RCA изхода, ако колоните имат съответния вход. Силата на звука обикновено се управлява от колоните, а не от дистанционното на телевизора.</p></div>
+<div class="tm-faq-item"><h3>Колко вата трябва да са колоните за компютър?</h3><p>10–30 W RMS общо са достатъчни за бюро. Повече мощност има смисъл, ако с тях озвучавате и цялата стая.</p></div>
+<div class="tm-faq-item"><h3>Трябва ли ми субуфер?</h3><p>Ако слушате електронна музика, играете игри или гледате филми – да, 2.1 система дава много по-плътен бас. За разговори, видео и фонова музика колони 2.0 са достатъчни.</p></div>
+<div class="tm-faq-item"><h3>Мога ли да свържа грамофон директно към активните колони?</h3><p>Да, ако грамофонът има вграден предусилвател, или ако колоните имат phono вход. В противен случай е нужен отделен предусилвател.</p></div>
+<div class="tm-faq-item"><h3>Активните колони работят ли с батерия?</h3><p>Обикновено не – работят от контакт. За музика без контакт изберете преносима тонколона с батерия.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Активни колони в Техмарт:</strong> колони с вграден усилвател на Fenda и XMART за компютър, телевизор и музика от телефона, от около 60 € до около 185 €.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>

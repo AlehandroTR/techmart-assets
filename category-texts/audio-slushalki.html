@@ -1,0 +1,179 @@
+<div class="tmcat-slush">
+<style>
+.tmcat-slush{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-slush h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-slush h2:first-of-type{margin-top:8px;}
+.tmcat-slush h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-slush p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-slush p strong,.tmcat-slush li strong{color:var(--tm-dark);}
+.tmcat-slush a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-slush a:hover{text-decoration:underline;}
+.tmcat-slush ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-slush ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-slush .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-slush .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-slush .tm-tldr p:last-child{margin:0;}
+.tmcat-slush .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-slush .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-slush .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-slush .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-slush table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-slush table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-slush table.tm-table tr{display:table-row!important;}
+.tmcat-slush table.tm-table th,.tmcat-slush table.tm-table td{display:table-cell!important;}
+.tmcat-slush table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-slush table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-slush table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-slush table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-slush table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-slush .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-slush .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-slush .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-slush .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-slush .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-slush .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-slush .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-slush .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-slush .tm-arielli p:last-child{margin:0;}
+.tmcat-slush .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-slush .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-slush .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-slush .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-slush .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-slush .tm-faq-item p{margin:0;}
+.tmcat-slush .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-slush .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-slush .tm-footer p:last-child{margin:0;}
+.tmcat-slush .tm-footer strong{color:#fff;}
+.tmcat-slush .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-slush h2{font-size:20px;margin-top:32px;}
+.tmcat-slush .tm-toc ol{columns:1;}
+.tmcat-slush .tm-tldr,.tmcat-slush .tm-footer,.tmcat-slush .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> В Техмарт има 102 модела слушалки от над 10 марки, сред които Sony, XO, SBS, Hama, Canyon, Skullcandy, XMART, Philips и Panasonic. Цените са от около 5 € до около 460 €. Типичната цена е около 30 €.</p>
+<p>Най-много модели има <a href="https://techmart.bg/sony">Sony</a> – 40 слушалки. За телефон най-удобни са безжичните слушалки тапи (True Wireless) със зареждаща кутийка. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Имаме 14 магазина в страната.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#vidove">Видове слушалки</a></li>
+<li><a href="#bezzhichni">Безжични или с кабел</a></li>
+<li><a href="#anc">Активно шумопотискане (ANC)</a></li>
+<li><a href="#zvuk">Звук, кодеци и приложение</a></li>
+<li><a href="#bateriya">Батерия</a></li>
+<li><a href="#sport-deca">За спорт и за деца</a></li>
+<li><a href="#marki">Марки слушалки в Техмарт</a></li>
+<li><a href="#dostavka">Доставка и плащане</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="vidove">Видове слушалки</h2>
+<p>Формата на слушалките определя удобството, изолацията от шума и колко лесно се носят. Ето основните видове:</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Вид</th><th>За кого е</th><th>Плюсове</th><th>Минуси</th></tr>
+<tr><td>Безжични тапи (True Wireless)</td><td>Ежедневие, градски транспорт, разговори</td><td>Малки, без кабели, кутийка за зареждане</td><td>По-кратка батерия; лесно се губят</td></tr>
+<tr><td>Тапи с кабел</td><td>Резервни слушалки, по-евтин вариант</td><td>Без зареждане, най-ниска цена</td><td>Трябва жак 3,5 мм или USB-C на телефона</td></tr>
+<tr><td>Наушни (on-ear)</td><td>Вкъщи и навън, по-голям звук</td><td>Леки, сгъваеми модели</td><td>Притискат ухото при дълго носене</td></tr>
+<tr><td>Около ушите (over-ear)</td><td>Пътуване, работа, филми, музика</td><td>Най-добро шумопотискане и най-дълга батерия</td><td>По-големи и по-тежки</td></tr>
+<tr><td>Спортни (с кука или отворени)</td><td>Бягане, фитнес, колело</td><td>Стоят стабилно, защита от пот</td><td>По-малка изолация от шума</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Цените в категорията са от около 5 € до около 460 €, към декември 2026 г., и се променят с промоциите. Актуалната цена е на страницата на всеки модел.</p>
+
+<div class="tm-grid">
+<div class="tm-card"><b>Слушалки за телефона</b><span>Тапите са най-разпространеният избор. Кутийката ги зарежда няколко пъти, затова общото време стига за дни.</span><span class="tm-meta">102 модела · типична цена около 30 €</span></div>
+<div class="tm-card"><b>Слушалки за пътуване</b><span>Модели около ушите с активно шумопотискане. Заглушават двигателя на самолета, влака и шума в офиса.</span></div>
+<div class="tm-card"><b>Слушалки за компютър и игри</b><span>С микрофон на рамо и по-удобни за дълги разговори. Вижте <a href="https://techmart.bg/slushalki">слушалките за компютър</a>.</span></div>
+</div>
+
+<h2 id="bezzhichni">Безжични или с кабел</h2>
+<p><strong>За телефон днес най-удобни са безжичните слушалки с Bluetooth.</strong> Много нови телефони нямат жак 3,5 мм. Ако искате кабел, проверете дали слушалките са с жак 3,5 мм или с USB-C.</p>
+<ul class="tm-list">
+<li><strong>С кабел</strong> няма закъснение на звука, няма зареждане и цената е най-ниска. Удобни са и като резервни.</li>
+<li><strong>Безжичните</strong> дават свобода, но имат малко закъснение. При видео телефонът го компенсира, при игри може да се усети. Някои модели имат режим за игри с по-ниско закъснение.</li>
+<li><strong>Връзка с две устройства (Multipoint):</strong> слушалките са свързани с телефона и лаптопа едновременно и превключват автоматично. Полезно за работа.</li>
+</ul>
+
+<h2 id="anc">Активно шумопотискане (ANC)</h2>
+<p><strong>ANC си струва, ако пътувате често или работите в шумна среда.</strong> Микрофони в слушалките улавят околния шум и го неутрализират. Най-добре се заглушава равномерен нисък шум – двигател, климатик, влак. Гласовете и резките звуци се потискат по-слабо.</p>
+<p>Ефектът е най-силен при моделите около ушите и при добре прилепналите тапи. Затова изберете правилния размер накрайници – в кутията обикновено има няколко. <strong>Режимът „прозрачност“</strong> (ambient) прави обратното: пуска околните звуци, за да чувате колите на улицата или съобщенията на гарата, без да вадите слушалките.</p>
+
+<h2 id="zvuk">Звук, кодеци и приложение</h2>
+<p><strong>Ако имате iPhone, качеството по Bluetooth зависи най-вече от поддръжката на кодек AAC. При Android има смисъл и LDAC или aptX.</strong> Кодекът определя как се компресира музиката по Bluetooth.</p>
+<table class="tm-table">
+<tbody>
+<tr><th>Кодек</th><th>Къде се ползва</th><th>Какво дава</th></tr>
+<tr><td>SBC</td><td>Всички Bluetooth слушалки</td><td>Основно качество</td></tr>
+<tr><td>AAC</td><td>iPhone, много телефони с Android</td><td>По-добро качество от SBC при същата скорост</td></tr>
+<tr><td>aptX</td><td>Телефони с Android с поддръжка</td><td>По-добро качество и по-ниско закъснение при някои версии</td></tr>
+<tr><td>LDAC</td><td>Телефони с Android с поддръжка; много модели на Sony</td><td>Висока скорост на пренос, до 990 kbps, за музика с висока резолюция</td></tr>
+</tbody>
+</table>
+<p>По-важно от кодека е как слушалките прилягат. Тапите, които не пасват на ухото, губят бас. Пробвайте различните накрайници, докато усетите, че уплътняват. Много марки имат <strong>приложение с еквалайзер</strong>, в което настройвате баса и високите тонове по свой вкус.</p>
+
+<h2 id="bateriya">Батерия</h2>
+<p><strong>Безжичните тапи свирят обикновено 5–8 часа наведнъж, а с кутийката – общо 20–30 часа и повече.</strong> Моделите около ушите често издържат 30 часа и повече. Включеното ANC намалява времето.</p>
+<ul class="tm-list">
+<li><strong>Бързо зареждане:</strong> при много модели 5–10 минути зареждане дават около час слушане.</li>
+<li><strong>Безжично зареждане на кутийката:</strong> удобно, ако имате безжично зарядно за телефона.</li>
+<li><strong>USB-C:</strong> новите модели се зареждат със същия кабел като телефона.</li>
+</ul>
+
+<h2 id="sport-deca">Слушалки за спорт и за деца</h2>
+<h3>За спорт</h3>
+<p><strong>За тренировки търсете защита от пот поне IPX4 и стабилно прилягане.</strong> Тапите с кука зад ухото или крилца не падат при бягане. Отворените слушалки (с костна или въздушна проводимост) оставят ухото свободно и чувате колите – по-безопасно за бягане и колело по пътя.</p>
+<h3>За деца</h3>
+<p><strong>За дете изберете слушалки с ограничение на силата на звука, обикновено до 85 dB.</strong> Детските модели са по-малки, по-леки и често по-здрави. Задайте и ограничение на звука в телефона или таблета на детето.</p>
+<p>Добро правило за всички възрасти е да слушате на не повече от около 60% от максималната сила и да правите почивки. Ако не чувате какво казва човек до вас, звукът е твърде силен.</p>
+
+<h2 id="marki">Марки слушалки в Техмарт</h2>
+<table class="tm-table">
+<tbody>
+<tr><th>Марка</th><th>С какво е известна</th><th>Модели</th></tr>
+<tr><td><a href="https://techmart.bg/sony">Sony</a></td><td>Безжични слушалки с ANC, LDAC и приложение Sound Connect; модели от тапи до около ушите</td><td class="tm-num">40</td></tr>
+<tr><td>XO</td><td>Слушалки с кабел и безжични тапи на ниска цена</td><td class="tm-num">10</td></tr>
+<tr><td>SBS</td><td>Аксесоари за телефони, включително слушалки с кабел и безжични</td><td class="tm-num">8</td></tr>
+<tr><td>Hama</td><td>Германска марка аксесоари; слушалки за всеки ден</td><td class="tm-num">8</td></tr>
+<tr><td>Canyon</td><td>Безжични тапи и слушалки на достъпна цена</td><td class="tm-num">6</td></tr>
+<tr><td>Skullcandy</td><td>Слушалки с младежки дизайн и силен бас</td><td class="tm-num">6</td></tr>
+<tr><td>XMART</td><td>Безжични слушалки за всеки ден</td><td class="tm-num">5</td></tr>
+<tr><td><a href="https://techmart.bg/philips">Philips</a>, Panasonic</td><td>Слушалки с кабел и безжични модели</td><td class="tm-num">8</td></tr>
+<tr><td>Flip n Switch и други марки</td><td>Още модели</td><td class="tm-num">11</td></tr>
+</tbody>
+</table>
+
+<h2 id="dostavka">Доставка и плащане</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> до всяка точка на страната при онлайн поръчка над 50 €. Срокът е до 5 работни дни.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната.</strong> Вижте <a href="https://techmart.bg/store/">адресите на магазините</a>.</li>
+<li><strong>Гаранция:</strong> срокът зависи от марката и модела. Посочен е на страницата на всеки модел.</li>
+</ul>
+<p><strong>Почиствайте накрайниците редовно.</strong> Свалете силиконовите тапи и ги измийте с вода, а решетките почистете с мека суха четка. Не мийте самите слушалки под течаща вода, освен ако производителят не го позволява. Обновявайте софтуера на слушалките от приложението на марката – често подобрява връзката и шумопотискането.</p>
+
+<h2 id="vaprosi">Често задавани въпроси за слушалките</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Кои безжични слушалки да избера за iPhone?</h3><p>Всякакви Bluetooth слушалки работят с iPhone. За по-добро качество търсете поддръжка на кодек AAC. LDAC и aptX не се поддържат от iPhone, затова не плащайте за тях, ако нямате телефон с Android.</p></div>
+<div class="tm-faq-item"><h3>Струва ли си активното шумопотискане?</h3><p>Да, ако пътувате със самолет, влак или градски транспорт или работите в шумен офис. Заглушава най-добре равномерния нисък шум. За дома и тиха среда можете да спестите от него.</p></div>
+<div class="tm-faq-item"><h3>Колко издържат безжичните тапи?</h3><p>Обикновено 5–8 часа наведнъж и общо 20–30 часа с кутийката. С включено ANC времето е по-кратко. Точните данни са в характеристиките на модела.</p></div>
+<div class="tm-faq-item"><h3>Мога ли да ползвам слушалките с два телефона или с телефон и лаптоп?</h3><p>Да, ако имат Multipoint. Тогава са свързани и с двете устройства и превключват автоматично. Без Multipoint трябва ръчно да ги свържете с другото устройство.</p></div>
+<div class="tm-faq-item"><h3>Кои слушалки са подходящи за бягане?</h3><p>Тапи със защита поне IPX4 и с кука или крилца за стабилност. Ако бягате по пътя, помислете за отворени слушалки или режим „прозрачност“, за да чувате движението.</p></div>
+<div class="tm-faq-item"><h3>Какви слушалки са подходящи за дете?</h3><p>Леки слушалки с ограничение на звука, обикновено до 85 dB. Ограничете звука и в устройството на детето. Безжичните модели спестяват оплитане на кабели.</p></div>
+<div class="tm-faq-item"><h3>Защо едната тапа не свири?</h3><p>Най-често тя не е заредена или е загубила връзка с другата. Сложете двете в кутийката, затворете я за няколко секунди и опитайте пак. Ако не помогне, изтрийте слушалките от Bluetooth менюто и ги свържете отново според инструкцията.</p></div>
+<div class="tm-faq-item"><h3>Слушалки с кабел работят ли с телефон без жак?</h3><p>Да, ако са с USB-C накрайник или ако използвате преходник от USB-C към 3,5 мм. Проверете накрайника, преди да поръчате.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Слушалки в Техмарт:</strong> 102 модела от Sony, XO, SBS, Hama, Canyon, Skullcandy, XMART, Philips, Panasonic и още марки. Безжични тапи, слушалки около ушите с ANC, спортни модели и слушалки с кабел.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>

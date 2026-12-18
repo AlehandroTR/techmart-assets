@@ -1,0 +1,206 @@
+<div class="tmcat-plot">
+<style>
+.tmcat-plot{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-plot h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-plot h2:first-of-type{margin-top:8px;}
+.tmcat-plot h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-plot p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-plot p strong,.tmcat-plot li strong{color:var(--tm-dark);}
+.tmcat-plot a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-plot a:hover{text-decoration:underline;}
+.tmcat-plot ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-plot ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-plot .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-plot .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-plot .tm-tldr p:last-child{margin:0;}
+.tmcat-plot .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-plot .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-plot .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-plot .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-plot table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-plot table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-plot table.tm-table tr{display:table-row!important;}
+.tmcat-plot table.tm-table th,.tmcat-plot table.tm-table td{display:table-cell!important;}
+.tmcat-plot table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-plot table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-plot table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-plot table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-plot table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-plot .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-plot .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-plot .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-plot .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-plot .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-plot .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-plot .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-plot .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-plot .tm-arielli p:last-child{margin:0;}
+.tmcat-plot .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-plot .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-plot .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-plot .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-plot .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-plot .tm-faq-item p{margin:0;}
+.tmcat-plot .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-plot .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-plot .tm-footer p:last-child{margin:0;}
+.tmcat-plot .tm-footer strong{color:#fff;}
+.tmcat-plot .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-plot h2{font-size:20px;margin-top:32px;}
+.tmcat-plot .tm-toc ol{columns:1;}
+.tmcat-plot .tm-tldr,.tmcat-plot .tm-footer,.tmcat-plot .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> В Техмарт има 63 плота за вграждане от 9 марки: Gorenje, Bosch, Whirlpool, AEG, Samsung, Electrolux, Indesit, TEKA и собствената ни марка Arielli. Цените са от около 75 € до около 2 250 €. Типичната (медианна) цена на плот за вграждане е около 240 €.</p>
+<p>Най-търсеният формат е <a href="https://techmart.bg/chetvorka-plotove">плот с четири зони</a> с ширина около 60 см. Плотовете са индукционни, керамични или газови. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Можете да ги видите и в някой от 14-те ни магазина в страната.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#vidove-plotove">Видове плотове и цени</a></li>
+<li><a href="#indukcia-keramika-gaz">Индукция, керамика или газ</a></li>
+<li><a href="#broi-zoni">Колко зони ви трябват</a></li>
+<li><a href="#razmeri">Размери и изрез в плота</a></li>
+<li><a href="#svarzvane">Захранване и свързване</a></li>
+<li><a href="#tehnologii">Функции, които си струват</a></li>
+<li><a href="#marki">Марки плотове в Техмарт</a></li>
+<li><a href="#dostavka">Доставка и монтаж</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="vidove-plotove">Видове плотове за вграждане и колко струват</h2>
+<p>Първо решете колко зони ви трябват. Това определя ширината на плота и до голяма степен цената. Ето какво има в Техмарт към декември 2026 г.:</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Тип</th><th>За кого е</th><th>Типична ширина</th><th>Цени в Техмарт</th></tr>
+<tr><td><a href="https://techmart.bg/chetvorka-plotove">Четворка плотове</a></td><td>Семейно готвене всеки ден; стандартът за кухня с фурна под плота</td><td class="tm-num">около 60 см</td><td class="tm-num">119 – 2 250 €</td></tr>
+<tr><td><a href="https://techmart.bg/dvojka-plotove">Двойка плотове</a></td><td>1–2 души, гарсониера, вила или допълнение до газов плот</td><td class="tm-num">около 30 см</td><td class="tm-num">75 – 480 €</td></tr>
+<tr><td><a href="https://techmart.bg/trojka-plotove">Тройка плотове</a></td><td>Тясна кухня или нужда от една голяма зона плюс две по-малки</td><td class="tm-num">45–60 см</td><td class="tm-num">119 – 450 €</td></tr>
+<tr><td><a href="https://techmart.bg/gazovi-plotove">Газови плотове</a></td><td>Дом с природен газ или бутилка; готвене на открит пламък</td><td class="tm-num">обикновено около 60 см</td><td class="tm-num">около 160 – 205 €</td></tr>
+<tr><td><a href="https://techmart.bg/kombinirani-plotove">Комбинирани плотове</a></td><td>Газови котлони и електрически зони в един уред</td><td class="tm-num">около 60 см</td><td class="tm-num">вижте категорията</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Цените са към декември 2026 г. и се променят с промоциите. Актуалната цена е на страницата на всеки модел.</p>
+
+<div class="tm-grid">
+<div class="tm-card"><b>Четири зони</b><span>Най-честият избор за кухня с фурна за вграждане. Две по-големи и две по-малки зони стигат за тенджера, тиган и още два съда едновременно.</span><span class="tm-meta">28 модела · медианна цена около 275 €</span></div>
+<div class="tm-card"><b>Две зони (домино)</b><span>Тесен модул, който се слага сам или до друг плот. Удобен за малка кухня и като добавка към газов плот.</span><span class="tm-meta">19 модела · медианна цена около 170 €</span></div>
+<div class="tm-card"><b>Три зони</b><span>Компромис между място и възможности. Често една от зоните е по-голяма или разширяема.</span><span class="tm-meta">12 модела · медианна цена около 240 €</span></div>
+<div class="tm-card"><b>Газови</b><span>Пламъкът реагира веднага и работи с всякакви съдове. Свързването е само от правоспособен техник.</span><span class="tm-meta">в момента 2 модела</span></div>
+</div>
+<p>Търсите плот и фурна в един уред? Вижте <a href="https://techmart.bg/gotvarski-pechki">готварските печки</a>. За пълен комплект за вграждане разгледайте и <a href="https://techmart.bg/furni-za-vgrazhdane">фурните за вграждане</a> и <a href="https://techmart.bg/absorbatori-za-vgrazhdane">абсорбаторите за вграждане</a>.</p>
+
+<h2 id="indukcia-keramika-gaz">Индукция, керамика или газ</h2>
+<p><strong>Индукцията е най-бързият и най-лесният за почистване вариант, но иска съдове с магнитно дъно.</strong> Под стъклото има бобина, която загрява директно дъното на съда. Самото стъкло се топли само от горещия съд, затова разлятото рядко загаря.</p>
+<p><strong>Керамичният (Hi-Light) плот</strong> загрява с нагревател под стъклото. Работи с всеки съд с равно дъно, включително алуминиев и стъклен. Загрява се и изстива по-бавно от индукцията. Обикновено струва по-малко от индукционен със същия брой зони.</p>
+<p><strong>Газовият плот</strong> дава открит пламък и мигновен контрол. Подходящ е, ако имате газова инсталация или ползвате бутилка. Решетките и котлоните се чистят по-трудно от гладко стъкло.</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Вид</th><th>Скорост</th><th>Съдове</th><th>Почистване</th></tr>
+<tr><td>Индукционен</td><td>Най-бърз; топлината се регулира веднага</td><td>Само с магнитно дъно (чугун, емайл, подходяща неръждаема стомана)</td><td>Най-лесно; стъклото остава сравнително хладно</td></tr>
+<tr><td>Керамичен</td><td>По-бавен; зоната дълго пази топлина</td><td>Всеки съд с равно дъно</td><td>Лесно, но разлятото по горещото стъкло загаря</td></tr>
+<tr><td>Газов</td><td>Бърз; пламъкът се вижда</td><td>Всякакви, включително уок</td><td>По-трудно; решетки и горелки</td></tr>
+</tbody>
+</table>
+<p><strong>Проверка за индукция:</strong> ако магнит залепва силно за дъното на тенджерата, тя ще работи на индукционен плот. Ако не залепва, съдът няма да загрява.</p>
+
+<h2 id="broi-zoni">Колко зони ви трябват</h2>
+<p><strong>За семейство от 3–4 души, което готви всеки ден, четири зони са правилният избор.</strong> За 1–2 души или за вила често стигат две зони. Три зони са добри, когато мястото е малко, а понякога готвите в голям съд.</p>
+<ul class="tm-list">
+<li><strong>Размер на зоните:</strong> гледайте диаметъра. Зона от около 14–16 см е за малки съдове, а 18–21 см е за тиган и голяма тенджера. Съдът трябва да покрива зоната.</li>
+<li><strong>Разширяеми и свързващи се зони:</strong> позволяват да ползвате продълговата тава или гриддъл. Полезно е, ако готвите за много хора.</li>
+<li><strong>Две отделни двойки:</strong> някои купуват две домино плоскости, например индукция и газ. Така имат и двата начина на готвене.</li>
+</ul>
+
+<h2 id="razmeri">Размери: ще влезе ли плотът в кухнята</h2>
+<p><strong>Купувайте по размера на изреза в работния плот, не по външния размер.</strong> Външният размер на стъклото винаги е по-голям от отвора.</p>
+<table class="tm-table">
+<tbody>
+<tr><th>Ширина на плота</th><th>Брой зони</th><th>Ориентировъчен изрез</th></tr>
+<tr><td>около 30 см</td><td>2</td><td class="tm-num">около 27 × 49 см</td></tr>
+<tr><td>около 45 см</td><td>2–3</td><td class="tm-num">около 42 × 49 см</td></tr>
+<tr><td>около 60 см</td><td>3–4</td><td class="tm-num">около 56 × 49 см</td></tr>
+<tr><td>около 77–90 см</td><td>4–5</td><td class="tm-num">по инструкцията</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Размерите са ориентировъчни. Точният изрез е в техническите данни на всеки модел. Сменяте стар плот? Премерете отвора и го сравнете с данните на новия.</p>
+<ul class="tm-list">
+<li><strong>Фурна отдолу:</strong> плот над фурна за вграждане е нормална комбинация. Проверете в инструкцията нужното разстояние за вентилация между двата уреда.</li>
+<li><strong>Чекмедже отдолу:</strong> индукционните плотове имат вентилатор и се нуждаят от въздух. Често се слага разделителна дъска под плота.</li>
+<li><strong>Материал на работния плот:</strong> при камък и компакт изрезът се прави от фирмата, която монтира плота.</li>
+</ul>
+
+<h2 id="svarzvane">Захранване и свързване</h2>
+<p><strong>Електрическият плот с четири зони се свързва от електротехник към отделна линия, не към обикновен контакт.</strong> Общата мощност на четворка плот обикновено е около 6–7,5 kW. Двойка плотовете са с по-малка мощност, обикновено около 3–3,7 kW.</p>
+<p>Много индукционни плотове позволяват да ограничите общата мощност в настройките. Това помага, ако инсталацията в жилището е по-слаба. Схемата за свързване е в инструкцията на модела.</p>
+<p>Газовият плот се свързва само от правоспособен техник. Той проверява дали дюзите отговарят на вашия газ: природен газ или пропан-бутан от бутилка.</p>
+<p><strong>Плотовете нямат енергиен етикет</strong>, за разлика от фурните. Разходът зависи най-вече от това колко и как готвите. Ориентировъчно: ако плотът харчи около 1 kWh на ден, при около 0,14 €/kWh това са около 4 € на месец.</p>
+
+<h2 id="tehnologii">Функции, които си струва да имате</h2>
+<div class="tm-grid">
+<div class="tm-card"><b>Booster (Power Boost)</b><span>Временно увеличава мощността на една зона. Водата за макарони завира за няколко минути.</span></div>
+<div class="tm-card"><b>Индикатор за остатъчна топлина</b><span>Показва, че зоната още е гореща след изключване. Обикновено се изписва „H“.</span></div>
+<div class="tm-card"><b>Заключване за деца</b><span>Блокира бутоните, за да не се включи плотът случайно.</span></div>
+<div class="tm-card"><b>Таймер за всяка зона</b><span>Изключва зоната след зададеното време. Удобно за ориз, яйца и бавно варене.</span></div>
+<div class="tm-card"><b>Свързване на зони</b><span>Две зони работят като една голяма. Подходящо за тава, гриддъл или продълговат съд.</span></div>
+<div class="tm-card"><b>Връзка с абсорбатора</b><span>При някои модели плотът включва абсорбатора сам, например Hob2Hood при AEG и Electrolux. Работи само със съвместим абсорбатор.</span></div>
+</div>
+
+<h2 id="marki">Марки плотове в Техмарт</h2>
+<p>Имаме плотове за вграждане от 9 марки. Ето какво предлага всяка от тях:</p>
+<table class="tm-table">
+<tbody>
+<tr><th>Марка</th><th>С какво е известна</th><th>Модели</th></tr>
+<tr><td><a href="https://techmart.bg/gorenje">Gorenje</a></td><td>Широк избор от двойки до четворки, индукция и керамика</td><td class="tm-num">15</td></tr>
+<tr><td><a href="https://techmart.bg/arielli">Arielli</a></td><td>Собствената марка на Техмарт; двойки, тройки и четворки на достъпни цени</td><td class="tm-num">11</td></tr>
+<tr><td><a href="https://techmart.bg/bosch">Bosch</a></td><td>Немски уреди за вграждане; индукционни плотове с много настройки</td><td class="tm-num">10</td></tr>
+<tr><td><a href="https://techmart.bg/whirlpool">Whirlpool</a></td><td>Индукционни и керамични плотове за стандартни кухни</td><td class="tm-num">9</td></tr>
+<tr><td><a href="https://techmart.bg/aeg">AEG</a></td><td>Индукция с функции като Hob2Hood и свързване на зони</td><td class="tm-num">6</td></tr>
+<tr><td><a href="https://techmart.bg/samsung">Samsung</a></td><td>Индукционни плотове с модерен дизайн</td><td class="tm-num">5</td></tr>
+<tr><td><a href="https://techmart.bg/electrolux">Electrolux</a></td><td>Керамични, индукционни и газови плотове</td><td class="tm-num">5</td></tr>
+<tr><td><a href="https://techmart.bg/indesit">Indesit</a>, TEKA</td><td>Още варианти за стандартна кухня</td><td class="tm-num">2</td></tr>
+</tbody>
+</table>
+
+<div class="tm-arielli">
+<span class="tm-badge">Само в Техмарт</span>
+<p><strong>Arielli</strong> е собствената марка на Техмарт. В момента при нас има 11 плота Arielli: двойки, тройки и четворки.</p>
+<p>Купуваме ги директно от производителите, без посредници. Затова цената е по-ниска от тази на сравними модели. Добър вариант е за ремонт на кухня, жилище под наем или вила.</p>
+</div>
+
+<h2 id="dostavka">Доставка, плащане и монтаж</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> до всяка точка на страната при онлайн поръчка над 50 €. Срокът е до 5 работни дни.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната</strong>, където можете да видите плотовете на живо. Вижте <a href="https://techmart.bg/store/">адресите на магазините</a>.</li>
+<li><strong>Гаранция:</strong> срокът зависи от марката и модела и е посочен на страницата на всеки плот. Вижте и възможностите за <a href="https://techmart.bg/udylzhena-garanciq">удължена гаранция</a>.</li>
+</ul>
+<p><strong>Преди монтажа проверете три неща:</strong> размера на изреза, захранването в кухнята и какво има под плота. Електрическото свързване се прави от електротехник, а газовото само от правоспособен техник. Пазете касовата бележка и гаранционната карта.</p>
+<p>Стъклокерамиката се чисти със специален стъргач и препарат за стъклокерамика. Не ползвайте абразивни гъби. Не плъзгайте тежки съдове по стъклото, за да няма драскотини.</p>
+
+<h2 id="vaprosi">Често задавани въпроси за плотовете за вграждане</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Индукционен или керамичен плот да избера?</h3><p>Индукционен, ако искате по-бързо готвене и по-лесно почистване. Керамичният е по-подходящ, ако не искате да сменяте съдовете и бюджетът е по-малък.</p></div>
+<div class="tm-faq-item"><h3>Как да разбера дали тенджерите ми стават за индукция?</h3><p>Опрете магнит на дъното. Ако залепва силно, съдът е подходящ. Много съдове имат и символ със спирала на дъното или на опаковката.</p></div>
+<div class="tm-faq-item"><h3>Колко струва плот за вграждане?</h3><p>В Техмарт цените са от около 75 € до около 2 250 € към декември 2026 г. Типичната цена е около 240 €. Четворка плотът е с медианна цена около 275 €, а двойката около 170 €.</p></div>
+<div class="tm-faq-item"><h3>Мога ли да включа индукционен плот в обикновен контакт?</h3><p>Четворка плотът не се включва в обикновен контакт. Той се свързва от електротехник към отделна линия по схемата в инструкцията. Някои двойка плотове имат по-малка мощност, но и при тях проверете в инструкцията как се захранват.</p></div>
+<div class="tm-faq-item"><h3>Може ли плотът да е над фурната?</h3><p>Да, това е най-честата комбинация в кухнята. Двата уреда трябва да са подходящи за монтаж един над друг. Проверете в инструкциите нужното разстояние и вентилация.</p></div>
+<div class="tm-faq-item"><h3>Какъв е стандартният размер на плот за вграждане?</h3><p>Най-честата ширина е около 60 см с изрез около 56 × 49 см. Двойка плотовете са широки около 30 см. Точният изрез е в данните на всеки модел.</p></div>
+<div class="tm-faq-item"><h3>Шуми ли индукционният плот?</h3><p>Може да чуете тихо бръмчене или жужене, особено на висока степен и с някои съдове. Това е нормално. Работи и вентилатор, който охлажда електрониката и може да продължи малко след изключване.</p></div>
+<div class="tm-faq-item"><h3>Как се почиства стъклокерамичен плот?</h3><p>С мека кърпа и препарат за стъклокерамика, след като плотът изстине. Загорялото се маха със стъргач за стъклокерамика. Захарта и пластмасата махнете веднага, докато са меки, защото могат да увредят стъклото.</p></div>
+<div class="tm-faq-item"><h3>Мога ли да ползвам газов плот с бутилка?</h3><p>Да, ако плотът е настроен за пропан-бутан. Обикновено се сменят дюзите на горелките. Това се прави от правоспособен техник.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Плотове за вграждане в Техмарт:</strong> 63 модела от Gorenje, Arielli, Bosch, Whirlpool, AEG, Samsung, Electrolux, Indesit и TEKA. Двойки, тройки и четворки, индукционни, керамични и газови.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>

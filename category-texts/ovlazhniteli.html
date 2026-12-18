@@ -1,0 +1,142 @@
+<div class="tmcat-ovlazh">
+<style>
+.tmcat-ovlazh{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-ovlazh h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-ovlazh h2:first-of-type{margin-top:8px;}
+.tmcat-ovlazh h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-ovlazh p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-ovlazh p strong,.tmcat-ovlazh li strong{color:var(--tm-dark);}
+.tmcat-ovlazh a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-ovlazh a:hover{text-decoration:underline;}
+.tmcat-ovlazh ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-ovlazh ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-ovlazh .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-ovlazh .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-ovlazh .tm-tldr p:last-child{margin:0;}
+.tmcat-ovlazh .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-ovlazh .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-ovlazh .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-ovlazh .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-ovlazh table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-ovlazh table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-ovlazh table.tm-table tr{display:table-row!important;}
+.tmcat-ovlazh table.tm-table th,.tmcat-ovlazh table.tm-table td{display:table-cell!important;}
+.tmcat-ovlazh table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-ovlazh table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-ovlazh table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-ovlazh table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-ovlazh table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-ovlazh .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-ovlazh .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-ovlazh .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-ovlazh .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-ovlazh .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-ovlazh .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-ovlazh .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-ovlazh .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-ovlazh .tm-arielli p:last-child{margin:0;}
+.tmcat-ovlazh .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-ovlazh .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-ovlazh .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-ovlazh .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-ovlazh .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-ovlazh .tm-faq-item p{margin:0;}
+.tmcat-ovlazh .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-ovlazh .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-ovlazh .tm-footer p:last-child{margin:0;}
+.tmcat-ovlazh .tm-footer strong{color:#fff;}
+.tmcat-ovlazh .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-ovlazh h2{font-size:20px;margin-top:32px;}
+.tmcat-ovlazh .tm-toc ol{columns:1;}
+.tmcat-ovlazh .tm-tldr,.tmcat-ovlazh .tm-footer,.tmcat-ovlazh .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> В момента в Техмарт има овлажнители на въздуха от TWE и <a href="https://techmart.bg/philips">Philips</a>. Цените са от около 60 € до около 130 € (към декември 2026 г.).</p>
+<p>Овлажнителят е полезен през зимата, когато отоплението изсушава въздуха под 30–40% влажност. Здравословната влажност в дома е между 40 и 60%. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#nuzhen-li">Нужен ли ви е овлажнител</a></li>
+<li><a href="#vidove">Видове овлажнители</a></li>
+<li><a href="#moshtnost">Капацитет и размер на стаята</a></li>
+<li><a href="#funkcii">Функции, които си струват</a></li>
+<li><a href="#poddrazhka">Вода и почистване</a></li>
+<li><a href="#dostavka">Доставка и плащане</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="nuzhen-li">Нужен ли ви е овлажнител</h2>
+<p><strong>Ако влажността в стаята пада под около 40%, овлажнителят ще помогне.</strong> Това е обичайно през отоплителния сезон, особено с <a href="https://techmart.bg/klimatici">климатик</a>, <a href="https://techmart.bg/konvektori">конвектор</a> или парно.</p>
+<p>Признаци за сух въздух са суха кожа и устни, дразнене в гърлото сутрин, статично електричество и изсъхнали стайни растения. Най-сигурно е да премерите с влагомер (хигрометър). Много овлажнители имат вграден.</p>
+<p>Не прекалявайте. Над около 60% по прозорците се събира конденз и в ъглите може да се появи мухъл. Ако в дома ви проблемът е обратният, вижте <a href="https://techmart.bg/obezvlazhniteli">обезвлажнителите</a>.</p>
+
+<h2 id="vidove">Видове овлажнители</h2>
+<p><strong>Ултразвуковите са най-тихи, а тези с изпарение не оставят бял прах и не преовлажняват.</strong> Видът определя шума, разхода на ток и поддръжката.</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Вид</th><th>Как работи</th><th>Плюсове</th><th>Минуси</th></tr>
+<tr><td>Ултразвуков</td><td>Вибрация превръща водата в студена мъгла</td><td>Много тих, харчи малко ток</td><td>С твърда вода оставя бял прах по мебелите</td></tr>
+<tr><td>С изпарение</td><td>Вентилатор духа през мокър филтър</td><td>Без бял прах; не вдига влажността прекалено</td><td>Филтърът се сменя периодично</td></tr>
+<tr><td>Парен</td><td>Нагревател кипва водата</td><td>Хигиенична пара</td><td>Повече ток; горещата пара изисква внимание при деца</td></tr>
+</tbody>
+</table>
+<p>Овлажнителите с изпарение вдигат влажността по-бавно, но естествено спират около 60%, защото влажният въздух поема по-малко вода. Philips прави такива модели с технология NanoCloud.</p>
+
+<h2 id="moshtnost">Капацитет и размер на стаята</h2>
+<p><strong>Гледайте капацитета в ml/час и препоръчителната площ в характеристиките.</strong> Ориентир: около 200–300 ml/час за стая до около 25 м², около 400–500 ml/час за хол до около 40–50 м².</p>
+<ul class="tm-list">
+<li><strong>Резервоар:</strong> 2–3 л стигат за една нощ в спалнята. 4–6 л позволяват работа цял ден без допълване.</li>
+<li><strong>Шум:</strong> за спалня търсете под около 30–35 dB или нощен режим.</li>
+<li><strong>Поставяне:</strong> на около 1 м от стени, мебели и електроника, на ниска стабилна повърхност.</li>
+</ul>
+<p class="tm-note">Стойностите са ориентировъчни. Изолацията, височината на тавана и отоплението променят нуждите.</p>
+
+<h2 id="funkcii">Функции, които си струват</h2>
+<div class="tm-grid">
+<div class="tm-card"><b>Хигростат</b><span>Задавате желаната влажност, например 50%, и уредът сам спира и пуска. Така няма преовлажняване и излишен разход.</span></div>
+<div class="tm-card"><b>Нощен режим</b><span>По-тих вентилатор и изключен дисплей. Важно за спалня и детска стая.</span></div>
+<div class="tm-card"><b>Автоматично спиране</b><span>Уредът се изключва, когато водата свърши. Това е стандарт, но проверете.</span></div>
+<div class="tm-card"><b>Лесно пълнене</b><span>Пълнене отгоре или широк резервоар се почиства по-лесно от тясна бутилка.</span></div>
+</div>
+<p>Някои уреди комбинират овлажняване и пречистване. Ако ви трябва основно чист въздух, вижте <a href="https://techmart.bg/prechistvateli-na-vyzduh">пречиствателите на въздух</a>.</p>
+
+<h2 id="poddrazhka">Вода и почистване</h2>
+<p><strong>Сменяйте водата всеки ден и почиствайте резервоара поне веднъж седмично.</strong> В застояла вода се развиват бактерии и плесени, които уредът разпръсква в стаята.</p>
+<ul class="tm-list">
+<li>При ултразвуков овлажнител с твърда вода ползвайте филтрирана, дестилирана или деминерализирана вода. Така няма бял прах.</li>
+<li>Котления камък махайте с разреден оцет или лимонена киселина, ако инструкцията го позволява.</li>
+<li>Не слагайте етерични масла във водата, освен ако уредът няма отделно отделение за аромат.</li>
+<li>Преди да приберете уреда за лятото, измийте и подсушете резервоара.</li>
+</ul>
+
+<h2 id="dostavka">Доставка и плащане</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> при онлайн поръчка над 50 €. Срокът е до 5 работни дни.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната.</strong> Вижте <a href="https://techmart.bg/store/">адресите на магазините</a>.</li>
+<li><strong>Гаранция:</strong> срокът е посочен на страницата на всеки модел.</li>
+</ul>
+
+<h2 id="vaprosi">Често задавани въпроси за овлажнителите</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Каква влажност трябва да има в стаята?</h3><p>Между 40 и 60%. Под 30–40% въздухът е сух и дразни кожата и дихателните пътища. Над 60% се появява конденз и рискът от мухъл расте.</p></div>
+<div class="tm-faq-item"><h3>Кой овлажнител е най-добър за бебе?</h3><p>Уред с изпарение или ултразвуков, с хигростат и тих нощен режим. Студената мъгла е по-безопасна от горещата пара около деца. Задайте 40–50% и почиствайте резервоара редовно.</p></div>
+<div class="tm-faq-item"><h3>Защо остава бял прах по мебелите?</h3><p>От минералите в твърдата вода при ултразвуковия овлажнител. Решението е филтрирана или дестилирана вода. Уредите с изпарение нямат този проблем.</p></div>
+<div class="tm-faq-item"><h3>Колко ток харчи овлажнителят?</h3><p>Ултразвуковите и тези с изпарение обикновено харчат десетки ватове. При 30 W и 10 часа на ден това е около 0,3 kWh, тоест около 0,04 € на ден при около 0,14 €/kWh. Изчислението е ориентировъчно, а парните уреди харчат значително повече.</p></div>
+<div class="tm-faq-item"><h3>Може ли овлажнителят да работи цяла нощ?</h3><p>Да, ако има хигростат и автоматично спиране при празен резервоар. Оставете го на около 1 м от леглото. Не насочвайте мъглата към мебели и стени.</p></div>
+<div class="tm-faq-item"><h3>Мога ли да сложа чешмяна вода?</h3><p>Да, при повечето уреди, но вижте инструкцията. При твърда вода ултразвуковите оставят бял прах, затова е по-добре филтрирана вода. Сменяйте водата всеки ден.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Овлажнители в Техмарт:</strong> модели от TWE и Philips за спалня, детска стая и хол, от около 60 € до около 130 €.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>

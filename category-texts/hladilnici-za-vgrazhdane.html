@@ -1,0 +1,180 @@
+<div class="tmcat-hlvgr">
+<style>
+.tmcat-hlvgr{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-hlvgr h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-hlvgr h2:first-of-type{margin-top:8px;}
+.tmcat-hlvgr h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-hlvgr p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-hlvgr p strong,.tmcat-hlvgr li strong{color:var(--tm-dark);}
+.tmcat-hlvgr a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-hlvgr a:hover{text-decoration:underline;}
+.tmcat-hlvgr ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-hlvgr ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-hlvgr .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-hlvgr .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-hlvgr .tm-tldr p:last-child{margin:0;}
+.tmcat-hlvgr .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-hlvgr .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-hlvgr .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-hlvgr .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-hlvgr table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-hlvgr table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-hlvgr table.tm-table tr{display:table-row!important;}
+.tmcat-hlvgr table.tm-table th,.tmcat-hlvgr table.tm-table td{display:table-cell!important;}
+.tmcat-hlvgr table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-hlvgr table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-hlvgr table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-hlvgr table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-hlvgr table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-hlvgr .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-hlvgr .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-hlvgr .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-hlvgr .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-hlvgr .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-hlvgr .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-hlvgr .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-hlvgr .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-hlvgr .tm-arielli p:last-child{margin:0;}
+.tmcat-hlvgr .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-hlvgr .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-hlvgr .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-hlvgr .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-hlvgr .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-hlvgr .tm-faq-item p{margin:0;}
+.tmcat-hlvgr .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-hlvgr .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-hlvgr .tm-footer p:last-child{margin:0;}
+.tmcat-hlvgr .tm-footer strong{color:#fff;}
+.tmcat-hlvgr .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-hlvgr h2{font-size:20px;margin-top:32px;}
+.tmcat-hlvgr .tm-toc ol{columns:1;}
+.tmcat-hlvgr .tm-tldr,.tmcat-hlvgr .tm-footer,.tmcat-hlvgr .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> В Техмарт има 28 хладилника за вграждане от 7 марки. Най-много са моделите на Whirlpool (9) и Liebherr (5). Цените започват от около 390 € и стигат до около 4 430 €. Типичната цена е около 920 €.</p>
+<p>Хладилникът за вграждане се монтира в кухненски шкаф и се скрива зад фасада, еднаква с останалите шкафове. Избира се по размера на нишата, а не по външния размер. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Има 14 магазина на Техмарт в страната.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#vidove">Видове и цени</a></li>
+<li><a href="#nisha">Размер на нишата</a></li>
+<li><a href="#panti">Плъзгащи или фиксирани панти</a></li>
+<li><a href="#ventilaciq">Вентилация на нишата</a></li>
+<li><a href="#obem-tok">Обем и разход на ток</a></li>
+<li><a href="#marki">Марки в Техмарт</a></li>
+<li><a href="#montazh">Доставка и монтаж</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="vidove">Видове хладилници за вграждане</h2>
+<p><strong>Най-често се купува комбиниран хладилник за вграждане за ниша с височина 178 см.</strong> Освен него се срещат модели с една врата, модели под плот и по-високи комбинирани модели.</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Тип</th><th>Височина на нишата</th><th>За какво е</th></tr>
+<tr><td>Комбиниран с фризер долу</td><td class="tm-num">около 178 см</td><td>Основен хладилник за семейство</td></tr>
+<tr><td>С една врата (с или без вътрешна камера)</td><td class="tm-num">88 – 178 см</td><td>Само хладилна част или малък фризер; добре в двойка с отделен фризер за вграждане</td></tr>
+<tr><td>Под плот</td><td class="tm-num">около 82–88 см</td><td>Малки кухни, втори хладилник, бар</td></tr>
+<tr><td>По-високи комбинирани</td><td class="tm-num">около 194 см</td><td>Повече обем при същата ширина; при някои модели</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Цените в Техмарт са от около 390 € до около 4 430 € към декември 2026 г. и се променят с промоциите.</p>
+<p>Ако хладилникът ще стои отделно, а не в шкаф, по-добре вземете свободностоящ <a href="https://techmart.bg/kombinirani-hladilnici-s-frizer">комбиниран хладилник</a>. На същата цена той дава повече литри.</p>
+
+<h2 id="nisha">Размер на нишата: мерете шкафа, не хладилника</h2>
+<p><strong>Стандартната ниша за хладилник за вграждане е широка 56 см и дълбока поне 55 см, а височината определя модела.</strong> Ако кухнята вече е готова, мерете нишата отвътре на 2–3 места по височина. Шкафовете невинаги са идеално прави.</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Височина на нишата</th><th>Какъв хладилник влиза обикновено</th></tr>
+<tr><td>82–88 см</td><td>Под плот или малък хладилник с една врата</td></tr>
+<tr><td>102 и 122 см</td><td>С една врата, често с малка вътрешна камера</td></tr>
+<tr><td>140 и 158 см</td><td>С една врата или малък комбиниран</td></tr>
+<tr><td>178 см</td><td>Комбиниран с фризер или голям с една врата; най-честият размер</td></tr>
+<tr><td>около 194 см</td><td>По-високи комбинирани модели</td></tr>
+</tbody>
+</table>
+<p>Във всеки модел пише точната височина, ширина и дълбочина на нишата, обикновено с толеранс от няколко милиметра. Това е цифрата, която сравнявате с шкафа. Външните размери на самия уред са по-малки и не са меродавни.</p>
+<p><strong>Подменяте стар хладилник за вграждане?</strong> Запишете модела му и височината на нишата. Новият трябва да е за същата височина, иначе ще се наложи преработка на шкафа или фасадата.</p>
+
+<h2 id="panti">Плъзгащи или фиксирани панти</h2>
+<p><strong>Видът на пантите определя как фасадата на шкафа се свързва с вратата на хладилника, и трябва да пасне на вашата кухня.</strong></p>
+<ul class="tm-list">
+<li><strong>Плъзгащи панти:</strong> фасадата е закачена на панти на шкафа и е свързана с вратата на хладилника с плъзгач. Монтажът е по-прощаващ, а този вид се среща често при по-достъпните модели.</li>
+<li><strong>Фиксирани панти:</strong> фасадата се монтира директно върху вратата на хладилника. Вратата се отваря на по-голям ъгъл, по-лесно се вадят чекмеджетата и издържа по-тежка фасада.</li>
+</ul>
+<p>Ако подменяте хладилник в готова кухня, вземете същия вид панти като стария. Иначе може да се наложи пробиване на нови отвори във фасадата. Теглото, което вратата издържа, е в инструкцията за монтаж.</p>
+
+<h2 id="ventilaciq">Вентилация на нишата</h2>
+<p><strong>Вграденият хладилник трябва да има път за въздух: обикновено отдолу през решетка в цокъла и отгоре през шкафа.</strong> Без вентилация компресорът работи повече, харчи повече ток и може да се повреди по-рано.</p>
+<ul class="tm-list">
+<li>Оставете въздушния канал отзад, който е описан в инструкцията. Не запълвайте задната част на шкафа.</li>
+<li>Цокълът под хладилника трябва да има вентилационна решетка, ако моделът го изисква.</li>
+<li>Не вграждайте хладилника непосредствено до фурна. Ако няма друг вариант, следвайте изискванията за разстояние или изолация в инструкцията.</li>
+</ul>
+<p>При моделите под плот въздухът често влиза и излиза през цокъла отпред. Затова при тях решетката в цокъла е задължителна.</p>
+
+<h2 id="obem-tok">Обем и разход на ток</h2>
+<p><strong>Хладилникът за вграждане има по-малък обем от свободностоящ модел с близка височина, защото стените му са в шкафа.</strong> Комбиниран модел за ниша 178 см обикновено е около 250–280 л, а свободностоящ с височина 185 см е около 300–340 л.</p>
+<p>За 2–3 души 250–280 л стигат. Ако ви трябва повече фризер, комбинирайте хладилник с една врата и отделен фризер за вграждане в две съседни ниши.</p>
+<p>Енергийният етикет е по скалата от A до G. Ориентировъчен пример: модел с годишен разход 200 kWh струва около 28 € ток на година, а модел със 150 kWh – около 21 € при цена около 0,14 €/kWh. Точният разход е на етикета на всеки модел.</p>
+<p>Полезни функции, които се срещат при вградените модели: <strong>зона около 0 °C</strong> за месо и зеленчуци, <strong>No Frost</strong> във фризера и <strong>тих компресор</strong>, който е важен, защото хладилникът е в самата кухня.</p>
+
+<h2 id="marki">Марки хладилници за вграждане в Техмарт</h2>
+<p>В Техмарт има хладилници за вграждане от 7 марки. Броят на моделите е към декември 2026 г.</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Марка</th><th>Какво предлага</th><th>Модели</th></tr>
+<tr><td><a href="https://techmart.bg/whirlpool">Whirlpool</a></td><td>Най-много модели за вграждане при нас</td><td class="tm-num">9</td></tr>
+<tr><td><a href="https://techmart.bg/liebherr">Liebherr</a></td><td>Производител, специализиран в охлаждането; модели с BioFresh</td><td class="tm-num">5</td></tr>
+<tr><td><a href="https://techmart.bg/aeg">AEG</a></td><td>Модели за вграждане с No Frost и зони за свежест</td><td class="tm-num">4</td></tr>
+<tr><td><a href="https://techmart.bg/gorenje">Gorenje</a></td><td>Вградени комбинирани и с една врата</td><td class="tm-num">3</td></tr>
+<tr><td><a href="https://techmart.bg/bosch">Bosch</a></td><td>Модели с VitaFresh и тиха работа</td><td class="tm-num">3</td></tr>
+<tr><td><a href="https://techmart.bg/samsung">Samsung</a></td><td>Комбинирани модели за вграждане с No Frost</td><td class="tm-num">3</td></tr>
+<tr><td><a href="https://techmart.bg/arielli">Arielli</a></td><td>Собствена марка на Техмарт</td><td class="tm-num">1</td></tr>
+</tbody>
+</table>
+
+<div class="tm-arielli">
+<span class="tm-badge">Само в Техмарт</span>
+<p><strong>Arielli</strong> е собствената марка на Техмарт. В категорията за вграждане в момента има един модел Arielli.</p>
+<p>Купуваме директно от производителите, без посредници, затова цената е по-ниска. Проверете размера на нишата и вида на пантите на страницата на модела.</p>
+</div>
+
+<h2 id="montazh">Доставка, качване и монтаж</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> при онлайн поръчка над 50 €, до 5 работни дни.</li>
+<li><strong>Качване до етаж</strong> срещу такса в градовете с магазин Техмарт.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната.</strong> Вижте <a href="https://techmart.bg/store/">адресите</a>.</li>
+<li><strong>Гаранция:</strong> посочена на страницата на всеки модел.</li>
+</ul>
+<p><strong>Монтажът в шкафа обикновено се прави от мебелиста или от монтажник, който работи с кухни.</strong> Дайте му инструкцията за монтаж на модела предварително. В нея са размерите на нишата, вентилацията и шаблонът за фасадата.</p>
+<p>Ако поръчвате нова кухня, изберете хладилника преди да поръчате шкафовете. Така мебелистът прави нишата по точните размери. Останалите уреди за кухнята са в раздела <a href="https://techmart.bg/uredi-za-vgrazhdane">уреди за вграждане</a>.</p>
+<p>След монтажа изчакайте поне 2–4 часа преди включване, повече ако хладилникът е пренасян легнал. Точното време е в инструкцията.</p>
+
+<h2 id="vaprosi">Често задавани въпроси за хладилниците за вграждане</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Какъв е стандартният размер на ниша за хладилник за вграждане?</h3><p>Най-често ширина 56 см, дълбочина поне 55 см и височина 178 см за комбиниран хладилник. Има и ниши с височина 82–88, 102, 122, 140, 158 и около 194 см. Точните размери за всеки модел са в техническите данни.</p></div>
+<div class="tm-faq-item"><h3>Какво са плъзгащи и фиксирани панти?</h3><p>При плъзгащите панти фасадата е на собствени панти и е свързана с вратата чрез плъзгач. При фиксираните фасадата се монтира директно върху вратата на хладилника. Фиксираните позволяват по-голям ъгъл на отваряне.</p></div>
+<div class="tm-faq-item"><h3>Може ли хладилник за вграждане да стои свободно?</h3><p>Не е предвиден за това. Няма външни панели и разчита на шкафа за вентилация и стабилност. За свободно място вземете свободностоящ модел.</p></div>
+<div class="tm-faq-item"><h3>Защо хладилникът за вграждане е по-скъп и с по-малък обем?</h3><p>Конструкцията му е съобразена с нишата, вентилацията минава през шкафа, а уредът е по-тесен от свободностоящия. Плащате за единния вид на кухнята. При ниша 178 см обемът обикновено е около 250–280 л.</p></div>
+<div class="tm-faq-item"><h3>Мога ли да сменя стар хладилник за вграждане с нов от друга марка?</h3><p>Да, ако новият е за същата височина на нишата и със същия вид панти. Тогава фасадата обикновено се премества на новия хладилник. Проверете отворите за закрепване в инструкцията.</p></div>
+<div class="tm-faq-item"><h3>Колко струва хладилник за вграждане?</h3><p>В Техмарт цената е от около 390 € до около 4 430 €, а типичната е около 920 €. Цените са към декември 2026 г. и се променят с промоциите.</p></div>
+<div class="tm-faq-item"><h3>Шумен ли е вграденият хладилник?</h3><p>Шумът е посочен на етикета в dB. Шкафът частично заглушава звука, но вентилацията трябва да е свободна. Под около 36 dB хладилникът е тих за отворена кухня.</p></div>
+<div class="tm-faq-item"><h3>Кой монтира хладилник за вграждане?</h3><p>Обикновено мебелистът или монтажник на кухни. Нужни са инструкцията за монтаж и шаблонът на модела.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Хладилници за вграждане в Техмарт:</strong> 28 модела от Whirlpool, Liebherr, AEG, Gorenje, Bosch, Samsung и Arielli, на цени от около 390 до около 4 430 €.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>

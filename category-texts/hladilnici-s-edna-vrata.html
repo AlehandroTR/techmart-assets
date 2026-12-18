@@ -1,0 +1,155 @@
+<div class="tmcat-hl1v">
+<style>
+.tmcat-hl1v{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-hl1v h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-hl1v h2:first-of-type{margin-top:8px;}
+.tmcat-hl1v h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-hl1v p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-hl1v p strong,.tmcat-hl1v li strong{color:var(--tm-dark);}
+.tmcat-hl1v a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-hl1v a:hover{text-decoration:underline;}
+.tmcat-hl1v ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-hl1v ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-hl1v .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-hl1v .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-hl1v .tm-tldr p:last-child{margin:0;}
+.tmcat-hl1v .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-hl1v .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-hl1v .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-hl1v .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-hl1v table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-hl1v table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-hl1v table.tm-table tr{display:table-row!important;}
+.tmcat-hl1v table.tm-table th,.tmcat-hl1v table.tm-table td{display:table-cell!important;}
+.tmcat-hl1v table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-hl1v table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-hl1v table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-hl1v table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-hl1v table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-hl1v .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-hl1v .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-hl1v .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-hl1v .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-hl1v .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-hl1v .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-hl1v .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-hl1v .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-hl1v .tm-arielli p:last-child{margin:0;}
+.tmcat-hl1v .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-hl1v .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-hl1v .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-hl1v .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-hl1v .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-hl1v .tm-faq-item p{margin:0;}
+.tmcat-hl1v .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-hl1v .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-hl1v .tm-footer p:last-child{margin:0;}
+.tmcat-hl1v .tm-footer strong{color:#fff;}
+.tmcat-hl1v .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-hl1v h2{font-size:20px;margin-top:32px;}
+.tmcat-hl1v .tm-toc ol{columns:1;}
+.tmcat-hl1v .tm-tldr,.tmcat-hl1v .tm-footer,.tmcat-hl1v .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> Хладилниците с една врата в Техмарт в момента са от Liebherr, Gorenje и Arielli. Цените са от около 170 € до около 1 175 € към декември 2026 г.</p>
+<p>Хладилникът с една врата е или изцяло хладилна част, или хладилник с малко вътрешно отделение за замразяване. Подходящ е за вила, офис, втори хладилник или в двойка с отделен <a href="https://techmart.bg/frizeri">фризер</a>. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Има 14 магазина на Техмарт в страната.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#vidove">Видове хладилници с една врата</a></li>
+<li><a href="#dvoika">Хладилник плюс фризер</a></li>
+<li><a href="#razmer">Размер и обем</a></li>
+<li><a href="#izbor">Какво още да проверите</a></li>
+<li><a href="#marki">Марки в Техмарт</a></li>
+<li><a href="#dostavka">Доставка и плащане</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="vidove">Видове хладилници с една врата</h2>
+<p><strong>Има три основни варианта, а разликата е дали ви трябва място за замразяване.</strong></p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Вариант</th><th>Как е устроен</th><th>За кого е</th></tr>
+<tr><td>Изцяло хладилна част</td><td>Без фризер; целият обем е за прясна храна</td><td>Хора, които имат отделен фризер или замразяват малко</td></tr>
+<tr><td>С вътрешна камера</td><td>Малко отделение за замразяване в горната част, зад вътрешна вратичка</td><td>Вила, офис, едно лице, което държи лед и малко замразени продукти</td></tr>
+<tr><td>Под плот</td><td>Висок около 85 см, с или без вътрешна камера</td><td>Малка кухня, студио, втори хладилник</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Цените в Техмарт са от около 170 € до около 1 175 € към декември 2026 г. и се променят с промоциите.</p>
+<p>Вътрешната камера е удобна, но е компромис. Звездите ѝ са посочени в характеристиките. Отделенията с по-малко от четири звезди (****) са за съхранение на вече замразена храна, не за замразяване на пресни продукти.</p>
+
+<h2 id="dvoika">Хладилник плюс фризер: решението за големи кухни</h2>
+<p><strong>Хладилник само с хладилна част и отделен вертикален фризер до него дават повече обем от един комбиниран хладилник.</strong> Такава двойка е полезна, ако готвите много, пазарувате на едро или държите много пресни зеленчуци.</p>
+<ul class="tm-list">
+<li>Хладилната част е по-голяма, защото в нея няма фризер. Висок модел без фризер често е с обем около 350–400 л.</li>
+<li>Фризерът е отделен и се избира по нуждите – вертикален в кухнята или ракла в мазето.</li>
+<li>Ако единият уред се повреди, другият продължава да работи.</li>
+</ul>
+<p>Ако искате двата уреда да изглеждат като един, изберете ги с еднаква височина и цвят. Разстоянието между тях е посочено в инструкцията на всеки модел.</p>
+
+<h2 id="razmer">Размер и обем</h2>
+<p><strong>Хладилниците с една врата са с височина от около 85 см до около 185 см и ширина обикновено 55–60 см.</strong> Обемът зависи главно от височината.</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Височина</th><th>Обем, ориентировъчно</th><th>Подходящ за</th></tr>
+<tr><td>около 85 см</td><td class="tm-num">около 100 – 150 л</td><td>Под плот, офис, студио</td></tr>
+<tr><td>около 125–145 см</td><td class="tm-num">около 200 – 270 л</td><td>Вила, 1–2 души</td></tr>
+<tr><td>около 165–185 см</td><td class="tm-num">около 300 – 400 л</td><td>Основен хладилник в двойка с фризер</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Стойностите са ориентировъчни. Точният обем е в характеристиките на модела.</p>
+<p>Оставете място за въздух около хладилника според инструкцията. Ако ще стои под плот, проверете дали моделът е предвиден за това. Свободностоящият хладилник обикновено има нужда от въздух и отгоре.</p>
+
+<h2 id="izbor">Какво още да проверите</h2>
+<ul class="tm-list">
+<li><strong>Енергиен клас и годишен разход:</strong> на етикета е разходът в kWh. Ориентировъчно: 120 kWh годишно са около 17 € при цена около 0,14 €/kWh.</li>
+<li><strong>Зона около 0 °C:</strong> при някои модели има чекмедже за месо, риба и зеленчуци, които се пазят свежи по-дълго. При Liebherr тя се нарича BioFresh.</li>
+<li><strong>Климатичен клас:</strong> за вила без отопление търсете клас SN, който работи от 10 °C нагоре. За горещи помещения търсете ST или T.</li>
+<li><strong>Шум:</strong> в dB на етикета. За офис или студио, където хладилникът е до бюрото или леглото, търсете по-тих модел.</li>
+<li><strong>Посока на вратата:</strong> при повечето модели се сменя. Проверете в характеристиките.</li>
+</ul>
+
+<h2 id="marki">Марки в Техмарт</h2>
+<p>В момента хладилниците с една врата в Техмарт са от три марки. <a href="https://techmart.bg/liebherr">Liebherr</a> има най-много модели в тази категория. Има и модел на <a href="https://techmart.bg/gorenje">Gorenje</a> и модел на <a href="https://techmart.bg/arielli">Arielli</a>.</p>
+
+<div class="tm-arielli">
+<span class="tm-badge">Само в Техмарт</span>
+<p><strong>Arielli</strong> е собствената марка на Техмарт. Купуваме директно от производителите, без посредници, затова цената е по-ниска от тази на сходни модели.</p>
+<p>Ако търсите прост хладилник за вила или офис, сравнете модела на Arielli с останалите по обем, енергиен клас и вътрешна камера.</p>
+</div>
+
+<h2 id="dostavka">Доставка, качване и плащане</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> при онлайн поръчка над 50 €, до 5 работни дни.</li>
+<li><strong>Качване до етаж</strong> срещу такса в градовете с магазин Техмарт.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната.</strong> Вижте <a href="https://techmart.bg/store/">адресите</a>.</li>
+<li><strong>Гаранция:</strong> посочена на страницата на всеки модел.</li>
+</ul>
+<p>След доставка оставете хладилника изправен поне 2–4 часа преди включване, повече ако е пренасян легнал. Точното време е в инструкцията.</p>
+
+<h2 id="vaprosi">Често задавани въпроси за хладилниците с една врата</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Има ли хладилник с една врата фризер?</h3><p>Зависи от модела. Някои са изцяло хладилна част, а други имат малко вътрешно отделение за замразяване. В характеристиките пише дали има такова и колко звезди е.</p></div>
+<div class="tm-faq-item"><h3>Може ли във вътрешната камера да замразявам месо?</h3><p>Само ако е четиризвездна (****). Отделенията с по-малко звезди са за съхранение на вече замразени продукти и за лед.</p></div>
+<div class="tm-faq-item"><h3>Хладилник с една врата и отделен фризер или комбиниран?</h3><p>Двойката дава повече общ обем и повече гъвкавост, но заема повече място и струва повече. Комбинираният хладилник е по-компактно решение за повечето семейства.</p></div>
+<div class="tm-faq-item"><h3>Какъв хладилник да взема за вила?</h3><p>Хладилник с една врата или с горна камера с височина около 125–145 см обикновено стига. Проверете климатичния клас, ако вилата не се отоплява. Ако остава празна през зимата, изключете го и оставете вратата леко отворена.</p></div>
+<div class="tm-faq-item"><h3>Колко ток харчи хладилник с една врата?</h3><p>Обикновено по-малко от комбиниран хладилник със същата височина, защото няма голям фризер. Точният годишен разход е на етикета. 120 kWh годишно са около 17 € при около 0,14 €/kWh, ориентировъчно.</p></div>
+<div class="tm-faq-item"><h3>Колко струва хладилник с една врата?</h3><p>В Техмарт цените в момента са от около 170 € до около 1 175 €. По-скъпите модели обикновено са по-високи и с повече функции. Цените са към декември 2026 г.</p></div>
+<div class="tm-faq-item"><h3>Може ли хладилник с една врата да стои под плот?</h3><p>Да, ако моделът е предвиден за това. Такива модели са високи около 85 см и изкарват въздуха отпред или имат нужда от определено разстояние отзад. Проверете в инструкцията, преди да го сложите под плота.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Хладилници с една врата в Техмарт:</strong> модели на Liebherr, Gorenje и Arielli, на цени от около 170 до около 1 175 €. За вила, офис или в двойка с отделен фризер.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>

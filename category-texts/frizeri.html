@@ -1,0 +1,179 @@
+<div class="tmcat-friz">
+<style>
+.tmcat-friz{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-friz h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-friz h2:first-of-type{margin-top:8px;}
+.tmcat-friz h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-friz p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-friz p strong,.tmcat-friz li strong{color:var(--tm-dark);}
+.tmcat-friz a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-friz a:hover{text-decoration:underline;}
+.tmcat-friz ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-friz ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-friz .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-friz .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-friz .tm-tldr p:last-child{margin:0;}
+.tmcat-friz .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-friz .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-friz .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-friz .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-friz table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-friz table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-friz table.tm-table tr{display:table-row!important;}
+.tmcat-friz table.tm-table th,.tmcat-friz table.tm-table td{display:table-cell!important;}
+.tmcat-friz table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-friz table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-friz table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-friz table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-friz table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-friz .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-friz .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-friz .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-friz .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-friz .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-friz .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-friz .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-friz .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-friz .tm-arielli p:last-child{margin:0;}
+.tmcat-friz .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-friz .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-friz .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-friz .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-friz .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-friz .tm-faq-item p{margin:0;}
+.tmcat-friz .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-friz .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-friz .tm-footer p:last-child{margin:0;}
+.tmcat-friz .tm-footer strong{color:#fff;}
+.tmcat-friz .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-friz h2{font-size:20px;margin-top:32px;}
+.tmcat-friz .tm-toc ol{columns:1;}
+.tmcat-friz .tm-tldr,.tmcat-friz .tm-footer,.tmcat-friz .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> В Техмарт има 17 фризера от 3 марки: Arielli (12 модела), Gorenje (4) и Liebherr (1). Цените започват от около 150 € и стигат до около 450 €. Типичната цена е около 255 €.</p>
+<p>Фризерите са два вида: хоризонтални (ракли) с капак отгоре и вертикални с врата и чекмеджета. Самостоятелният фризер е за домакинства, които замразяват повече, отколкото побира фризерът на <a href="https://techmart.bg/kombinirani-hladilnici-s-frizer">комбинирания хладилник</a>. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Има 14 магазина на Техмарт в страната.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#vidove">Хоризонтален или вертикален</a></li>
+<li><a href="#obem">Колко литра фризер</a></li>
+<li><a href="#zamrazqvane">Капацитет на замразяване</a></li>
+<li><a href="#mqsto">Гараж, мазе, вила</a></li>
+<li><a href="#tok">Разход на ток</a></li>
+<li><a href="#marki">Марки в Техмарт</a></li>
+<li><a href="#dostavka">Доставка и поддръжка</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="vidove">Хоризонтален или вертикален фризер</h2>
+<p><strong>Хоризонталният фризер дава повече литри за парите, а вертикалният е по-удобен за подреждане и заема по-малко място на пода.</strong></p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Сравнение</th><th>Хоризонтален (ракла)</th><th>Вертикален</th></tr>
+<tr><td>Отваряне</td><td>Капак отгоре</td><td>Врата отпред, чекмеджета</td></tr>
+<tr><td>Място</td><td>Повече площ на пода, но е нисък</td><td>Малка площ, висок като хладилник</td></tr>
+<tr><td>Подреждане</td><td>Кошници отгоре, отдолу се рови</td><td>Всяко чекмедже се вижда</td></tr>
+<tr><td>При спиране на тока</td><td>Обикновено пази студа по-дълго</td><td>Студеният въздух излиза при всяко отваряне</td></tr>
+<tr><td>Размразяване</td><td>Най-често ръчно</td><td>Ръчно или No Frost</td></tr>
+<tr><td>Подходящ за</td><td>Мазе, гараж, вила, големи количества</td><td>Кухня или килер, често вадене</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Цените в Техмарт са от около 150 € до около 450 € към декември 2026 г. и се променят с промоциите.</p>
+<p>Ракла е добър избор, ако замразявате на едро – месо, реколта, готови ястия – и вадите по-рядко. Вертикалният фризер е удобен, ако го отваряте всеки ден и искате да виждате всичко без ровене. В комплект с хладилник с една врата той замества голям комбиниран хладилник.</p>
+
+<h2 id="obem">Колко литра фризер ви трябва</h2>
+<p><strong>За повечето семейства, които замразяват реколта или месо, стигат около 100–200 л в отделния фризер.</strong> Ако обемът във фризера на хладилника вече не стига, удвоете го, а не взимайте наслуки най-големия модел. Празният фризер също харчи ток.</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Ползване</th><th>Обем, ориентировъчно</th></tr>
+<tr><td>Допълнение към хладилника за 2 души</td><td class="tm-num">около 60 – 100 л</td></tr>
+<tr><td>Семейство, което замразява сезонно</td><td class="tm-num">около 100 – 200 л</td></tr>
+<tr><td>Реколта от двор, лов, месо на едро</td><td class="tm-num">над 200 л, обикновено ракла</td></tr>
+</tbody>
+</table>
+<p>При раклата обемът е обявен общо. Реално подреден, тя побира малко по-малко заради кошниците и ъглите. При вертикалния фризер обемът се разпределя по чекмеджета, обикновено 4–7.</p>
+
+<h2 id="zamrazqvane">Капацитет на замразяване и звезди</h2>
+<p><strong>Капацитетът на замразяване показва колко kg прясна храна фризерът замразява за 24 часа.</strong> Колкото по-бързо се замрази храната, толкова по-малко губи от вкуса и структурата си.</p>
+<ul class="tm-list">
+<li>Не слагайте наведнъж повече прясна храна от посочения капацитет. Ако купувате голямо количество месо, разделете го на няколко дни.</li>
+<li>Включете режима за бързо замразяване няколко часа преди да заредите много продукти, ако моделът го има.</li>
+<li>Четири звезди (****) означават −18 °C или по-студено и възможност да замразявате пресни продукти.</li>
+<li>Времето, за което храната остава замразена при спрян ток, е в характеристиките в часове. Не отваряйте фризера, докато токът не дойде.</li>
+</ul>
+
+<h2 id="mqsto">Фризер в гараж, мазе или вила</h2>
+<p><strong>Преди да сложите фризер в неотоплено помещение, проверете климатичния клас и долната граница на работната температура в инструкцията.</strong> Повечето фризери са направени за помещения с температура над 10 °C (клас SN) или над 16 °C (класове N, ST, T).</p>
+<p>Някои модели са предвидени да работят и при по-ниска околна температура. Производителят го посочва изрично в характеристиките. Ако такава информация няма, не разчитайте, че фризерът ще работи правилно в гараж при минусови температури.</p>
+<p>Лятото е другата крайност. В таван или гараж, които се нагряват над 32 °C, търсете клас ST или T. Оставете място около фризера за въздух и не го слагайте на пряко слънце.</p>
+
+<h2 id="tok">Колко ток харчи фризерът</h2>
+<p><strong>Годишният разход на фризера е на енергийния етикет в kWh и по него сравнявате моделите.</strong> Скалата е от A до G. Ориентировъчни примери при цена около 0,14 €/kWh:</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Годишен разход по етикет</th><th>Сметка годишно</th><th>Сметка за 10 години</th></tr>
+<tr><td>около 150 kWh</td><td class="tm-num">около 21 €</td><td class="tm-num">около 210 €</td></tr>
+<tr><td>около 200 kWh</td><td class="tm-num">около 28 €</td><td class="tm-num">около 280 €</td></tr>
+<tr><td>около 250 kWh</td><td class="tm-num">около 35 €</td><td class="tm-num">около 350 €</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Изчислението е ориентировъчно. Реалният разход зависи от мястото, колко често отваряте и колко пълен е фризерът.</p>
+<p>Пълният фризер харчи по-малко от полупразния, защото замразената храна задържа студа. Дебелият лед по стените повишава разхода, затова статичния фризер го размразявайте, когато ледът стане по-дебел от около 5 мм.</p>
+
+<h2 id="marki">Марки фризери в Техмарт</h2>
+<p>Фризерите в Техмарт са от 3 марки. Броят на моделите е към декември 2026 г.</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Марка</th><th>Какво предлага</th><th>Модели</th></tr>
+<tr><td><a href="https://techmart.bg/arielli">Arielli</a></td><td>Собствена марка на Техмарт; най-голям избор по обем и цена</td><td class="tm-num">12</td></tr>
+<tr><td><a href="https://techmart.bg/gorenje">Gorenje</a></td><td>Европейска марка с фризери в различни размери</td><td class="tm-num">4</td></tr>
+<tr><td><a href="https://techmart.bg/liebherr">Liebherr</a></td><td>Производител, специализиран в охлаждането и замразяването</td><td class="tm-num">1</td></tr>
+</tbody>
+</table>
+
+<div class="tm-arielli">
+<span class="tm-badge">Само в Техмарт</span>
+<p><strong>Arielli</strong> е собствената марка на Техмарт и има повечето фризери при нас – 12 от 17.</p>
+<p>Купуваме ги директно от производителите, без посредници. Затова Arielli фризер обикновено струва по-малко от модел със същия обем на по-позната марка. Добър вариант е за вила, гараж или като допълнителен фризер у дома.</p>
+</div>
+
+<h2 id="dostavka">Доставка, първо включване и поддръжка</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> при онлайн поръчка над 50 €, до 5 работни дни.</li>
+<li><strong>Качване до етаж</strong> срещу такса в градовете с магазин Техмарт.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната.</strong> Вижте <a href="https://techmart.bg/store/">адресите</a>.</li>
+<li><strong>Гаранция:</strong> посочена на страницата на всеки модел.</li>
+</ul>
+<p><strong>След доставка оставете фризера изправен поне няколко часа преди включване.</strong> Точното време е в инструкцията. Заредете храна, след като стигне −18 °C.</p>
+<p>Размразяване на ракла: прехвърлете храната в хладилна чанта, изключете фризера и оставете капака отворен. Много ракли имат отвор за оттичане на водата отдолу. Не чегъртайте леда с метални предмети. Избършете сухо, включете и изчакайте да изстине, преди да върнете храната.</p>
+
+<h2 id="vaprosi">Често задавани въпроси за фризерите</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Хоризонтален или вертикален фризер е по-добър?</h3><p>Хоризонталният дава повече обем за парите и обикновено пази студа по-дълго при спрян ток. Вертикалният е по-удобен за подреждане и заема по-малко площ. Изборът зависи от мястото и от това колко често вадите храна.</p></div>
+<div class="tm-faq-item"><h3>Колко литра фризер ми трябва?</h3><p>За семейство, което замразява сезонно, обикновено стигат около 100–200 л. За реколта от двор или месо на едро търсете над 200 л. Пълният фризер харчи по-малко от полупразния.</p></div>
+<div class="tm-faq-item"><h3>Може ли фризер да стои в гараж през зимата?</h3><p>Само ако производителят посочва, че моделът работи при такава околна температура. Повечето фризери са за помещения над 10 или 16 °C според климатичния клас. Проверете в инструкцията.</p></div>
+<div class="tm-faq-item"><h3>Колко време издържа храната във фризера при спрян ток?</h3><p>Времето е посочено в характеристиките на модела в часове. През това време не отваряйте фризера. Раклите обикновено задържат студа по-дълго от вертикалните фризери.</p></div>
+<div class="tm-faq-item"><h3>Колко често се размразява ракла?</h3><p>Когато ледът по стените стане по-дебел от около 5 мм, обикновено 1–2 пъти годишно. Удобно е да го правите, когато фризерът е почти празен. Вертикалните модели с No Frost не се размразяват ръчно.</p></div>
+<div class="tm-faq-item"><h3>Колко ток харчи фризерът?</h3><p>Годишният разход е на етикета. Модел със 200 kWh годишно струва около 28 € на година при цена около 0,14 €/kWh. Изчислението е ориентировъчно.</p></div>
+<div class="tm-faq-item"><h3>Колко струва фризер?</h3><p>В Техмарт фризерите са от около 150 € до около 450 €, а типичната цена е около 255 €. Цените са към декември 2026 г. и се променят с промоциите.</p></div>
+<div class="tm-faq-item"><h3>На каква температура да е фризерът?</h3><p>−18 °C или по-студено. Това е препоръчителната стойност за дългосрочно съхранение. По-ниската температура увеличава разхода, без да подобрява съществено съхранението.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Фризери в Техмарт:</strong> 17 модела от Arielli, Gorenje и Liebherr, хоризонтални и вертикални, на цени от около 150 до около 450 €.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>

@@ -1,0 +1,160 @@
+<div class="tmcat-stojki">
+<style>
+.tmcat-stojki{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-stojki h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-stojki h2:first-of-type{margin-top:8px;}
+.tmcat-stojki h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-stojki p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-stojki p strong,.tmcat-stojki li strong{color:var(--tm-dark);}
+.tmcat-stojki a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-stojki a:hover{text-decoration:underline;}
+.tmcat-stojki ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-stojki ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-stojki .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-stojki .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-stojki .tm-tldr p:last-child{margin:0;}
+.tmcat-stojki .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-stojki .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-stojki .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-stojki .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-stojki table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-stojki table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-stojki table.tm-table tr{display:table-row!important;}
+.tmcat-stojki table.tm-table th,.tmcat-stojki table.tm-table td{display:table-cell!important;}
+.tmcat-stojki table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-stojki table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-stojki table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-stojki table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-stojki table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-stojki .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-stojki .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-stojki .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-stojki .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-stojki .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-stojki .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-stojki .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-stojki .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-stojki .tm-arielli p:last-child{margin:0;}
+.tmcat-stojki .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-stojki .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-stojki .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-stojki .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-stojki .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-stojki .tm-faq-item p{margin:0;}
+.tmcat-stojki .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-stojki .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-stojki .tm-footer p:last-child{margin:0;}
+.tmcat-stojki .tm-footer strong{color:#fff;}
+.tmcat-stojki .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-stojki h2{font-size:20px;margin-top:32px;}
+.tmcat-stojki .tm-toc ol{columns:1;}
+.tmcat-stojki .tm-tldr,.tmcat-stojki .tm-footer,.tmcat-stojki .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> В Техмарт има 28 стойки за телевизор от 7 марки: HAMA, Arielli, Stell, Meliconi, Sencor, Philips и Vogel's. Цените са от около 7 € до около 80 € (към декември 2026 г.). Типичната цена е около 25 €.</p>
+<p>Най-много модели има от HAMA (10) и от собствената марка на Техмарт <a href="https://techmart.bg/arielli">Arielli</a> (9). Стойката се избира по три неща: VESA размера на телевизора, теглото му и вида на стената. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#vidove">Видове стойки</a></li>
+<li><a href="#vesa">VESA размер и тегло</a></li>
+<li><a href="#stena">Видът на стената</a></li>
+<li><a href="#visochina">На каква височина</a></li>
+<li><a href="#marki">Марки стойки в Техмарт</a></li>
+<li><a href="#dostavka">Доставка и монтаж</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="vidove">Видове стойки за телевизор</h2>
+<p><strong>Видът на стойката зависи от това дали гледате от едно място или от различни точки в стаята.</strong> Ето основните видове:</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Вид</th><th>За кого е</th><th>Разстояние от стената</th></tr>
+<tr><td>Фиксирана</td><td>Телевизор срещу дивана, на височината на очите; най-чист вид</td><td class="tm-num">около 2–4 см</td></tr>
+<tr><td>Накланяща се</td><td>Телевизор, окачен по-високо, например в спалня; намалява отблясъците</td><td class="tm-num">около 5–10 см</td></tr>
+<tr><td>Въртяща се (с рамо)</td><td>Ъгъл, отворена кухня към хола, гледане от различни места</td><td>зависи от рамото</td></tr>
+<tr><td>Таванна</td><td>Кухня, заведение, място без свободна стена</td><td>–</td></tr>
+<tr><td>Настолна или подова</td><td>Без пробиване; наем или телевизор, който често се мести</td><td>–</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Разстоянията са ориентировъчни. Точните размери са в характеристиките на всяка стойка.</p>
+
+<div class="tm-grid">
+<div class="tm-card"><b>Фиксирана стойка</b><span>Най-проста и най-стабилна. Телевизорът стои почти плътно до стената, като картина. Оставете достъп до входовете отзад, преди да го окачите.</span></div>
+<div class="tm-card"><b>Накланяща се стойка</b><span>Екранът се накланя надолу с няколко градуса. Полезна е, когато телевизорът е над камина или скрин и гледате отдолу.</span></div>
+<div class="tm-card"><b>Въртяща се стойка</b><span>Рамото издърпва телевизора от стената и го завърта наляво и надясно. При големи екрани изберете модел с двойно рамо и по-широка основа.</span></div>
+</div>
+
+<h2 id="vesa">VESA размер и тегло на телевизора</h2>
+<p><strong>VESA размерът на стойката трябва да съвпада с отворите на гърба на телевизора.</strong> VESA е разстоянието между четирите отвора за винтове, в милиметри – например 200×200 или 400×300.</p>
+<ul class="tm-list">
+<li><strong>Къде да го намерите:</strong> в характеристиките или инструкцията на телевизора. Може и да премерите разстоянието между отворите хоризонтално и вертикално.</li>
+<li><strong>Обхват на стойката:</strong> стойките са посочени с минимален и максимален VESA, например „от 100×100 до 400×400“. Вашият размер трябва да е в обхвата.</li>
+<li><strong>Тегло:</strong> максималният товар на стойката трябва да е над теглото на телевизора, с резерв. Теглото без стойката е в характеристиките на телевизора.</li>
+<li><strong>Диагонал:</strong> посоченият диапазон в инчове е ориентир. Решаващи са VESA и теглото.</li>
+</ul>
+<p>При извити и някои много тънки телевизори отворите са на необичайни места. Тогава проверете в инструкцията на телевизора дали е нужна специална стойка или дистанционни шайби.</p>
+
+<h2 id="stena">Видът на стената</h2>
+<p><strong>Бетонът и плътната тухла издържат най-добре, а гипсокартонът иска специален крепеж.</strong> Дюбелите в комплекта на стойката обикновено са за плътна стена.</p>
+<ul class="tm-list">
+<li><strong>Бетон и плътна тухла:</strong> стандартните дюбели вършат работа. Пробийте с бормашина с ударен режим.</li>
+<li><strong>Кухи тухли:</strong> ползвайте дълги дюбели за кухи материали или химически анкер.</li>
+<li><strong>Гипсокартон:</strong> закрепете стойката към металните профили или ползвайте специални дюбели за гипсокартон. Не окачвайте тежък телевизор на въртящо се рамо само на гипсокартон.</li>
+</ul>
+<p>Преди пробиване проверете за кабели и тръби в стената, особено над и под контакти. Ако не сте сигурни, повикайте майстор.</p>
+
+<h2 id="visochina">На каква височина да окачите телевизора</h2>
+<p><strong>Средата на екрана трябва да е приблизително на нивото на очите, когато седите.</strong> За повечето дивани това е около 100–110 см от пода.</p>
+<p>По-високо окачен телевизор кара шията да се навежда назад. Ако все пак трябва да е по-високо, например в спалня, вземете накланяща се стойка. За прибиране на кабелите вижте <a href="https://techmart.bg/aksesoari-za-televizori">аксесоарите за телевизори</a>. Ако под телевизора ще стои <a href="https://techmart.bg/saundbar-sistemi">саундбар</a>, оставете място за него и проверете дали има собствена стойка.</p>
+
+<h2 id="marki">Марки стойки в Техмарт</h2>
+<table class="tm-table">
+<tbody>
+<tr><th>Марка</th><th>Какво предлага</th><th>Модели</th></tr>
+<tr><td>HAMA</td><td>Германски производител на аксесоари; фиксирани, накланящи се и въртящи се стойки</td><td class="tm-num">10</td></tr>
+<tr><td><a href="https://techmart.bg/arielli">Arielli</a></td><td>Собствената марка на Техмарт</td><td class="tm-num">9</td></tr>
+<tr><td>Stell</td><td>Стойки за стена за различни размери телевизори</td><td class="tm-num">5</td></tr>
+<tr><td>Meliconi, Sencor, <a href="https://techmart.bg/philips">Philips</a>, Vogel's</td><td>Още варианти; Vogel's и Meliconi са специализирани в стойки и аксесоари за телевизори</td><td class="tm-num">4</td></tr>
+</tbody>
+</table>
+
+<div class="tm-arielli">
+<span class="tm-badge">Само в Техмарт</span>
+<p><strong>Arielli</strong> е собствената марка на Техмарт, с 9 стойки за телевизор в момента.</p>
+<p>Работим директно с производителите, без посредници. Затова стойките Arielli са на по-ниски цени. Проверете VESA размера и максималното тегло в характеристиките на всеки модел.</p>
+</div>
+
+<h2 id="dostavka">Доставка, монтаж и плащане</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> при онлайн поръчка над 50 €. Срокът е до 5 работни дни.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната.</strong> Вижте <a href="https://techmart.bg/store/">адресите на магазините</a>.</li>
+<li><strong>Гаранция:</strong> срокът е посочен на страницата на всеки модел.</li>
+</ul>
+<p><strong>Окачвайте телевизора с двама души.</strong> Първо монтирайте планката на стената и проверете нивото с либела. После завийте рамките към телевизора и го закачете. Накрая затегнете осигурителните винтове, ако стойката има такива. Ако купувате и нов <a href="https://techmart.bg/televizori">телевизор</a>, проверете неговия VESA размер, преди да изберете стойка.</p>
+
+<h2 id="vaprosi">Често задавани въпроси за стойките за телевизор</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Как да разбера каква стойка става за моя телевизор?</h3><p>По VESA размера и теглото на телевизора. Двете стойности са в характеристиките или инструкцията му. Стойката трябва да поддържа този VESA размер и да носи поне толкова килограма.</p></div>
+<div class="tm-faq-item"><h3>Какво е VESA?</h3><p>Стандарт за разположението на отворите за винтове на гърба на телевизора. Записва се в милиметри, например 300×300. Благодарение на него една стойка пасва на телевизори от различни марки.</p></div>
+<div class="tm-faq-item"><h3>Фиксирана или въртяща се стойка?</h3><p>Фиксирана, ако гледате от едно място срещу телевизора. Въртяща се, ако гледате и от кухнята или от ъгъл. Въртящата се натоварва стената повече, затова гледайте внимателно товара и вида на стената.</p></div>
+<div class="tm-faq-item"><h3>Може ли телевизор да се окачи на гипсокартон?</h3><p>Може, ако стойката се закрепи към металните профили или със специални дюбели за гипсокартон. За тежки телевизори и въртящи се рамена е по-сигурно да има плътна стена или подсилване зад гипсокартона.</p></div>
+<div class="tm-faq-item"><h3>На каква височина да е телевизорът?</h3><p>Средата на екрана да е на височината на очите, когато седите – обикновено около 100–110 см от пода. В спалня, където гледате от леглото, по-високото окачване с наклон е по-удобно.</p></div>
+<div class="tm-faq-item"><h3>Включени ли са винтовете в комплекта?</h3><p>Обикновено да – винтове за телевизора с различни размери и дюбели за плътна стена. Пълното съдържание е описано на страницата на модела. За кухи тухли и гипсокартон купете подходящи дюбели отделно.</p></div>
+<div class="tm-faq-item"><h3>Мога ли да сложа телевизора на стойка без пробиване?</h3><p>Да, с настолна или подова стойка. Те държат телевизора над шкафа или пода и не изискват дупки в стената. Подходящи са при наем.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Стойки за телевизор в Техмарт:</strong> 28 модела от HAMA, Arielli, Stell, Meliconi, Sencor, Philips и Vogel's, от около 7 € до около 80 €.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>

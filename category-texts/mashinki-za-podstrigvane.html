@@ -1,0 +1,173 @@
+<div class="tmcat-mashinki">
+<style>
+.tmcat-mashinki{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-mashinki h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-mashinki h2:first-of-type{margin-top:8px;}
+.tmcat-mashinki h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-mashinki p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-mashinki p strong,.tmcat-mashinki li strong{color:var(--tm-dark);}
+.tmcat-mashinki a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-mashinki a:hover{text-decoration:underline;}
+.tmcat-mashinki ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-mashinki ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-mashinki .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-mashinki .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-mashinki .tm-tldr p:last-child{margin:0;}
+.tmcat-mashinki .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-mashinki .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-mashinki .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-mashinki .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-mashinki table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-mashinki table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-mashinki table.tm-table tr{display:table-row!important;}
+.tmcat-mashinki table.tm-table th,.tmcat-mashinki table.tm-table td{display:table-cell!important;}
+.tmcat-mashinki table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-mashinki table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-mashinki table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-mashinki table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-mashinki table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-mashinki .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-mashinki .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-mashinki .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-mashinki .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-mashinki .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-mashinki .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-mashinki .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-mashinki .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-mashinki .tm-arielli p:last-child{margin:0;}
+.tmcat-mashinki .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-mashinki .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-mashinki .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-mashinki .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-mashinki .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-mashinki .tm-faq-item p{margin:0;}
+.tmcat-mashinki .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-mashinki .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-mashinki .tm-footer p:last-child{margin:0;}
+.tmcat-mashinki .tm-footer strong{color:#fff;}
+.tmcat-mashinki .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-mashinki h2{font-size:20px;margin-top:32px;}
+.tmcat-mashinki .tm-toc ol{columns:1;}
+.tmcat-mashinki .tm-tldr,.tmcat-mashinki .tm-footer,.tmcat-mashinki .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> В Техмарт има 29 машинки за подстригване от 6 марки: Philips, Rowenta, Remington, Braun, Sencor и Xiaomi. Цените са от около 11 € до около 100 €. Типичната цена е около 50 €.</p>
+<p>Philips е марката с най-много модели, 13, следвана от Rowenta с 8. Машинките с акумулатор позволяват подстригване без кабел, а гребените в комплекта определят дължината на косата. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Машинките може да видите и в 14-те магазина на Техмарт.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#vidove">Видове машинки</a></li>
+<li><a href="#dalzhini">Дължини и гребени</a></li>
+<li><a href="#nozhove">Ножчета и мотор</a></li>
+<li><a href="#zahranvane">С кабел или с акумулатор</a></li>
+<li><a href="#doma">Подстригване у дома</a></li>
+<li><a href="#marki">Марки в Техмарт</a></li>
+<li><a href="#dostavka">Доставка и грижа</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="vidove">Видове машинки за подстригване</h2>
+<p>Машинката за подстригване е с широки ножчета за коса по цялата глава. За брада и контури е по-удобен <a href="https://techmart.bg/trimeri">тример</a>. Много комплекти съчетават двете.</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Тип</th><th>За кого е</th><th>Ключова характеристика</th></tr>
+<tr><td>Машинка с кабел</td><td>Подстригване у дома, до контакт</td><td>Не зависи от батерия; често по-ниска цена</td></tr>
+<tr><td>Машинка с акумулатор</td><td>Свобода на движение, подстригване и в банята</td><td>Обикновено около 45–120 минути работа</td></tr>
+<tr><td>Кабел и акумулатор</td><td>Който не иска да спира, ако батерията падне</td><td>Работи и докато се зарежда</td></tr>
+<tr><td>Комплект за глава и брада</td><td>Подстригване, брада, нос и уши с един уред</td><td>Сменяеми накрайници и няколко гребена</td></tr>
+<tr><td>Машинка за деца</td><td>Подстригване на малки деца</td><td>По-тиха, със заоблени ножчета и меки гребени</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Цените в Техмарт са от около 11 € до около 100 € към декември 2026 г. и се променят с промоциите.</p>
+
+<h2 id="dalzhini">Дължини и гребени</h2>
+<p><strong>Гледайте колко различни дължини дава машинката и каква е стъпката между тях.</strong> Колкото по-малка е стъпката, толкова по-плавно правите преход от късо към дълго.</p>
+<ul class="tm-list">
+<li><strong>Без гребен</strong> машинката реже най-късо, обикновено около 0,5–1 мм.</li>
+<li><strong>Гребени.</strong> Обичайно стигат до около 20–25 мм. За по-дълга коса на темето се ползва ножица.</li>
+<li><strong>Регулиращ лост или колело</strong> променя дължината с малки стъпки, например по 0,5 или 1 мм, без да сменяте гребена.</li>
+<li><strong>Брой настройки.</strong> Някои модели имат десетки комбинации. На практика за класическо късо подстригване се ползват 3–4 дължини.</li>
+</ul>
+<table class="tm-table">
+<tbody>
+<tr><th>Прическа</th><th>Ориентировъчна дължина</th></tr>
+<tr><td>Много късо, „нула“</td><td class="tm-num">около 0,5–1 мм, без гребен</td></tr>
+<tr><td>Късо по цялата глава</td><td class="tm-num">около 3–6 мм</td></tr>
+<tr><td>Отстрани късо, отгоре по-дълго</td><td class="tm-num">отстрани около 3–6 мм, отгоре около 12–20 мм</td></tr>
+</tbody>
+</table>
+
+<h2 id="nozhove">Ножчета и мотор</h2>
+<p><strong>Самозаточващите се ножчета от неръждаема стомана или с титаново или керамично покритие остават остри по-дълго.</strong> Остротата е по-важна от мощността: тъпото ножче дърпа косата.</p>
+<ul class="tm-list">
+<li><strong>Неръждаема стомана</strong> е стандартът при повечето модели.</li>
+<li><strong>Титаново покритие</strong> е по-устойчиво на износване.</li>
+<li><strong>Керамично ножче</strong> се нагрява по-малко при дълга работа.</li>
+<li><strong>Подвижни ножчета</strong> се свалят и се почистват по-лесно, а при много модели се мият под вода.</li>
+<li><strong>Мотор.</strong> По-мощният мотор не забавя при гъста коса.</li>
+</ul>
+
+<h2 id="zahranvane">С кабел или с акумулатор</h2>
+<p><strong>За повечето хора е най-удобна машинка с акумулатор, която може да работи и на кабел.</strong> Не зависите от контакта, а ако батерията падне, просто включвате кабела.</p>
+<ul class="tm-list">
+<li><strong>Време за работа.</strong> Едно подстригване трае около 10–20 минути. Батерия от около 60 минути стига за няколко подстригвания.</li>
+<li><strong>Бързо зареждане</strong> дава няколко минути работа за кратко време, когато сте забравили да заредите.</li>
+<li><strong>Зареждане през USB</strong> е удобно при пътуване.</li>
+<li><strong>Водоустойчивост.</strong> Моделите с миещи се ножчета се изплакват под чешмата. Изцяло водоустойчивите се мият целите.</li>
+</ul>
+
+<h2 id="doma">Подстригване у дома: практични съвети</h2>
+<p><strong>Започнете с по-дълъг гребен, отколкото мислите, че ви трябва.</strong> Винаги може да скъсите, а не можете да върнете дължината.</p>
+<ul class="tm-list">
+<li>Подстригвайте суха и чиста коса, сресана в посоката на растежа.</li>
+<li>Движете машинката бавно срещу посоката на растеж, с гребена плътно до главата.</li>
+<li>За преход отстрани нагоре сменяйте гребена постепенно, по една стъпка.</li>
+<li>Контурите около ушите и тила оформете накрая, без гребен или с тример.</li>
+<li>Смажете ножчетата с капка масло от комплекта след всеки няколко подстригвания, ако производителят го препоръчва.</li>
+</ul>
+
+<h2 id="marki">Марки машинки за подстригване в Техмарт</h2>
+<table class="tm-table">
+<tbody>
+<tr><th>Марка</th><th>С какво е известна</th><th>Модели</th></tr>
+<tr><td><a href="https://techmart.bg/philips">Philips</a></td><td>Машинки от серията Hairclipper и комплекти за глава и брада</td><td class="tm-num">13</td></tr>
+<tr><td><a href="https://techmart.bg/rowenta">Rowenta</a></td><td>Машинки за подстригване у дома</td><td class="tm-num">8</td></tr>
+<tr><td>Remington</td><td>Машинки и комплекти за подстригване</td><td class="tm-num">4</td></tr>
+<tr><td>Braun</td><td>Машинки за подстригване</td><td class="tm-num">2</td></tr>
+<tr><td>Sencor, <a href="https://techmart.bg/xiaomi">Xiaomi</a></td><td>По един модел от всяка марка</td><td class="tm-num">2</td></tr>
+</tbody>
+</table>
+
+<h2 id="dostavka">Доставка, плащане и грижа</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> при онлайн поръчка над 50 €. Срокът е до 5 работни дни.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната.</strong> Вижте <a href="https://techmart.bg/store/">адресите на магазините</a>.</li>
+<li><strong>Гаранция:</strong> срокът е посочен на страницата на всеки модел.</li>
+</ul>
+<p><strong>Почиствайте ножчетата след всяко подстригване.</strong> Махнете косата с четката от комплекта или изплакнете, ако ножчетата се мият. Оставете ги да изсъхнат. Гребените мийте отделно. Пазете машинката в калъфа, за да не се удрят ножчетата.</p>
+
+<h2 id="vaprosi">Често задавани въпроси за машинките за подстригване</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Каква е разликата между машинка за подстригване и тример?</h3><p>Машинката е с по-широки ножчета и по-дълги гребени, за коса по цялата глава. Тримерът е по-тесен, за брада, контури, нос и уши. Комплектите „глава и брада“ правят и двете.</p></div>
+<div class="tm-faq-item"><h3>Коя дължина е „нула“?</h3><p>Обикновено това е подстригване без гребен, около 0,5–1 мм според модела. Точната минимална дължина е в характеристиките.</p></div>
+<div class="tm-faq-item"><h3>Може ли да се подстригвам сам с машинка?</h3><p>Да, за късо подстригване с еднаква дължина е лесно. За преходи и тила помага второ огледало или друг човек. Безжичната машинка е по-удобна за това.</p></div>
+<div class="tm-faq-item"><h3>Колко издържа батерията?</h3><p>Обикновено между около 45 и 120 минути, според модела. Едно подстригване трае около 10–20 минути.</p></div>
+<div class="tm-faq-item"><h3>Трябва ли машинката да се смазва?</h3><p>Зависи от модела. Ако в комплекта има масло, смазвайте ножчетата по инструкцията, обикновено на няколко подстригвания. Самозаточващите се ножчета често не изискват смазване.</p></div>
+<div class="tm-faq-item"><h3>Каква машинка да взема за дете?</h3><p>Тиха машинка със заоблени ножчета и меки гребени. Безжичната е по-удобна, защото детето се движи. Подстригвайте на по-дълъг гребен.</p></div>
+<div class="tm-faq-item"><h3>Колко време издържат ножчетата?</h3><p>Качествените ножчета остават остри години наред при редовно почистване. Ако машинката започне да дърпа, почистете и смажете. Ако не помогне, вижте дали ножчетата се сменят.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Машинки за подстригване в Техмарт:</strong> 29 модела от Philips, Rowenta, Remington, Braun, Sencor и Xiaomi, от около 11 € до около 100 €. Типична цена около 50 €.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>

@@ -1,0 +1,157 @@
+<div class="tmcat-tabl">
+<style>
+.tmcat-tabl{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-tabl h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-tabl h2:first-of-type{margin-top:8px;}
+.tmcat-tabl h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-tabl p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-tabl p strong,.tmcat-tabl li strong{color:var(--tm-dark);}
+.tmcat-tabl a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-tabl a:hover{text-decoration:underline;}
+.tmcat-tabl ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-tabl ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-tabl .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-tabl .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-tabl .tm-tldr p:last-child{margin:0;}
+.tmcat-tabl .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-tabl .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-tabl .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-tabl .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-tabl table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-tabl table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-tabl table.tm-table tr{display:table-row!important;}
+.tmcat-tabl table.tm-table th,.tmcat-tabl table.tm-table td{display:table-cell!important;}
+.tmcat-tabl table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-tabl table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-tabl table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-tabl table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-tabl table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-tabl .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-tabl .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-tabl .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-tabl .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-tabl .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-tabl .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-tabl .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-tabl .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-tabl .tm-arielli p:last-child{margin:0;}
+.tmcat-tabl .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-tabl .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-tabl .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-tabl .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-tabl .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-tabl .tm-faq-item p{margin:0;}
+.tmcat-tabl .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-tabl .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-tabl .tm-footer p:last-child{margin:0;}
+.tmcat-tabl .tm-footer strong{color:#fff;}
+.tmcat-tabl .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-tabl h2{font-size:20px;margin-top:32px;}
+.tmcat-tabl .tm-toc ol{columns:1;}
+.tmcat-tabl .tm-tldr,.tmcat-tabl .tm-footer,.tmcat-tabl .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> В категорията има 10 продукта от 4 марки: Blackview, Xiaomi, TCL и DIVA. Седем от тях са таблети с Android, а три са детски дъски за писане и рисуване DIVA, които струват под 10 €.</p>
+<p>Таблетите започват от около 90 € и стигат до около 250 €. Типичната цена е около 100 €. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Можете да ги разгледате и в 14-те ни магазина в страната.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#za-kakvo">За какво ще ползвате таблета</a></li>
+<li><a href="#ekran">Екран и размер</a></li>
+<li><a href="#pamet">Памет, процесор и батерия</a></li>
+<li><a href="#wifi-lte">Wi-Fi или LTE</a></li>
+<li><a href="#deca">Таблет за дете</a></li>
+<li><a href="#marki">Марки таблети в Техмарт</a></li>
+<li><a href="#dostavka">Доставка и плащане</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="za-kakvo">За какво ще ползвате таблета</h2>
+<p>Преди да сравнявате характеристики, решете за какво е таблетът. От това зависи колко памет и какъв екран ви трябват.</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Употреба</th><th>Какво да търсите</th><th>Цени в Техмарт</th></tr>
+<tr><td>Видео, YouTube, браузър, социални мрежи</td><td>Екран 10–11″, 4 GB RAM, 64–128 GB памет</td><td class="tm-num">от около 90 €</td></tr>
+<tr><td>Учене, онлайн часове, документи</td><td>По-добър процесор, 128 GB, възможност за клавиатура</td><td class="tm-num">около 150 – 250 €</td></tr>
+<tr><td>Дете</td><td>Детски режим, родителски контрол, здрав калъф</td><td class="tm-num">около 90 – 100 €</td></tr>
+<tr><td>Рисуване и писане за най-малките</td><td>LCD дъска за писане DIVA, без интернет и приложения</td><td class="tm-num">под 10 €</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Цените са към декември 2026 г. и се променят с промоциите. Актуалната цена е на страницата на всеки модел.</p>
+
+<div class="tm-grid">
+<div class="tm-card"><b>Таблет с Android</b><span>Пълноценно устройство с магазин за приложения, Wi-Fi, камера и видеоразговори. При нас има модели от Blackview, Xiaomi и TCL.</span><span class="tm-meta">7 модела · около 90 – 250 €</span></div>
+<div class="tm-card"><b>Дъска за писане DIVA</b><span>LCD екран, по който се пише със стилус, и бутон за изтриване. Без интернет и без приложения. Добра за първи рисунки и упражнения с букви.</span><span class="tm-meta">3 модела · под 10 €</span></div>
+</div>
+<p>За четене на книги по цял ден вижте и <a href="https://techmart.bg/elektronni-knigi">електронните книги</a> – екранът им не уморява очите и батерията издържа седмици. За работа с много програми по-добър избор е <a href="https://techmart.bg/laptopi">лаптоп</a>.</p>
+
+<h2 id="ekran">Екран и размер</h2>
+<p><strong>За повечето хора 10–11 инча е най-удобният размер.</strong> Достатъчно голям е за филми и документи и все още се държи с една ръка. Таблетите около 8–9 инча са по-леки и удобни за четене в леглото и за малки деца.</p>
+<ul class="tm-list">
+<li><strong>Резолюция:</strong> при 10″ екран търсете поне 1920 × 1200. С по-ниска резолюция текстът е по-малко остър.</li>
+<li><strong>Честота 90 Hz и повече:</strong> превъртането е по-плавно. Някои по-нови модели вече го имат.</li>
+<li><strong>Съотношение на екрана:</strong> по-широкият екран е по-добър за филми, по-квадратният – за четене и документи.</li>
+</ul>
+
+<h2 id="pamet">Памет, процесор и батерия</h2>
+<p><strong>Вземете поне 4 GB RAM и 64 GB памет; 128 GB е по-спокойният избор.</strong> Операционната система и няколко игри или изтеглени филма заемат голяма част от 64 GB. Проверете дали таблетът има слот за microSD карта – така добавяте място за снимки и видео евтино.</p>
+<p>Процесорът определя колко бързо се отварят приложенията. За видео и браузър са достатъчни повечето процесори в таблетите при нас. За тежки игри търсете по-нов и по-мощен процесор.</p>
+<p>Батерията на таблет обикновено е между 6 000 и 8 000 mAh и стига за няколко часа видео. Сравнявайте по <strong>етикета на ЕС</strong>, който от 20 юни 2025 г. е задължителен за новите таблети. На него пише колко часа издържа батерията, колко цикъла на зареждане издържа тя, клас на ремонтопригодност и енергиен клас.</p>
+
+<h2 id="wifi-lte">Wi-Fi или LTE</h2>
+<p><strong>Ако таблетът ще се ползва само у дома, Wi-Fi версията е достатъчна.</strong> Модел с LTE (4G) има слот за SIM карта и работи навсякъде – в колата, на вилата, във влака. Ако имате смартфон, можете да ползвате и интернета от него през споделяне (hotspot).</p>
+<p>Проверете и за GPS, ако ще ползвате таблета за навигация. При моделите само с Wi-Fi той невинаги е наличен.</p>
+
+<h2 id="deca">Таблет за дете</h2>
+<p><strong>За дете изберете таблет с детски режим, родителски контрол и здрав калъф.</strong> При нас има детски таблети на Blackview в няколко цвята. На всеки таблет с Android можете да включите Google Family Link. С него задавате време за игра, одобрявате приложения и виждате къде е устройството.</p>
+<ul class="tm-list">
+<li>Задайте дневен лимит и „време за сън“, в което таблетът се заключва.</li>
+<li>Използвайте профил на дете, а не вашия Google акаунт.</li>
+<li>За деца под 3–4 години дъска за писане DIVA е по-подходяща от таблет с интернет.</li>
+</ul>
+
+<h2 id="marki">Марки таблети в Техмарт</h2>
+<table class="tm-table">
+<tbody>
+<tr><th>Марка</th><th>С какво е известна</th><th>Продукти</th></tr>
+<tr><td>Blackview</td><td>Таблети с Android на достъпна цена, включително детски модели</td><td class="tm-num">4</td></tr>
+<tr><td>DIVA</td><td>LCD дъски за писане и рисуване за деца</td><td class="tm-num">3</td></tr>
+<tr><td><a href="https://techmart.bg/xiaomi">Xiaomi</a></td><td>Таблети Redmi Pad с голям екран и 128 GB памет</td><td class="tm-num">2</td></tr>
+<tr><td><a href="https://techmart.bg/tcl">TCL</a></td><td>Таблети с Android и екран, удобен за четене</td><td class="tm-num">1</td></tr>
+</tbody>
+</table>
+<p>Към таблета вижте <a href="https://techmart.bg/aksesoari-za-tableti">аксесоарите за таблети</a> – калъфи, протектори и стилуси.</p>
+
+<h2 id="dostavka">Доставка и плащане</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> до всяка точка на страната при онлайн поръчка над 50 €. Срокът е до 5 работни дни.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната.</strong> Вижте <a href="https://techmart.bg/store/">адресите на магазините</a>.</li>
+<li><strong>Гаранция:</strong> срокът зависи от марката и модела. Посочен е на страницата на всеки продукт.</li>
+</ul>
+<p><strong>При първо включване свържете таблета с Wi-Fi и инсталирайте обновленията.</strong> Те често оправят грешки и подобряват батерията. Сложете протектор на екрана, особено ако таблетът е за дете.</p>
+
+<h2 id="vaprosi">Често задавани въпроси за таблетите</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Кой таблет да купя за около 100 €?</h3><p>Таблет с 10-инчов екран, 4 GB RAM и 64 GB памет. За гледане на видео, браузър и приложения за учене това е достатъчно. В Техмарт в тази цена има модели на Blackview.</p></div>
+<div class="tm-faq-item"><h3>Колко памет трябва да има таблетът?</h3><p>Поне 64 GB, а по-добре 128 GB. Ако таблетът има слот за microSD карта, можете да добавите място по-късно. RAM паметта не може да се увеличава, затова вземете поне 4 GB.</p></div>
+<div class="tm-faq-item"><h3>Таблет или лаптоп за училище?</h3><p>За онлайн часове, четене и упражнения таблетът стига и е по-лек. За писане на дълги текстове, презентации и програми лаптопът е по-удобен. Компромис е таблет с външна клавиатура.</p></div>
+<div class="tm-faq-item"><h3>Може ли да се говори по телефона от таблет?</h3><p>Само при модел с LTE и SIM карта, и то ако производителят е включил гласови обаждания. С всеки таблет можете да говорите през Viber, WhatsApp и подобни приложения по интернет.</p></div>
+<div class="tm-faq-item"><h3>Какво е дъска за писане DIVA?</h3><p>Лек LCD екран, по който детето пише или рисува със стилус. С един бутон изображението се изтрива. Няма интернет, приложения и реклами, затова е подходяща за най-малките.</p></div>
+<div class="tm-faq-item"><h3>От каква възраст е подходящ таблет за дете?</h3><p>Световната здравна организация препоръчва деца под 2 години да не прекарват време пред екран. За по-големите деца таблетът е полезен за учене, ако задавате лимити с родителски контрол. Решението е ваше, а родителският контрол помага да го спазвате.</p></div>
+<div class="tm-faq-item"><h3>Колко издържа батерията на таблета?</h3><p>Зависи от модела и екрана; данните са на етикета на ЕС за новите модели. При нормално гледане на видео обикновено стига за няколко часа. Яркостта на екрана влияе най-силно на разхода.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Таблети в Техмарт:</strong> 10 продукта – таблети с Android от Blackview, Xiaomi и TCL, включително детски модели, и дъски за писане DIVA.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>

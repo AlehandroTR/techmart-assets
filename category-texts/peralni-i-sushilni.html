@@ -1,0 +1,222 @@
+<div class="tmcat-pis">
+<style>
+.tmcat-pis{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-pis h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-pis h2:first-of-type{margin-top:8px;}
+.tmcat-pis h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-pis p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-pis p strong,.tmcat-pis li strong{color:var(--tm-dark);}
+.tmcat-pis a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-pis a:hover{text-decoration:underline;}
+.tmcat-pis ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-pis ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-pis .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-pis .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-pis .tm-tldr p:last-child{margin:0;}
+.tmcat-pis .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-pis .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-pis .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-pis .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-pis table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-pis table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-pis table.tm-table tr{display:table-row!important;}
+.tmcat-pis table.tm-table th,.tmcat-pis table.tm-table td{display:table-cell!important;}
+.tmcat-pis table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-pis table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-pis table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-pis table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-pis table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-pis .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-pis .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-pis .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-pis .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-pis .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-pis .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-pis .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-pis .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-pis .tm-arielli p:last-child{margin:0;}
+.tmcat-pis .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-pis .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-pis .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-pis .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-pis .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-pis .tm-faq-item p{margin:0;}
+.tmcat-pis .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-pis .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-pis .tm-footer p:last-child{margin:0;}
+.tmcat-pis .tm-footer strong{color:#fff;}
+.tmcat-pis .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-pis h2{font-size:20px;margin-top:32px;}
+.tmcat-pis .tm-toc ol{columns:1;}
+.tmcat-pis .tm-tldr,.tmcat-pis .tm-footer,.tmcat-pis .tm-arielli{padding:14px 16px;}
+}
+</style>
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> В Техмарт има над 220 перални, сушилни и перални със сушилня от над 10 марки, сред които AEG, LG, Whirlpool, Samsung, Gorenje, Bosch, Indesit, Electrolux, CHiQ и собствената ни марка Arielli. Уредите започват от около 230 € за пералня и стигат до около 2 300 € за пералня със сушилня. Типичната цена на пералня е около 450 €, а на сушилня – около 710 €.</p>
+<p>Най-голям е изборът при <a href="https://techmart.bg/peralni">пералните</a> – 137 модела. В категорията има още 44 сушилни, 26 перални със сушилня, перални с горно зареждане, перални за вграждане и <a href="https://techmart.bg/preparati-i-aksesoari">препарати и аксесоари</a>. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Уредите можете да видите и в някой от 14-те ни магазина в страната.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#vidove">Видове уреди и цени</a></li>
+<li><a href="#kapacitet">Какъв капацитет ви трябва</a></li>
+<li><a href="#razmeri">Размери и място</a></li>
+<li><a href="#kombinaciya">Пералня и сушилня или 2 в 1</a></li>
+<li><a href="#energiya">Енергиен етикет и разход</a></li>
+<li><a href="#tehnologii">Технологии, които си струват</a></li>
+<li><a href="#marki">Марки в Техмарт</a></li>
+<li><a href="#dostavka">Доставка и монтаж</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="vidove">Видове перални и сушилни и колко струват</h2>
+<p>Първо решете кой тип уред ви трябва. От него зависят размерът, капацитетът и цената. Ето какво има в Техмарт:</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Тип</th><th>За кого е</th><th>Ключов параметър</th><th>Цени в Техмарт</th></tr>
+<tr><td><a href="https://techmart.bg/peralni">Перални</a></td><td>Повечето домакинства; най-голям избор</td><td class="tm-num">6–10+ кг, ширина 60 см</td><td class="tm-num">229 – 1 430 €</td></tr>
+<tr><td><a href="https://techmart.bg/peralni-s-gorno-zarezhdane">С горно зареждане</a></td><td>Тесни бани и коридори</td><td class="tm-num">ширина около 40 см</td><td class="tm-num">359 – 629 €</td></tr>
+<tr><td><a href="https://techmart.bg/peralni-sys-sushilni">Перални със сушилня</a></td><td>Когато няма място за втори уред</td><td class="tm-num">два капацитета, напр. 9/6 кг</td><td class="tm-num">329 – 2 300 €</td></tr>
+<tr><td><a href="https://techmart.bg/sushilni">Сушилни</a></td><td>Без тераса, много пране, алергии</td><td class="tm-num">термопомпа, 8–9 кг</td><td class="tm-num">390 – 1 380 €</td></tr>
+<tr><td><a href="https://techmart.bg/peralni-za-vgrazhdane">За вграждане</a></td><td>Кухни и бани с единен вид</td><td class="tm-num">ниша 60 см</td><td class="tm-num">449 – 999 €</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Цените са към декември 2026 г. и се променят с промоциите. Актуалната цена е на страницата на всеки модел.</p>
+
+<div class="tm-grid">
+<div class="tm-card"><b>Пералня с предно зареждане</b><span>Вратата е отпред, барабанът е хоризонтален. Може да се вгради под плот или да се постави сушилня отгоре. Тук е най-широкият избор от капацитети и функции.</span><span class="tm-meta">137 модела · типична цена около 450 €</span></div>
+<div class="tm-card"><b>Сушилня</b><span>Суши прането за няколко часа, независимо от времето навън. Новите модели са с термопомпа и харчат малко ток.</span><span class="tm-meta">44 модела · типична цена около 710 €</span></div>
+<div class="tm-card"><b>Пералня със сушилня</b><span>Пере и суши в един барабан. Пести място, но суши по-малко пране наведнъж, отколкото пере.</span><span class="tm-meta">26 модела · типична цена около 715 €</span></div>
+<div class="tm-card"><b>С горно зареждане</b><span>Капакът е отгоре, а уредът е широк само около 40 см. Влиза там, където стандартна пералня не може.</span><span class="tm-meta">AEG и Whirlpool · типична цена около 480 €</span></div>
+</div>
+
+<h2 id="kapacitet">Какъв капацитет на пералнята ви трябва</h2>
+<p><strong>Ориентирайте се по броя на хората: 6–7 кг за 1–2 души, 8–9 кг за 3–4 души и 10 кг или повече за по-голямо семейство.</strong> Капацитетът на етикета е максималното количество сухо памучно пране за един цикъл.</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Домакинство</th><th>Пералня</th><th>Сушилня</th></tr>
+<tr><td>1–2 души</td><td class="tm-num">6–7 кг</td><td class="tm-num">7–8 кг</td></tr>
+<tr><td>3–4 души</td><td class="tm-num">8–9 кг</td><td class="tm-num">8–9 кг</td></tr>
+<tr><td>5+ души, деца, спортни екипи</td><td class="tm-num">10 кг и повече</td><td class="tm-num">9–10 кг</td></tr>
+</tbody>
+</table>
+<p>При програмите за синтетика и деликатни тъкани машината поема по-малко, често около половината от капацитета. Ако искате да перете у дома двойна завивка или зимни якета, вземете поне 8–9 кг. <strong>Сушилнята избирайте със същия или по-голям капацитет от пералнята.</strong> Сухото пране заема повече място в барабана, а претъпканата сушилня суши по-дълго и неравномерно.</p>
+
+<h2 id="razmeri">Размери: къде ще стои уредът</h2>
+<p><strong>Мерете нишата, вратата на банята и пътя до нея, преди да изберете модел.</strong> Повечето свободностоящи перални са широки 60 см и високи около 85 см. Разликата е в дълбочината.</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Уред</th><th>Ширина</th><th>Височина</th><th>Дълбочина</th></tr>
+<tr><td>Пералня, тесен модел</td><td class="tm-num">60 см</td><td class="tm-num">около 85 см</td><td class="tm-num">около 40–47 см</td></tr>
+<tr><td>Пералня, стандартна</td><td class="tm-num">60 см</td><td class="tm-num">около 85 см</td><td class="tm-num">около 53–65 см</td></tr>
+<tr><td>С горно зареждане</td><td class="tm-num">около 40 см</td><td class="tm-num">около 85–90 см</td><td class="tm-num">около 60 см</td></tr>
+<tr><td>Сушилня</td><td class="tm-num">60 см</td><td class="tm-num">около 85 см</td><td class="tm-num">около 60–65 см</td></tr>
+<tr><td>За вграждане</td><td class="tm-num">ниша 60 см</td><td class="tm-num">около 82 см</td><td class="tm-num">около 55–58 см</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Стойностите са типични. Точните размери са в характеристиките на всеки модел.</p>
+<ul class="tm-list">
+<li><strong>Добавете място за вратата и маркучите:</strong> люкът на пералнята излиза напред, а маркучите отзад искат около 5–10 см.</li>
+<li><strong>Сушилня върху пералня:</strong> става с комплект за монтаж един върху друг. Двата уреда трябва да са с близки размери. Общата височина е около 170 см, затова помислете дали ще стигате до горния люк.</li>
+<li><strong>Тясна баня:</strong> тесните перални с дълбочина около 40–47 см обикновено са до 7–8 кг. Ако и ширината е проблем, вижте <a href="https://techmart.bg/peralni-s-gorno-zarezhdane">пералните с горно зареждане</a>.</li>
+</ul>
+
+<h2 id="kombinaciya">Пералня и сушилня или пералня със сушилня</h2>
+<p><strong>Ако имате място за два уреда, отделните пералня и сушилня са по-удобни и по-икономични.</strong> Двата уреда работят едновременно: докато едното пране се суши, следващото се пере. Сушилнята с термопомпа харчи по-малко ток от повечето перални със сушилня.</p>
+<p><strong>Пералнята със сушилня</strong> е решение, когато има място само за един уред. Капацитетът ѝ за сушене обикновено е с 2–4 кг по-малък от този за пране, например 9 кг пране и 6 кг сушене. Пълният цикъл пране и сушене отнема няколко часа. Подходяща е, ако сушите от време на време, а не всеки ден.</p>
+
+<h2 id="energiya">Енергиен етикет и колко ток харчат</h2>
+<p><strong>И при пералните, и при сушилните днес важи скалата от A до G, като A е най-икономичният клас.</strong> За перални тя е в сила от 2021 г., а за сушилни – от юли 2025 г. Старите класове A+++ вече не се използват за новите модели.</p>
+<p>На етикета на пералнята има още няколко неща, които си струва да сравните:</p>
+<ul class="tm-list">
+<li><strong>Разход в kWh на 100 цикъла</strong> по програмата „еко 40–60“. Тя пере нормално замърсено памучно пране, означено за 40 °C или 60 °C.</li>
+<li><strong>Вода в литри за един цикъл</strong> и <strong>продължителност</strong> на същата програма.</li>
+<li><strong>Клас на центрофугиране</strong> от A до G. При клас A в прането остава под 45% влага, при клас B – от 45 до 54%.</li>
+<li><strong>Шум при центрофугиране</strong> в dB и клас от A до D. Клас A означава под 73 dB.</li>
+</ul>
+<p>Ориентировъчен пример при около 4 пранета седмично (около 200 цикъла годишно) и цена около 0,14 €/kWh:</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Уред</th><th>Разход годишно</th><th>Сметка годишно</th></tr>
+<tr><td>Пералня 8 кг, клас A, програма „еко 40–60“</td><td class="tm-num">около 95 kWh</td><td class="tm-num">около 13 €</td></tr>
+<tr><td>Пералня 8 кг, клас D, същата програма</td><td class="tm-num">около 145 kWh</td><td class="tm-num">около 20 €</td></tr>
+<tr><td>Сушилня с термопомпа, 150 цикъла</td><td class="tm-num">около 150 kWh</td><td class="tm-num">около 21 €</td></tr>
+<tr><td>Стара кондензна сушилня без термопомпа, 150 цикъла</td><td class="tm-num">около 400 kWh</td><td class="tm-num">около 56 €</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Изчислението е ориентировъчно. Програмите на 60 °C и 90 °C харчат повече от „еко 40–60“. Точният разход е на енергийния етикет на модела, а цената на тока зависи от тарифата ви.</p>
+<p>При пералните разликата в тока между класовете е няколко евро годишно. При сушилните технологията тежи много повече: термопомпата харчи около два до три пъти по-малко от старите модели.</p>
+
+<h2 id="tehnologii">Технологии, които си струва да имате</h2>
+<div class="tm-grid">
+<div class="tm-card"><b>Инверторен мотор</b><span>Работи без четки, затова е по-тих при центрофугиране и се износва по-бавно. При някои модели моторът е директно на барабана, без ремък.</span></div>
+<div class="tm-card"><b>Пара</b><span>Парните програми намаляват гънките и освежават дрехи, които не са мръсни. По-лесно гладите след тях.</span></div>
+<div class="tm-card"><b>Автоматично дозиране</b><span>Пералнята сама отмерва препарата от резервоар, според количеството пране. Пестите препарат и прането се изплаква по-добре.</span></div>
+<div class="tm-card"><b>Сензор за влажност в сушилнята</b><span>Сушилнята спира, когато прането е изсъхнало до избраното ниво, а не след фиксирано време. Така дрехите не се пресушават.</span></div>
+<div class="tm-card"><b>Добавяне на дреха по време на пране</b><span>Малка вратичка или пауза позволява да добавите забравен чорап след старта на програмата.</span></div>
+<div class="tm-card"><b>Wi-Fi и приложение</b><span>Пускате програма от телефона, получавате известие при край на цикъла и следите разхода.</span></div>
+</div>
+
+<h2 id="marki">Марки перални и сушилни в Техмарт</h2>
+<p>Перални и сушилни имаме от над 10 марки. Броят е на всички модели в категорията, включително аксесоарите на съответната марка:</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Марка</th><th>С какво е известна</th><th>Модели</th></tr>
+<tr><td><a href="https://techmart.bg/aeg">AEG</a></td><td>Перални с парни програми, сушилни с термопомпа, модели с горно зареждане и за вграждане</td><td class="tm-num">40</td></tr>
+<tr><td><a href="https://techmart.bg/lg">LG</a></td><td>Инверторни мотори с директно задвижване, парни програми, перални със сушилня</td><td class="tm-num">32</td></tr>
+<tr><td><a href="https://techmart.bg/whirlpool">Whirlpool</a></td><td>Сензорна технология 6th Sense, перални с горно зареждане и за вграждане</td><td class="tm-num">30</td></tr>
+<tr><td><a href="https://techmart.bg/samsung">Samsung</a></td><td>Технология EcoBubble, перални и сушилни с Wi-Fi и приложение SmartThings</td><td class="tm-num">30</td></tr>
+<tr><td><a href="https://techmart.bg/gorenje">Gorenje</a></td><td>Европейска марка с широк избор перални и перални със сушилня</td><td class="tm-num">24</td></tr>
+<tr><td><a href="https://techmart.bg/bosch">Bosch</a></td><td>Германска марка; тиха работа, модели с автоматично дозиране</td><td class="tm-num">19</td></tr>
+<tr><td><a href="https://techmart.bg/indesit">Indesit</a></td><td>Прости и практични модели</td><td class="tm-num">15</td></tr>
+<tr><td><a href="https://techmart.bg/arielli">Arielli</a></td><td>Собствената марка на Техмарт</td><td class="tm-num">14</td></tr>
+<tr><td><a href="https://techmart.bg/electrolux">Electrolux</a></td><td>Перални и сушилни от същата група като AEG</td><td class="tm-num">10</td></tr>
+<tr><td><a href="https://techmart.bg/chiq">CHiQ</a></td><td>Перални и перални със сушилня</td><td class="tm-num">9</td></tr>
+<tr><td>Meliconi</td><td>Аксесоари за перални и сушилни</td><td class="tm-num">12</td></tr>
+</tbody>
+</table>
+
+<div class="tm-arielli">
+<span class="tm-badge">Само в Техмарт</span>
+<p><strong>Arielli</strong> е собствената марка на Техмарт. В тази категория има 13 перални Arielli и една пералня със сушилня.</p>
+<p>Работим директно с производителите, без посредници. Затова цените на Arielli са по-ниски от тези на уредите с подобни характеристики от големите марки. Сравнете капацитета, оборотите и енергийния клас и решете сами.</p>
+</div>
+
+<h2 id="dostavka">Доставка, плащане и монтаж</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> до всяка точка на страната при онлайн поръчка над 50 €. Срокът е до 5 работни дни. Вижте <a href="https://techmart.bg/usloviq-za-onlajn-pazaruvane">условията за доставка</a>.</li>
+<li><strong>Качване до етаж</strong> срещу такса в градовете, в които има магазин Техмарт.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната</strong>, където можете да видите уредите на живо. Вижте <a href="https://techmart.bg/store/">адресите на магазините</a>.</li>
+<li><strong>Гаранция:</strong> срокът зависи от марката и модела и е посочен на страницата на всеки модел. Можете да разгледате и <a href="https://techmart.bg/udylzhena-garanciq">удължената гаранция</a>.</li>
+</ul>
+<p><strong>Преди първото пране махнете транспортните болтове отзад.</strong> Те пазят барабана при превоз. Ако останат, пералнята вибрира силно и може да се повреди. После я нивелирайте с крачетата, така че да не се клати. Много производители препоръчват първи цикъл без пране, за да се изчисти барабанът.</p>
+<p><strong>Сушилнята с термопомпа има компресор, както хладилникът.</strong> Ако е пренасяна легнала, изчакайте преди включване толкова, колкото пише в инструкцията. Водата от сушенето се събира в резервоар, който изпразвате, или се отвежда с маркуч директно в канала.</p>
+
+<h2 id="vaprosi">Често задавани въпроси за перални и сушилни</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Каква пералня да купя за семейство от 4 души?</h3><p>Пералня с капацитет 8–9 кг, центрофуга 1200–1400 оборота и енергиен клас A. Ако имате малки деца или перете спортни екипи всеки ден, вземете 10 кг. Типичната цена на пералня в Техмарт е около 450 €.</p></div>
+<div class="tm-faq-item"><h3>Колко ток харчи пералнята?</h3><p>Модерна пералня 8 кг клас A харчи около 0,5 kWh на пране по програмата „еко 40–60“. При 4 пранета седмично това е около 13 € годишно, ориентировъчно. Програмите на 60 °C и 90 °C харчат значително повече.</p></div>
+<div class="tm-faq-item"><h3>Колко оборота на центрофугата са ми нужни?</h3><p>За повечето домакинства 1200–1400 оборота са достатъчни. По-високите обороти оставят по-малко влага, затова прането съхне по-бързо на простора и в сушилнята. Гледайте класа на центрофугиране на етикета: при A в прането остава под 45% влага.</p></div>
+<div class="tm-faq-item"><h3>Струва ли си сушилня с термопомпа?</h3><p>Да, ако сушите често. Тя харчи около 1 kWh на цикъл според данни на ЕС, докато по-старите сушилни без термопомпа харчат около 2,7 kWh. От юли 2025 г. новите сушилни, пускани на пазара в ЕС, на практика са само с термопомпа.</p></div>
+<div class="tm-faq-item"><h3>Пералня със сушилня или отделни пералня и сушилня?</h3><p>Отделните уреди са по-добри, ако имате място: сушат пълно пране, работят едновременно и харчат по-малко ток. Пералнята със сушилня е за малки жилища, където има място само за един уред.</p></div>
+<div class="tm-faq-item"><h3>Може ли сушилнята да стои върху пералнята?</h3><p>Да, с комплект за монтаж един върху друг, съвместим с двата уреда. Сушилнята винаги е отгоре, защото е по-лека. Проверете в инструкцията дали размерите на двата уреда позволяват това.</p></div>
+<div class="tm-faq-item"><h3>Коя пералня е най-тиха?</h3><p>Гледайте класа на шума на етикета: клас A е под 73 dB при центрофугиране. Пералните с инверторен мотор обикновено са по-тихи. Добре нивелираната пералня на стабилен под вибрира по-малко.</p></div>
+<div class="tm-faq-item"><h3>Защо пералнята мирише и как да я почистя?</h3><p>Най-честата причина е влага и остатъци от препарат. След пране оставяйте люка и чекмеджето за препарат открехнати. Почиствайте филтъра на помпата и пускайте програма за почистване на барабана или празно пране на висока температура според инструкцията.</p></div>
+<div class="tm-faq-item"><h3>Трябва ли да махна транспортните болтове?</h3><p>Да, преди първото пускане. Те фиксират барабана само за превоза. Запазете ги, ако някога ще местите пералнята.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Перални и сушилни в Техмарт:</strong> над 220 уреда от AEG, LG, Whirlpool, Samsung, Gorenje, Bosch, Indesit, Electrolux, CHiQ и Arielli. Перални с предно и горно зареждане, сушилни с термопомпа, перални със сушилня и перални за вграждане.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>

@@ -1,0 +1,203 @@
+<div class="tmcat-kani">
+<style>
+.tmcat-kani{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-kani h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-kani h2:first-of-type{margin-top:8px;}
+.tmcat-kani h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-kani p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-kani p strong,.tmcat-kani li strong{color:var(--tm-dark);}
+.tmcat-kani a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-kani a:hover{text-decoration:underline;}
+.tmcat-kani ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-kani ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-kani .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-kani .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-kani .tm-tldr p:last-child{margin:0;}
+.tmcat-kani .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-kani .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-kani .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-kani .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-kani table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-kani table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-kani table.tm-table tr{display:table-row!important;}
+.tmcat-kani table.tm-table th,.tmcat-kani table.tm-table td{display:table-cell!important;}
+.tmcat-kani table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-kani table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-kani table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-kani table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-kani table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-kani .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-kani .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-kani .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-kani .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-kani .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-kani .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-kani .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-kani .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-kani .tm-arielli p:last-child{margin:0;}
+.tmcat-kani .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-kani .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-kani .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-kani .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-kani .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-kani .tm-faq-item p{margin:0;}
+.tmcat-kani .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-kani .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-kani .tm-footer p:last-child{margin:0;}
+.tmcat-kani .tm-footer strong{color:#fff;}
+.tmcat-kani .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-kani h2{font-size:20px;margin-top:32px;}
+.tmcat-kani .tm-toc ol{columns:1;}
+.tmcat-kani .tm-tldr,.tmcat-kani .tm-footer,.tmcat-kani .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> В Техмарт има 36 електрически кани от 9 марки: Philips, Sencor, Bosch, Xiaomi, Rohnson, AENO, AEG, Gorenje и Tefal. Цените са от около 15 € до около 105 €. Типичната цена е около 40 €.</p>
+<p>Philips е марката с най-много кани в категорията, 11, следвана от Sencor с 9. При семейните кани най-честият обем е около 1,7 литра, а мощността около 2 000–2 200 W. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Каните може да видите и в 14-те магазина на Техмарт.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#vidove">Видове кани</a></li>
+<li><a href="#obem">Обем и мощност</a></li>
+<li><a href="#material">Материал на корпуса</a></li>
+<li><a href="#temperatura">Регулиране на температурата</a></li>
+<li><a href="#bezopasnost">Безопасност</a></li>
+<li><a href="#kotlen-kamak">Котлен камък и поддръжка</a></li>
+<li><a href="#tok">Колко ток харчи каната</a></li>
+<li><a href="#marki">Марки в Техмарт</a></li>
+<li><a href="#dostavka">Доставка и плащане</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="vidove">Видове електрически кани</h2>
+<p>Всички кани варят вода. Различават се по материала, по това дали може да изберете температура и по допълнителните удобства.</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Тип</th><th>За кого е</th><th>Ключова характеристика</th></tr>
+<tr><td>Пластмасова кана</td><td>За всеки ден, когато цената е водеща</td><td>Лека, корпусът не се нагрява толкова силно</td></tr>
+<tr><td>Кана от неръждаема стомана</td><td>Който иска по-здрав корпус и вид, който пасва на кухнята</td><td>Не поема миризми; корпусът се нагорещява, освен ако е с двойна стена</td></tr>
+<tr><td>Стъклена кана</td><td>Който иска да вижда водата и котления камък</td><td>Често с подсветка при кипене; по-тежка</td></tr>
+<tr><td>Кана с регулиране на температурата</td><td>Любители на зелен и бял чай, кафе на филтър, родители на бебета</td><td>Избирате например 70, 80 или 90 °C и поддържане на топло</td></tr>
+<tr><td>Малка или пътна кана</td><td>Офис, хотел, едно-двама души</td><td>Обем около 0,5–1 л, по-малко място</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Цените в Техмарт са от около 15 € до около 105 € към декември 2026 г. и се променят с промоциите.</p>
+
+<div class="tm-grid">
+<div class="tm-card"><b>Проста кана с термостат</b><span>Вари до кипване и се изключва сама. Това е всичко, което повечето хора ползват.</span></div>
+<div class="tm-card"><b>Кана с избор на температура</b><span>Бутони или дисплей за няколко температури. Не чакате водата да изстине за чай или адаптирано мляко.</span></div>
+<div class="tm-card"><b>Умна кана</b><span>Някои кани се управляват от приложение на телефона. Проверете в характеристиките дали моделът поддържа това.</span></div>
+</div>
+
+<h2 id="obem">Обем и мощност</h2>
+<p><strong>За семейство вземете кана около 1,7 л и мощност около 2 000–2 200 W.</strong> 1,7 литра са около 7 чаши по 250 мл. За един-двама души стига кана около 1–1,2 л.</p>
+<ul class="tm-list">
+<li><strong>Мощността определя скоростта.</strong> Кана около 2 200 W обикновено сварява 1 литър вода за около 3–4 минути. Малка кана около 1 000 W прави същото за двойно повече време.</li>
+<li><strong>Минималното ниво.</strong> Всяка кана има отбелязано минимално количество. Под него не се пуска. Ако често варите по една чаша, гледайте модел с по-ниско минимално ниво.</li>
+<li><strong>Скалата.</strong> Удобна е, когато се вижда от двете страни на каната, за левичари и десничари.</li>
+<li><strong>Тежестта.</strong> Пълна стъклена кана от 1,7 л тежи осезаемо повече от пластмасова. Ако ще я ползват деца или възрастни, това има значение.</li>
+</ul>
+
+<h2 id="material">Пластмаса, стомана или стъкло</h2>
+<p><strong>Няма най-добър материал, има различни предимства.</strong> Изберете според това кое ви е по-важно: ниска цена, здравина или вид.</p>
+<table class="tm-table">
+<tbody>
+<tr><th>Материал</th><th>Плюсове</th><th>Минуси</th></tr>
+<tr><td>Пластмаса</td><td>Лека, евтина, корпусът се нагрява по-малко</td><td>С времето може да промени цвета си</td></tr>
+<tr><td>Неръждаема стомана</td><td>Здрава, не поема миризми</td><td>Корпусът става горещ, ако не е с двойна стена; видими отпечатъци</td></tr>
+<tr><td>Стъкло</td><td>Виждате водата, лесно се забелязва котлен камък</td><td>По-тежка, котленият камък се вижда и трябва да се почиства по-често</td></tr>
+</tbody>
+</table>
+<p>Каната с <strong>двойна стена</strong> (cool touch) има въздушна междина. Външната страна остава по-хладна, а водата изстива по-бавно.</p>
+
+<h2 id="temperatura">Кога си струва регулирането на температурата</h2>
+<p><strong>Ако пиете зелен или бял чай, правите кафе на филтър или приготвяте адаптирано мляко, вземете кана с избор на температура.</strong> За черен чай и инстантно кафе е достатъчна обикновена кана.</p>
+<table class="tm-table">
+<tbody>
+<tr><th>Напитка</th><th>Ориентировъчна температура на водата</th></tr>
+<tr><td>Зелен чай</td><td class="tm-num">около 70–80 °C</td></tr>
+<tr><td>Бял чай</td><td class="tm-num">около 75–85 °C</td></tr>
+<tr><td>Улун</td><td class="tm-num">около 85–95 °C</td></tr>
+<tr><td>Кафе на филтър или френска преса</td><td class="tm-num">около 90–96 °C</td></tr>
+<tr><td>Черен и билков чай</td><td class="tm-num">около 95–100 °C</td></tr>
+</tbody>
+</table>
+<p>За <strong>адаптирано мляко</strong> Световната здравна организация препоръчва вода, сварена и охладена до не по-малко от 70 °C. Следвайте указанията на опаковката и на педиатъра. Функцията <strong>поддържане на топло</strong> държи водата на избраната температура; колко дълго, зависи от модела.</p>
+
+<h2 id="bezopasnost">Безопасност: какво трябва да има каната</h2>
+<p><strong>Проверете за три защити: автоматично изключване при кипване, изключване при сваляне от основата и защита от включване без вода.</strong> Повечето съвременни кани ги имат, но се вижда в характеристиките.</p>
+<ul class="tm-list">
+<li><strong>Основа 360°.</strong> Каната се слага на основата от всяка страна. Удобно и за левичари.</li>
+<li><strong>Капак с бутон.</strong> Отваря се с една ръка, без да докосвате пара.</li>
+<li><strong>Скрит нагревател.</strong> Дъното е гладко, затова се чисти лесно и котленият камък не полепва по спирала.</li>
+<li><strong>Кабел.</strong> Излишният кабел се навива в основата. Не оставяйте кабела да виси от плота, където дете може да го дръпне.</li>
+</ul>
+
+<h2 id="kotlen-kamak">Котлен камък и поддръжка</h2>
+<p><strong>Почиствайте каната от котлен камък, когато видите бял налеп по дъното, при твърда вода обикновено веднъж месечно.</strong> Котленият камък забавя загряването и увеличава разхода на ток.</p>
+<ul class="tm-list">
+<li>Напълнете каната до половината с вода, добавете 1–2 супени лъжици лимонена киселина или чаша оцет.</li>
+<li>Сварете, оставете да престои около 30 минути и изплакнете няколко пъти с чиста вода.</li>
+<li>Почистете и филтъра в чучура. Повечето филтри се свалят и се изплакват под течаща вода.</li>
+<li>Използвате ли филтрирана вода, камъкът се натрупва по-бавно. Вижте и <a href="https://techmart.bg/prechistvane-na-voda">пречистване на вода</a>.</li>
+</ul>
+<p>Не потапяйте каната и основата във вода. Корпусът се бърше с влажна кърпа.</p>
+
+<h3>Шум и скорост</h3>
+<p>Каната шуми най-силно точно преди кипване. Някои модели са обявени като тихи, с по-тихо загряване. Ако варите вода рано сутрин, докато другите спят, вижте за това в описанието на модела. По-мощната кана шуми по-кратко, защото кипва по-бързо. Сварявайте само нужното количество: по-малко вода кипва по-бързо и шумът трае по-кратко.</p>
+
+<h2 id="tok">Колко ток харчи електрическата кана</h2>
+<p><strong>Сваряването на 1 литър вода струва около 1,5 цента.</strong> За загряване на 1 л от около 15 °C до кипене са нужни около 0,1 kWh, плюс малки загуби. При около 0,14 €/kWh това е около 1,5 цента, ориентировъчно.</p>
+<p>Най-лесният начин да пестите е да варите само толкова вода, колкото ви трябва. Каната обикновено е по-икономична от тенджера на котлона, защото нагревателят е във водата или точно под нея.</p>
+
+<h2 id="marki">Марки електрически кани в Техмарт</h2>
+<table class="tm-table">
+<tbody>
+<tr><th>Марка</th><th>Какво има в категорията</th><th>Модели</th></tr>
+<tr><td><a href="https://techmart.bg/philips">Philips</a></td><td>Кани в различни материали и обеми</td><td class="tm-num">11</td></tr>
+<tr><td>Sencor</td><td>Кани в различни материали</td><td class="tm-num">9</td></tr>
+<tr><td><a href="https://techmart.bg/bosch">Bosch</a></td><td>Кани; марката прави и тостери, които се комбинират по дизайн</td><td class="tm-num">4</td></tr>
+<tr><td><a href="https://techmart.bg/xiaomi">Xiaomi</a></td><td>Кани с минималистичен дизайн</td><td class="tm-num">3</td></tr>
+<tr><td>Rohnson</td><td>Кани за всеки ден</td><td class="tm-num">3</td></tr>
+<tr><td>AENO</td><td>Кани с модерен дизайн</td><td class="tm-num">2</td></tr>
+<tr><td><a href="https://techmart.bg/aeg">AEG</a></td><td>Кани за всеки ден</td><td class="tm-num">2</td></tr>
+<tr><td><a href="https://techmart.bg/gorenje">Gorenje</a>, <a href="https://techmart.bg/tefal">Tefal</a></td><td>По един модел от всяка марка</td><td class="tm-num">2</td></tr>
+</tbody>
+</table>
+<p>Каната и тостерът често се купуват заедно. Вижте и <a href="https://techmart.bg/tosteri">тостерите</a> и <a href="https://techmart.bg/kafemashini">кафемашините</a>.</p>
+
+<h2 id="dostavka">Доставка, плащане и гаранция</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> при онлайн поръчка над 50 €. Срокът е до 5 работни дни.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната.</strong> Вижте <a href="https://techmart.bg/store/">адресите на магазините</a>.</li>
+<li><strong>Гаранция:</strong> срокът е посочен на страницата на всеки модел.</li>
+</ul>
+<p><strong>Преди първата употреба сварете вода 2–3 пъти и я изхвърлете.</strong> Така махате прах и миризма от производството. Лекият мирис на нова пластмаса обикновено изчезва след първите няколко сварявания.</p>
+
+<h2 id="vaprosi">Често задавани въпроси за електрическите кани</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Каква мощност да е електрическата кана?</h3><p>Около 2 000–2 200 W за кана от 1,7 л. С тази мощност 1 литър вода кипва обикновено за около 3–4 минути. По-малките и пътните кани са с по-ниска мощност и варят по-бавно.</p></div>
+<div class="tm-faq-item"><h3>Коя кана е по-добра: стъклена или метална?</h3><p>Металната е по-здрава и не поема миризми. Стъклената позволява да виждате водата и камъка, но е по-тежка и се чисти по-често. Ако имате малки деца, обърнете внимание дали корпусът е с двойна стена.</p></div>
+<div class="tm-faq-item"><h3>Как да махна котления камък от каната?</h3><p>Сварете вода с 1–2 супени лъжици лимонена киселина или с оцет, оставете за около 30 минути и изплакнете няколко пъти. Повтаряйте при нужда, при твърда вода обикновено веднъж месечно.</p></div>
+<div class="tm-faq-item"><h3>Нужна ли ми е кана с регулиране на температурата?</h3><p>Ако пиете зелен или бял чай, правите кафе на филтър или приготвяте бебешко мляко, да. За черен чай и инстантно кафе обикновената кана е достатъчна.</p></div>
+<div class="tm-faq-item"><h3>Колко ток харчи каната?</h3><p>Около 0,1 kWh за 1 литър, тоест около 1,5 цента при 0,14 €/kWh, ориентировъчно. Варете само нужното количество.</p></div>
+<div class="tm-faq-item"><h3>Защо водата от новата кана има вкус на пластмаса?</h3><p>Обикновено това изчезва след няколко сварявания. Сварете и изхвърлете вода 2–3 пъти, а може и веднъж с лимонена киселина. Ако вкусът остане, обърнете се към магазина.</p></div>
+<div class="tm-faq-item"><h3>Може ли да варя мляко в електрическа кана?</h3><p>Не. Каните са само за вода. Млякото загаря по дъното, пени и може да повреди нагревателя и защитите.</p></div>
+<div class="tm-faq-item"><h3>Колко литра да е каната?</h3><p>За 3–4 души около 1,7 л, за 1–2 души около 1–1,2 л. За път и хотел има кани около 0,5–1 л.</p></div>
+<div class="tm-faq-item"><h3>Да оставям ли вода в каната?</h3><p>По-добре е да не я оставяте дълго. Изсипвайте остатъка и наливайте прясна вода преди всяко сваряване. Така камъкът се натрупва по-бавно, а водата за чая е с по-добър вкус.</p></div>
+<div class="tm-faq-item"><h3>Безопасна ли е пластмасовата кана?</h3><p>Каните, продавани в ЕС, трябва да отговарят на изискванията за материали в контакт с храни. Ако държите на това, търсете в характеристиките отбелязване, че пластмасата е без BPA, или изберете кана от стомана или стъкло.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Електрически кани в Техмарт:</strong> 36 модела от Philips, Sencor, Bosch, Xiaomi, Rohnson, AENO, AEG, Gorenje и Tefal, от около 15 € до около 105 €. Типична цена около 40 €.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>

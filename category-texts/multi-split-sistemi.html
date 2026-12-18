@@ -1,0 +1,160 @@
+<div class="tmcat-msplit">
+<style>
+.tmcat-msplit{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-msplit h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-msplit h2:first-of-type{margin-top:8px;}
+.tmcat-msplit h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-msplit p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-msplit p strong,.tmcat-msplit li strong{color:var(--tm-dark);}
+.tmcat-msplit a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-msplit a:hover{text-decoration:underline;}
+.tmcat-msplit ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-msplit ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-msplit .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-msplit .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-msplit .tm-tldr p:last-child{margin:0;}
+.tmcat-msplit .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-msplit .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-msplit .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-msplit .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-msplit table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-msplit table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-msplit table.tm-table tr{display:table-row!important;}
+.tmcat-msplit table.tm-table th,.tmcat-msplit table.tm-table td{display:table-cell!important;}
+.tmcat-msplit table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-msplit table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-msplit table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-msplit table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-msplit table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-msplit .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-msplit .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-msplit .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-msplit .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-msplit .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-msplit .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-msplit .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-msplit .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-msplit .tm-arielli p:last-child{margin:0;}
+.tmcat-msplit .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-msplit .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-msplit .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-msplit .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-msplit .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-msplit .tm-faq-item p{margin:0;}
+.tmcat-msplit .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-msplit .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-msplit .tm-footer p:last-child{margin:0;}
+.tmcat-msplit .tm-footer strong{color:#fff;}
+.tmcat-msplit .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-msplit h2{font-size:20px;margin-top:32px;}
+.tmcat-msplit .tm-toc ol{columns:1;}
+.tmcat-msplit .tm-tldr,.tmcat-msplit .tm-footer,.tmcat-msplit .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> В Техмарт има 10 продукта за мулти сплит системи, всички от Electrolux: 6 външни тела за 2 до 5 стаи и 4 вътрешни тела – стенни 9 000, 12 000 и 18 000 BTU и един подов (конзолен) модел 12 000 BTU. Цените са от около 225 € за вътрешно тяло до около 1 785 € за най-мощното външно тяло. Външните и вътрешните тела се купуват поотделно и се комбинират.</p>
+<p>Мулти сплит означава едно външно тяло, свързано с няколко вътрешни. Подходящо е, когато на фасадата има място само за едно външно тяло. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Системите могат да се обсъдят и в 14-те магазина Техмарт в страната.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#kakvo-e">Какво е мулти сплит</a></li>
+<li><a href="#komplektovane">Как се комплектова системата</a></li>
+<li><a href="#plyusove">Плюсове и минуси</a></li>
+<li><a href="#moshtnost">Мощност на вътрешните тела</a></li>
+<li><a href="#montazh">Монтаж и ограничения</a></li>
+<li><a href="#energiya">Ефективност и ток</a></li>
+<li><a href="#dostavka">Доставка и плащане</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="kakvo-e">Какво е мулти сплит система</h2>
+<p><strong>Мулти сплит е климатична система с едно външно тяло и от 2 до 5 вътрешни тела в различни стаи.</strong> Всяко вътрешно тяло има собствено дистанционно и своя зададена температура, а външното тяло разпределя мощността между тях.</p>
+<p>За разлика от отделните <a href="https://techmart.bg/invertorni-klimatici">инверторни климатици</a>, тук не купувате готов комплект. Избирате външно тяло според броя стаи и общата мощност, а после вътрешни тела според размера на всяка стая.</p>
+
+<h2 id="komplektovane">Как се комплектова: външни и вътрешни тела в Техмарт</h2>
+<p><strong>Първо изберете външно тяло за нужния брой стаи, после вътрешни тела по квадратурата на всяка стая.</strong> Ето какво има в момента:</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Външно тяло Electrolux</th><th>До колко вътрешни тела</th><th>За какво жилище</th></tr>
+<tr><td>EACO/I-14 FMI-2</td><td class="tm-num">2</td><td>Две по-малки стаи, например спалня и детска</td></tr>
+<tr><td>EACO/I-18 FMI-2</td><td class="tm-num">2</td><td>Хол и спалня</td></tr>
+<tr><td>EACO/I-21 FMI-3</td><td class="tm-num">3</td><td>Двустаен или малък тристаен апартамент</td></tr>
+<tr><td>EACO/I-27 FMI-3</td><td class="tm-num">3</td><td>Тристаен апартамент с по-голям хол</td></tr>
+<tr><td>EACO/I-32 FMI-4</td><td class="tm-num">4</td><td>Четиристаен апартамент, къща</td></tr>
+<tr><td>EACO/I-42 FMI-5</td><td class="tm-num">5</td><td>Голям апартамент или къща</td></tr>
+</tbody>
+</table>
+<p>Числото в името на външното тяло ориентировъчно отговаря на мощността в хиляди BTU, а цифрата след FMI – на максималния брой вътрешни тела.</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Вътрешно тяло Electrolux</th><th>Тип</th><th>Помещение</th></tr>
+<tr><td>EACS/I-09 HE FMI</td><td>Стенно, 9 000 BTU</td><td class="tm-num">до около 25 м²</td></tr>
+<tr><td>EACS/I-12 HE FMI</td><td>Стенно, 12 000 BTU</td><td class="tm-num">25–35 м²</td></tr>
+<tr><td>EACS/I-18 HE FMI</td><td>Стенно, 18 000 BTU</td><td class="tm-num">35–50 м²</td></tr>
+<tr><td>EACU/I-12CNS</td><td>Подово (конзолно), 12 000 BTU</td><td class="tm-num">25–35 м², под прозорец или ниско на стената</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Комбинацията от външно и вътрешни тела трябва да е в таблицата с разрешени комбинации на производителя. Проверете я преди покупка или попитайте в магазина. Цените са към декември 2026 г. и се променят с промоциите.</p>
+
+<h2 id="plyusove">Мулти сплит или няколко отделни климатика</h2>
+<p><strong>Мулти сплит печели, когато местата за външни тела са ограничени; отделните климатици печелят по цена и независимост.</strong></p>
+<div class="tm-grid">
+<div class="tm-card"><b>Предимства</b><span>Едно външно тяло вместо три или четири. По-чиста фасада, по-малко шум на терасата, един ел. кръг за външното тяло. Решение за сгради, в които правилата позволяват само едно тяло на жилище.</span></div>
+<div class="tm-card"><b>Недостатъци</b><span>Обикновено излиза по-скъпо от отделни климатици със същата мощност. При повреда на външното тяло спират всички стаи. Монтажът е по-сложен, с повече и по-дълги тръби.</span></div>
+<div class="tm-card"><b>Един режим за всички</b><span>Всички вътрешни тела работят едновременно или на отопление, или на охлаждане. Не може една стая да се охлажда, а друга да се отоплява.</span></div>
+<div class="tm-card"><b>Поетапно добавяне</b><span>Може да монтирате външно тяло за 3 стаи и първоначално само 2 вътрешни, ако комбинацията е разрешена. Третото се добавя по-късно.</span></div>
+</div>
+
+<h2 id="moshtnost">Как да изберете мощността на вътрешните тела</h2>
+<p><strong>Оразмерявайте всяко вътрешно тяло по неговата стая: около 9 000 BTU до 25 м², 12 000 BTU за 25–35 м² и 18 000 BTU за 35–50 м².</strong> Последен етаж, южно изложение и големи прозорци изискват стъпка нагоре.</p>
+<p>Сборът от мощностите на вътрешните тела може да е малко по-голям от мощността на външното, защото рядко всички стаи работят на максимум едновременно. Колко точно е разрешено, пише в таблицата с комбинации на производителя. Ако обикновено всички стаи работят заедно на пълна мощност, вземете по-голямото външно тяло.</p>
+<p>Подовото (конзолно) тяло е удобно за мансарди, стаи със скосени тавани и места под прозорец. При отопление топлият въздух тръгва отдолу и стаята се затопля по-равномерно.</p>
+
+<h2 id="montazh">Монтаж и ограничения</h2>
+<p><strong>Мулти сплит системата се монтира от сертифициран техник, като всяко вътрешно тяло се свързва с външното със своя двойка тръби.</strong> Затова планирането е по-важно, отколкото при обикновен климатик.</p>
+<ul class="tm-list">
+<li><strong>Дължина на тръбите:</strong> има максимална дължина за всяко тяло и обща дължина за системата, както и максимална разлика във височината. Данните са в инструкцията на външното тяло.</li>
+<li><strong>Трасе:</strong> тръбите за няколко стаи минават през стени и коридори. Най-лесно е при ремонт, когато могат да се скрият в стените.</li>
+<li><strong>Кондензът:</strong> всяко вътрешно тяло има нужда от отвеждане на водата при охлаждане.</li>
+<li><strong>Захранване:</strong> външното тяло се захранва от отделна линия с предпазител според мощността.</li>
+<li><strong>Гаранция:</strong> условията обикновено изискват монтаж от оторизиран сервиз. Проверете гаранционната карта.</li>
+</ul>
+
+<h2 id="energiya">Ефективност и разход на ток</h2>
+<p><strong>Мулти сплит системите също имат енергиен етикет със SEER и SCOP, по скалата от A+++ до D.</strong> Сравнявайте стойностите за конкретната комбинация, която ще монтирате.</p>
+<p>Инверторното външно тяло намалява оборотите, когато работят само една-две стаи. Отоплението с климатик е многократно по-евтино от конвектор: при SCOP около 4 всеки 1 kWh ток дава около 4 kWh топлина. Ориентировъчно, при 0,14 €/kWh топлината от климатика излиза около 0,035 € за kWh, а от конвектор – 0,14 €.</p>
+
+<h2 id="dostavka">Доставка, плащане и гаранция</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> при онлайн поръчка над 50 €, до 5 работни дни.</li>
+<li><strong>Качване до етаж</strong> срещу такса в градовете, в които има магазин Техмарт.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки продукт.</li>
+<li><strong>14 магазина в страната</strong> – вижте <a href="https://techmart.bg/store/">адресите</a>.</li>
+<li><strong>Гаранция:</strong> посочена е на страницата на всеки модел.</li>
+</ul>
+<p>Поръчайте външното и вътрешните тела заедно, за да пристигнат и да се монтират наведнъж. Ако климатизирате само една стая, вижте <a href="https://techmart.bg/invertorni-klimatici">стенните инверторни климатици</a>, а за големи зали – <a href="https://techmart.bg/kolonni-klimatici">колонните климатици</a>. Всички видове са в категория <a href="https://techmart.bg/klimatici">Климатици</a>.</p>
+
+<h2 id="vaprosi">Често задавани въпроси за мулти сплит системите</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Какво е мулти сплит климатик?</h3><p>Това е система с едно външно тяло и от 2 до 5 вътрешни тела в различни стаи. Всяка стая се управлява отделно, но всички тела работят в един режим – отопление или охлаждане.</p></div>
+<div class="tm-faq-item"><h3>Мулти сплит или отделни климатици – кое е по-изгодно?</h3><p>Отделните климатици обикновено излизат по-евтино и са независими при повреда. Мулти сплит си струва, когато на фасадата има място само за едно външно тяло или правилата на сградата не позволяват повече.</p></div>
+<div class="tm-faq-item"><h3>Мога ли да сложа по-малко вътрешни тела от максималния брой?</h3><p>Обикновено да, ако комбинацията е в таблицата на производителя. Така може да започнете с две стаи и да добавите трета по-късно.</p></div>
+<div class="tm-faq-item"><h3>Може ли една стая да се отоплява, а друга да се охлажда?</h3><p>Не. При битовите мулти сплит системи всички вътрешни тела работят в един и същ режим. Може да изключите отделни стаи или да зададете различна температура.</p></div>
+<div class="tm-faq-item"><h3>Какво става, ако се повреди външното тяло?</h3><p>Спират всички вътрешни тела, свързани с него. Това е основният недостатък на мулти сплит спрямо отделните климатици.</p></div>
+<div class="tm-faq-item"><h3>Колко струва мулти сплит система за 3 стаи?</h3><p>Сумата е цената на външно тяло за 3 стаи плюс три вътрешни тела, а монтажът се плаща отделно. Вътрешните тела в Техмарт започват от около 225 €. Точната цена на всяко тяло е на страницата му.</p></div>
+<div class="tm-faq-item"><h3>Има ли подово тяло за мулти сплит?</h3><p>Да, в момента има конзолно (подово) тяло Electrolux 12 000 BTU. То се монтира ниско на стената и е подходящо за мансарди и стаи с ниски или скосени тавани.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Мулти сплит системи в Техмарт:</strong> 10 продукта Electrolux – външни тела за 2 до 5 стаи и стенни и подови вътрешни тела от 9 000 до 18 000 BTU, от около 225 € за тяло.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>

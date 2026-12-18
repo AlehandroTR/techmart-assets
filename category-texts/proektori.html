@@ -1,0 +1,162 @@
+<div class="tmcat-proek">
+<style>
+.tmcat-proek{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-proek h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-proek h2:first-of-type{margin-top:8px;}
+.tmcat-proek h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-proek p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-proek p strong,.tmcat-proek li strong{color:var(--tm-dark);}
+.tmcat-proek a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-proek a:hover{text-decoration:underline;}
+.tmcat-proek ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-proek ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-proek .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-proek .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-proek .tm-tldr p:last-child{margin:0;}
+.tmcat-proek .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-proek .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-proek .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-proek .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-proek table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-proek table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-proek table.tm-table tr{display:table-row!important;}
+.tmcat-proek table.tm-table th,.tmcat-proek table.tm-table td{display:table-cell!important;}
+.tmcat-proek table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-proek table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-proek table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-proek table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-proek table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-proek .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-proek .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-proek .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-proek .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-proek .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-proek .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-proek .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-proek .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-proek .tm-arielli p:last-child{margin:0;}
+.tmcat-proek .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-proek .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-proek .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-proek .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-proek .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-proek .tm-faq-item p{margin:0;}
+.tmcat-proek .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-proek .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-proek .tm-footer p:last-child{margin:0;}
+.tmcat-proek .tm-footer strong{color:#fff;}
+.tmcat-proek .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-proek h2{font-size:20px;margin-top:32px;}
+.tmcat-proek .tm-toc ol{columns:1;}
+.tmcat-proek .tm-tldr,.tmcat-proek .tm-footer,.tmcat-proek .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> Проекторът дава картина от 80 до над 120 инча за домашно кино, спорт, игри и презентации. В момента в Техмарт има проектори на <a href="https://techmart.bg/lg">LG</a> и <a href="https://techmart.bg/xiaomi">Xiaomi</a> на цени от около 210 € до около 5 400 €.</p>
+<p>Най-важните характеристики при избора са яркостта в ANSI лумена, реалната резолюция и разстоянието до стената. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Имаме 14 магазина в страната.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#vidove">Видове проектори</a></li>
+<li><a href="#yarkost">Яркост: колко лумена</a></li>
+<li><a href="#rezolyuciya">Резолюция</a></li>
+<li><a href="#razstoyanie">Разстояние и размер на картината</a></li>
+<li><a href="#svetlina">Лампа, LED или лазер</a></li>
+<li><a href="#ekran-zvuk">Екран, звук и връзки</a></li>
+<li><a href="#dostavka">Доставка и плащане</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="vidove">Видове проектори</h2>
+<p>Проекторите за дома се делят основно по това къде стоят и колко са ярки.</p>
+<table class="tm-table">
+<tbody>
+<tr><th>Тип</th><th>За кого е</th><th>Ключова характеристика</th></tr>
+<tr><td>Компактен смарт проектор</td><td>Филми в спалнята, детска стая, вила, кино на двора</td><td>Малък и лек, с вградени приложения; по-ниска яркост</td></tr>
+<tr><td>Проектор за домашно кино</td><td>Хол или отделна стая за филми</td><td>По-висока яркост и резолюция, по-добри цветове</td></tr>
+<tr><td>Проектор с ултракъсо разстояние (UST)</td><td>Хол вместо голям телевизор</td><td>Стои на шкаф на сантиметри от стената и дава голям образ</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Цените са към декември 2026 г. и се променят с промоциите. Актуалната цена и характеристиките са на страницата на всеки модел.</p>
+
+<h2 id="yarkost">Яркост: колко лумена ви трябват</h2>
+<p><strong>Сравнявайте яркостта в ANSI лумени.</strong> Някои производители посочват други единици (например „LED лумени“), които дават по-голямо число и не са пряко сравними с ANSI.</p>
+<table class="tm-table">
+<tbody>
+<tr><th>Помещение</th><th>Ориентировъчна яркост</th></tr>
+<tr><td>Напълно тъмна стая</td><td class="tm-num">от около 500 – 1 000 ANSI лумена</td></tr>
+<tr><td>Хол с дръпнати пердета вечер</td><td class="tm-num">около 1 500 – 2 500 ANSI лумена</td></tr>
+<tr><td>Стая с повече светлина, през деня</td><td class="tm-num">над 2 500 ANSI лумена и специален екран</td></tr>
+</tbody>
+</table>
+<p>Колкото по-голям е образът, толкова повече яркост е нужна: светлината се разпределя върху по-голяма площ. Проекторът не може да покаже черно, по-тъмно от стената при запалена лампа, затова тъмната стая е най-добрият му съюзник.</p>
+
+<h2 id="rezolyuciya">Резолюция</h2>
+<p><strong>За филми в хола търсете поне Full HD (1920 × 1080) реална резолюция.</strong> При голям образ ниската резолюция се вижда ясно. Внимавайте с надписа „поддържа 4K“ – често означава, че проекторът приема 4K сигнал, но го показва с по-ниска резолюция.</p>
+<ul class="tm-list">
+<li><strong>Реална (native) резолюция</strong> – колко пиксела има чипът. Тя е важна.</li>
+<li><strong>4K с изместване на пиксела</strong> – много 4K проектори за дома показват 4K чрез бързо изместване на пикселите. Резултатът е видимо по-остър от Full HD.</li>
+<li><strong>HDR</strong> – при проекторите ефектът е по-скромен, отколкото при телевизорите, заради по-ниската яркост.</li>
+</ul>
+
+<h2 id="razstoyanie">Разстояние и размер на картината</h2>
+<p><strong>Разберете разстоянието от проектора до стената, преди да изберете модел.</strong> То зависи от проекционното съотношение (throw ratio) в характеристиките. Разстоянието до стената е ширината на картината, умножена по това съотношение.</p>
+<p>Пример: при съотношение 1,2:1 картина от 100 инча (широка около 2,2 м) изисква около 2,65 м от проектора до стената. Проекторите с ултракъсо разстояние имат съотношение около 0,2–0,3:1 и стоят на 20–40 см от стената за подобен размер.</p>
+<table class="tm-table">
+<tbody>
+<tr><th>Диагонал</th><th>Ширина на образа (16:9)</th><th>Разстояние за гледане</th></tr>
+<tr><td>80″</td><td class="tm-num">около 1,8 м</td><td class="tm-num">около 2,5 – 3,5 м</td></tr>
+<tr><td>100″</td><td class="tm-num">около 2,2 м</td><td class="tm-num">около 3 – 4 м</td></tr>
+<tr><td>120″</td><td class="tm-num">около 2,7 м</td><td class="tm-num">около 3,5 – 5 м</td></tr>
+</tbody>
+</table>
+<p>Полезни функции за лесно поставяне: <strong>автофокус</strong>, <strong>автоматична корекция на трапеца</strong> и <strong>изместване на обектива (lens shift)</strong>. Цифровата корекция на трапеца леко намалява резкостта, затова е по-добре проекторът да стои срещу центъра на екрана.</p>
+
+<h2 id="svetlina">Лампа, LED или лазер</h2>
+<p><strong>Лазерният и LED източникът издържат много по-дълго от лампата и не се сменят.</strong> Лампата е по-евтина в началото, но след няколко хиляди часа губи яркост и трябва да се смени.</p>
+<div class="tm-grid">
+<div class="tm-card"><b>Лампа</b><span>По-ниска цена на проектора. Яркостта пада с времето, а лампата се сменя. Нужно е време за загряване.</span></div>
+<div class="tm-card"><b>LED</b><span>Тих, малък и пести ток. Типичен за компактните смарт проектори. Обикновено е по-малко ярък.</span></div>
+<div class="tm-card"><b>Лазер</b><span>Висока яркост, наситени цветове и дълъг живот, обикновено десетки хиляди часа. Включва се веднага. Най-скъпият вариант.</span></div>
+</div>
+
+<h2 id="ekran-zvuk">Екран, звук и връзки</h2>
+<p><strong>Гладка бяла стена стига за начало, но специалният екран дава по-ярка и по-контрастна картина.</strong> За проектори с ултракъсо разстояние в светла стая има екрани, които отразяват светлината от проектора и потискат светлината от тавана.</p>
+<ul class="tm-list">
+<li><strong>Звук:</strong> вградените говорители стигат за малка стая. За кино свържете <a href="https://techmart.bg/saundbar-sistemi">саундбар</a> или аудио система през HDMI ARC, оптичен изход или Bluetooth.</li>
+<li><strong>Смарт система:</strong> много проектори имат вградени приложения и Wi-Fi. Ако вашият няма, добавете <a href="https://techmart.bg/multimediq-pleyri">мултимедиен плейър</a>.</li>
+<li><strong>Игри:</strong> вижте закъснението на входа (input lag) в милисекунди – под около 20–30 ms е комфортно за конзола.</li>
+<li><strong>Шум:</strong> вентилаторът се чува; за тиха стая търсете стойност около 30 dB или по-малко.</li>
+</ul>
+<p>Колебаете се между проектор и голям телевизор? Телевизорът е по-ярък и по-лесен за всекидневно гледане през деня. Вижте <a href="https://techmart.bg/televizori">телевизорите</a> в Техмарт.</p>
+
+<h2 id="dostavka">Доставка и плащане</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> до всяка точка на страната при онлайн поръчка над 50 €. Срокът е до 5 работни дни.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната.</strong> Вижте <a href="https://techmart.bg/store/">адресите на магазините</a>.</li>
+<li><strong>Гаранция:</strong> срокът зависи от марката и модела. Посочен е на страницата на всеки проектор.</li>
+</ul>
+
+<h2 id="vaprosi">Често задавани въпроси за проекторите</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Колко лумена трябва да има проектор за хол?</h3><p>За хол с дръпнати пердета вечер – около 1 500–2 500 ANSI лумена. За гледане през деня – над 2 500 ANSI лумена и подходящ екран. В напълно тъмна стая стигат и по-малко.</p></div>
+<div class="tm-faq-item"><h3>Мога ли да прожектирам на стената?</h3><p>Да, гладка бяла или светлосива матова стена дава добра картина. Специалният екран е по-ярък и с по-добър контраст, особено при светлина в стаята.</p></div>
+<div class="tm-faq-item"><h3>Проектор или телевизор?</h3><p>Проекторът дава по-голям образ за парите и е подходящ за филми вечер. Телевизорът е по-ярък, по-контрастен през деня и по-удобен за ежедневно гледане. Много хора използват и двете.</p></div>
+<div class="tm-faq-item"><h3>На какво разстояние се слага проекторът?</h3><p>Зависи от проекционното съотношение. При 1,2:1 за 100-инчов образ трябват около 2,65 м. Проекторите с ултракъсо разстояние стоят на 20–40 см от стената.</p></div>
+<div class="tm-faq-item"><h3>Колко издържа лампата на проектора?</h3><p>Обикновено няколко хиляди часа, в зависимост от модела и режима. Лазерните и LED проекторите издържат много по-дълго и нямат лампа за смяна. Точните данни са в характеристиките.</p></div>
+<div class="tm-faq-item"><h3>Мога ли да свържа телефона към проектора?</h3><p>Да, при смарт проектори с Wi-Fi и поддръжка на безжично пускане от телефона, или с кабел USB-C към HDMI, ако телефонът го поддържа. Проверете какво поддържат и двете устройства.</p></div>
+<div class="tm-faq-item"><h3>Става ли проекторът за игри?</h3><p>Да, ако закъснението на входа е ниско – около 20–30 ms или по-малко. Проверете тази стойност в характеристиките и дали има режим за игри.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Проектори в Техмарт:</strong> модели на LG и Xiaomi – от компактни смарт проектори до проектори за домашно кино, от около 210 € до около 5 400 €.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>
