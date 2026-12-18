@@ -1,0 +1,152 @@
+<div class="tmcat-tost">
+<style>
+.tmcat-tost{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-tost h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-tost h2:first-of-type{margin-top:8px;}
+.tmcat-tost h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-tost p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-tost p strong,.tmcat-tost li strong{color:var(--tm-dark);}
+.tmcat-tost a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-tost a:hover{text-decoration:underline;}
+.tmcat-tost ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-tost ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-tost .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-tost .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-tost .tm-tldr p:last-child{margin:0;}
+.tmcat-tost .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-tost .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-tost .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-tost .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-tost table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-tost table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-tost table.tm-table tr{display:table-row!important;}
+.tmcat-tost table.tm-table th,.tmcat-tost table.tm-table td{display:table-cell!important;}
+.tmcat-tost table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-tost table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-tost table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-tost table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-tost table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-tost .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-tost .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-tost .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-tost .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-tost .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-tost .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-tost .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-tost .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-tost .tm-arielli p:last-child{margin:0;}
+.tmcat-tost .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-tost .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-tost .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-tost .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-tost .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-tost .tm-faq-item p{margin:0;}
+.tmcat-tost .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-tost .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-tost .tm-footer p:last-child{margin:0;}
+.tmcat-tost .tm-footer strong{color:#fff;}
+.tmcat-tost .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-tost h2{font-size:20px;margin-top:32px;}
+.tmcat-tost .tm-toc ol{columns:1;}
+.tmcat-tost .tm-tldr,.tmcat-tost .tm-footer,.tmcat-tost .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> В Техмарт има около 18 тостера от 7 марки: Philips, Bosch, Sencor, AEG, Rohnson, Gorenje и Tefal. Цените са от около 18 € до около 62 €, а типичната цена е около 40 €. Philips има най-много модели в категорията, 8 от 18.</p>
+<p>Почти всички са <strong>тостери с два слота</strong> и мощност от 700 до 970 W. Повечето имат решетка за кифлички и високо повдигане на филиите. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Тостерите могат да се видят и в 14-те магазина на Техмарт.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#vidove">Видове тостери и цени</a></li>
+<li><a href="#slotove">Слотове и размер на филиите</a></li>
+<li><a href="#funkcii">Степени и функции</a></li>
+<li><a href="#korpus">Корпус и безопасност</a></li>
+<li><a href="#marki">Марки в Техмарт</a></li>
+<li><a href="#dostavka">Доставка и почистване</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="vidove">Видове тостери и колко струват</h2>
+<p>Тостерът е прост уред, но моделите се различават по корпуса, функциите и удобството.</p>
+<table class="tm-table">
+<tbody>
+<tr><th>Вид</th><th>Какво предлага</th><th>Цени в Техмарт</th></tr>
+<tr><td>С пластмасов корпус</td><td>Лек, по-хладен отвън, най-достъпен</td><td class="tm-num">от около 18 €</td></tr>
+<tr><td>С корпус от инокс или метал</td><td>По-здрав, стои добре до метална кана и кафемашина</td><td class="tm-num">от около 40 €</td></tr>
+<tr><td>С един дълъг слот</td><td>Дълги филии от питка или домашен хляб</td><td class="tm-num">около 60 €</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Цените са към декември 2026 г. и се променят с промоциите. Актуалната цена е на страницата на всеки модел.</p>
+<p>За топъл сандвич с плънка тостерът не е подходящ. Вижте <a href="https://techmart.bg/multigrilove-i-gofretnici">мултигриловете и гофретниците</a> или <a href="https://techmart.bg/skari-i-mini-furni">мини фурните</a>.</p>
+
+<h2 id="slotove">Слотове и размер на филиите</h2>
+<p><strong>За 1–2 души стига тостер с два слота, а за семейство, което закусва едновременно, търсете два широки слота или два тостера.</strong> Четирислотови тостери в момента няма в категорията.</p>
+<ul class="tm-list">
+<li><strong>Ширина на слота:</strong> стандартът е около 3 см. Широките слотове побират по-дебели филии от домашен хляб и бейгъли.</li>
+<li><strong>Самоцентриране:</strong> щипките хващат филията по средата, така че и тънката, и дебелата се запичат равномерно от двете страни.</li>
+<li><strong>Дълъг слот:</strong> побира една дълга филия или две къси една до друга.</li>
+</ul>
+
+<h2 id="funkcii">Степени на запичане и функции</h2>
+<p><strong>6–8 степени на запичане стигат за всеки вкус.</strong> При тостерите в Техмарт броят им е от 6 до 8.</p>
+<div class="tm-grid">
+<div class="tm-card"><b>Размразяване</b><span>Удължава цикъла за филия направо от фризера, без да изгаря повърхността.</span></div>
+<div class="tm-card"><b>Затопляне</b><span>Затопля изстинала филия, без да я запича отново.</span></div>
+<div class="tm-card"><b>Високо повдигане</b><span>Повдига филията по-високо след края. Малките парчета се вадят без пръсти и без нож.</span></div>
+<div class="tm-card"><b>Решетка за кифлички</b><span>Слага се отгоре и затопля кроасани и кифлички. Има я при повечето модели в категорията.</span></div>
+<div class="tm-card"><b>Стоп бутон</b><span>Прекъсва запичането, ако филията е готова по-рано.</span></div>
+<div class="tm-card"><b>Капак против прах</b><span>При някои модели. Пази слотовете чисти, когато тостерът не се ползва.</span></div>
+</div>
+
+<h2 id="korpus">Корпус и безопасност</h2>
+<p><strong>Ако в дома има деца, изберете модел с корпус, който остава хладен отвън.</strong> Пластмасовите тостери обикновено се нагряват по-малко отвън от металните.</p>
+<ul class="tm-list">
+<li><strong>Автоматично изключване:</strong> тостерът спира, когато свърши цикълът или ако филия заседне.</li>
+<li><strong>Тавичка за трохи:</strong> изважда се отдолу. Изтръсквайте я често, защото натрупаните трохи могат да загорят.</li>
+<li><strong>Място:</strong> поставете тостера на равна повърхност, далеч от завеси и шкафове над него.</li>
+</ul>
+<p>Мощността в категорията е от 700 до 970 W. Тостер от 900 W, който работи 3 минути, изразходва около 0,045 kWh. Това е под 1 цент при около 0,14 €/kWh (ориентировъчно).</p>
+
+<h2 id="marki">Марки тостери в Техмарт</h2>
+<table class="tm-table">
+<tbody>
+<tr><th>Марка</th><th>Какво предлага</th><th>Модели</th></tr>
+<tr><td><a href="https://techmart.bg/philips">Philips</a></td><td>Пластмасови и метални модели, 8 степени, решетка за кифлички</td><td class="tm-num">8</td></tr>
+<tr><td><a href="https://techmart.bg/bosch">Bosch</a></td><td>Модели с решетка за кифлички, вкл. с корпус от инокс</td><td class="tm-num">3</td></tr>
+<tr><td>Sencor</td><td>Компактни пластмасови тостери</td><td class="tm-num">2</td></tr>
+<tr><td><a href="https://techmart.bg/aeg">AEG</a></td><td>Тостери от инокс с решетка за кифлички</td><td class="tm-num">2</td></tr>
+<tr><td>Rohnson, <a href="https://techmart.bg/gorenje">Gorenje</a>, <a href="https://techmart.bg/tefal">Tefal</a></td><td>По един модел от всяка марка</td><td class="tm-num">3</td></tr>
+</tbody>
+</table>
+
+<h2 id="dostavka">Доставка, плащане и почистване</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> при онлайн поръчка над 50 €. Срокът е до 5 работни дни. При поръчка под тази сума доставката е по <a href="https://techmart.bg/usloviq-za-onlajn-pazaruvane">условията за онлайн пазаруване</a>.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната</strong>. Вижте <a href="https://techmart.bg/store/">адресите на магазините</a>.</li>
+<li><strong>Гаранция:</strong> срокът е посочен на страницата на всеки модел.</li>
+</ul>
+<p><strong>Преди първата употреба пуснете тостера празен 1–2 пъти на средна степен.</strong> Така изгаря защитното покритие от нагревателите. Може да има лека миризма, затова проветрете. Почиствайте само изключен и изстинал тостер: изтръскайте тавичката и забършете корпуса с влажна кърпа.</p>
+
+<h2 id="vaprosi">Често задавани въпроси за тостерите</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Колко вата трябва да е тостерът?</h3><p>За два слота 800–1 000 W е напълно достатъчно. По-високата мощност запича малко по-бързо, но разликата е секунди.</p></div>
+<div class="tm-faq-item"><h3>Защо тостерът запича неравномерно?</h3><p>Най-често заради трохи по нагревателите или филии с различна дебелина. Почистете тавичката и режете филиите еднакво. Тостерите със самоцентриране запичат по-равномерно.</p></div>
+<div class="tm-faq-item"><h3>Мога ли да запичам замразен хляб?</h3><p>Да, при моделите с функция за размразяване. Тя удължава цикъла, без да изгаря повърхността.</p></div>
+<div class="tm-faq-item"><h3>Метален или пластмасов тостер?</h3><p>Металният е по-здрав и изглежда по-добре, но обикновено се нагрява повече отвън. Пластмасовият е по-лек, по-евтин и по-хладен на допир.</p></div>
+<div class="tm-faq-item"><h3>Мога ли да вадя заседнала филия с нож?</h3><p>Никога, докато тостерът е включен в контакта. Изключете го, изчакайте да изстине и тогава извадете филията с дървена щипка.</p></div>
+<div class="tm-faq-item"><h3>До каква степен е добре да се запича филията?</h3><p>До златисто. Препоръката за домашно приготвяне е да не се запича до тъмнокафяво, за да има по-малко акриламид.</p></div>
+<div class="tm-faq-item"><h3>Тостер или мултигрил за сандвичи?</h3><p>Тостерът запича филии. За топли сандвичи с плънка изберете мултигрил или сандвич тостер от категорията <a href="https://techmart.bg/multigrilove-i-gofretnici">мултигрилове и гофретници</a>.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Тостери в Техмарт:</strong> 18 модела от Philips, Bosch, Sencor, AEG, Rohnson, Gorenje и Tefal. С пластмасов или метален корпус, с един или два слота и решетка за кифлички, от около 18 € до около 62 €.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>

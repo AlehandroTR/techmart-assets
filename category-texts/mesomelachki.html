@@ -1,0 +1,143 @@
+<div class="tmcat-mesom">
+<style>
+.tmcat-mesom{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-mesom h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-mesom h2:first-of-type{margin-top:8px;}
+.tmcat-mesom h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-mesom p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-mesom p strong,.tmcat-mesom li strong{color:var(--tm-dark);}
+.tmcat-mesom a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-mesom a:hover{text-decoration:underline;}
+.tmcat-mesom ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-mesom ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-mesom .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-mesom .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-mesom .tm-tldr p:last-child{margin:0;}
+.tmcat-mesom .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-mesom .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-mesom .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-mesom .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-mesom table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-mesom table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-mesom table.tm-table tr{display:table-row!important;}
+.tmcat-mesom table.tm-table th,.tmcat-mesom table.tm-table td{display:table-cell!important;}
+.tmcat-mesom table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-mesom table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-mesom table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-mesom table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-mesom table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-mesom .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-mesom .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-mesom .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-mesom .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-mesom .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-mesom .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-mesom .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-mesom .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-mesom .tm-arielli p:last-child{margin:0;}
+.tmcat-mesom .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-mesom .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-mesom .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-mesom .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-mesom .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-mesom .tm-faq-item p{margin:0;}
+.tmcat-mesom .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-mesom .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-mesom .tm-footer p:last-child{margin:0;}
+.tmcat-mesom .tm-footer strong{color:#fff;}
+.tmcat-mesom .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-mesom h2{font-size:20px;margin-top:32px;}
+.tmcat-mesom .tm-toc ol{columns:1;}
+.tmcat-mesom .tm-tldr,.tmcat-mesom .tm-footer,.tmcat-mesom .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> В момента в Техмарт има месомелачки от 3 марки: Bosch, Tefal и Rohnson. Цените са от около 65 € до около 200 €, а типичната цена е около 140 €. Всички са електрически модели за домашна употреба.</p>
+<p>Основните разлики между моделите са в капацитета в килограми на минута, броя решетки и приставките за наденици, кебе и стъргане. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Месомелачките могат да се видят и в 14-те магазина на Техмарт.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#kak-raboti">Как работи месомелачката</a></li>
+<li><a href="#moshtnost">Мощност и капацитет</a></li>
+<li><a href="#reshetki">Решетки и приставки</a></li>
+<li><a href="#materiali">Материали и почистване</a></li>
+<li><a href="#marki">Марки в Техмарт</a></li>
+<li><a href="#dostavka">Доставка и плащане</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="kak-raboti">Как работи месомелачката</h2>
+<p><strong>Шнек избутва месото към въртящ се нож, който го реже през метална решетка с отвори.</strong> Размерът на отворите определя дали каймата ще е ситна или едра.</p>
+<p>Домашната кайма има едно голямо предимство: знаете от какво месо е и колко мазнина има. Можете да смесите свинско и телешко в пропорцията, която харесвате, и да я смелите точно преди готвене.</p>
+<p>Ако ви трябва кайма рядко и на малки количества, ножът на <a href="https://techmart.bg/kuhnenski-roboti">кухненски робот</a> също насича месо. Текстурата обаче е различна: месото се кълца, а не се мели.</p>
+
+<h2 id="moshtnost">Мощност и капацитет: какво значат числата</h2>
+<p><strong>Най-полезното число е капацитетът в килограми на минута, а не мощността във ватове.</strong> Той показва колко бързо уредът мели нарязано месо без жили.</p>
+<ul class="tm-list">
+<li><strong>Номинална мощност:</strong> с нея моторът работи нормално. Обикновено е няколкостотин вата.</li>
+<li><strong>Максимална мощност (блокирана):</strong> голямото число на кутията. При моделите в Техмарт то е между 1 400 и 2 500 W. Показва силата на мотора в момента на най-голямо натоварване, но не и при нормална работа.</li>
+<li><strong>Капацитет:</strong> домашните месомелачки обикновено мелят от около 1,5 до над 3 kg/min. За кайма за семейна вечеря стига и по-ниското. За наденици и зимни запаси вижте моделите с по-висок капацитет.</li>
+</ul>
+<p>Гледайте и за <strong>обратен ход (реверс)</strong>. Когато жила се увие около ножа, бутонът завърта шнека назад и освобождава задръстването, без да разглобявате.</p>
+
+<h2 id="reshetki">Решетки и приставки</h2>
+<p><strong>Моделите в Техмарт идват с 2 или 3 решетки с различни отвори и приставка за наденици.</strong> Ситната е за кюфтета и пълнени зеленчуци, а едрата е за кебапчета, наденици и бургери.</p>
+<div class="tm-grid">
+<div class="tm-card"><b>Решетки с различни отвори</b><span>Ориентир: около 3 мм за ситна кайма и пастет, около 5 мм за кюфтета, около 8 мм за едра кайма и наденици.</span></div>
+<div class="tm-card"><b>Приставка за наденици</b><span>Фуния, на която слагате черво. Пълните наденици и луканки направо от месомелачката.</span></div>
+<div class="tm-card"><b>Приставка за кебе</b><span>При някои модели. Оформя кухи рулца от кайма за пълнене.</span></div>
+<div class="tm-card"><b>Барабани за рязане и стъргане</b><span>При някои модели. Режат и стържат зеленчуци, сирене и ядки.</span></div>
+</div>
+<p>Проверете кои приставки са в комплекта и кои се купуват отделно. Посочено е в характеристиките на всеки модел.</p>
+
+<h2 id="materiali">Материали и почистване</h2>
+<p><strong>Мийте месомелачката веднага след употреба, докато остатъците не са засъхнали.</strong> Разглобете шнека, ножа и решетките и ги измийте с топла вода и четка.</p>
+<ul class="tm-list">
+<li><strong>Алуминиеви части:</strong> не се мият в съдомиялна, защото потъмняват. Мийте ги на ръка и ги подсушете веднага.</li>
+<li><strong>Неръждаема стомана:</strong> по-устойчива е, но ножът и решетките остават остри по-дълго, ако се мият на ръка.</li>
+<li><strong>Метален корпус:</strong> има го при част от по-мощните модели. По-тежък е и по-стабилен при работа. Пластмасовият е по-лек и по-лесен за прибиране.</li>
+<li><strong>Съвет:</strong> накрая прекарайте парче хляб през месомелачката. То избутва останалото месо и мазнина.</li>
+</ul>
+<p>Точните указания за всяка част са в инструкцията на модела.</p>
+
+<h2 id="marki">Марки месомелачки в Техмарт</h2>
+<table class="tm-table">
+<tbody>
+<tr><th>Марка</th><th>Какво предлага</th></tr>
+<tr><td><a href="https://techmart.bg/bosch">Bosch</a></td><td>Модели в няколко мощности, с обратен ход и приставки</td></tr>
+<tr><td><a href="https://techmart.bg/tefal">Tefal</a></td><td>Месомелачки с няколко решетки и приставки за наденици и кебе</td></tr>
+<tr><td>Rohnson</td><td>Модели на по-достъпна цена за по-рядка употреба</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Цените в категорията са към декември 2026 г. и се променят с промоциите. Актуалната цена е на страницата на всеки модел.</p>
+
+<h2 id="dostavka">Доставка и плащане</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> при онлайн поръчка над 50 €. Срокът е до 5 работни дни.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната</strong>. Вижте <a href="https://techmart.bg/store/">адресите на магазините</a>.</li>
+<li><strong>Гаранция:</strong> срокът е посочен на страницата на всеки модел.</li>
+</ul>
+
+<h2 id="vaprosi">Често задавани въпроси за месомелачките</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Мога ли да меля замразено месо?</h3><p>Не, месото трябва да е размразено. Леко охладено месо обаче се мели по-чисто, отколкото топло. Нарежете го на ивици, които влизат свободно в гърлото.</p></div>
+<div class="tm-faq-item"><h3>Мели ли месомелачката кости?</h3><p>Не, домашните месомелачки не са за кости, освен ако производителят изрично не го посочва. Костите и твърдите жили могат да повредят ножа и шнека.</p></div>
+<div class="tm-faq-item"><h3>Каква мощност трябва да има месомелачката?</h3><p>Гледайте капацитета в kg/min, а не голямото число във ватове на кутията. То обикновено е максималната (блокирана) мощност, а не тази при нормална работа.</p></div>
+<div class="tm-faq-item"><h3>Мога ли да пълня наденици?</h3><p>Да, ако моделът има приставка за наденици. Мелете с едра решетка, а после пълнете червата с фунията.</p></div>
+<div class="tm-faq-item"><h3>Защо месомелачката мачка месото, вместо да го мели?</h3><p>Най-често ножът е затъпен, решетката е монтирана обратно или в нея има жила. Проверете дали ножът е сложен с острата страна към решетката.</p></div>
+<div class="tm-faq-item"><h3>Може ли да меля зеленчуци и ядки?</h3><p>С решетките можете да мелите варени зеленчуци и меки продукти. За стъргане на сурови зеленчуци и ядки трябват барабанни приставки, които имат част от моделите.</p></div>
+<div class="tm-faq-item"><h3>Месомелачка или кухненски робот?</h3><p>За истинска кайма изберете месомелачка. Кухненският робот насича, но не мели по същия начин и не пълни наденици.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Месомелачки в Техмарт:</strong> електрически модели от Bosch, Tefal и Rohnson, с различни решетки, обратен ход и приставки за наденици и кебе, от около 65 € до около 200 €.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>
