@@ -1,0 +1,220 @@
+<div class="tmcat-hlad">
+<style>
+.tmcat-hlad{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-hlad h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-hlad h2:first-of-type{margin-top:8px;}
+.tmcat-hlad h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-hlad p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-hlad p strong,.tmcat-hlad li strong{color:var(--tm-dark);}
+.tmcat-hlad a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-hlad a:hover{text-decoration:underline;}
+.tmcat-hlad ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-hlad ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-hlad .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-hlad .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-hlad .tm-tldr p:last-child{margin:0;}
+.tmcat-hlad .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-hlad .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-hlad .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-hlad .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-hlad table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-hlad table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-hlad table.tm-table tr{display:table-row!important;}
+.tmcat-hlad table.tm-table th,.tmcat-hlad table.tm-table td{display:table-cell!important;}
+.tmcat-hlad table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-hlad table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-hlad table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-hlad table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-hlad table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-hlad .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-hlad .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-hlad .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-hlad .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-hlad .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-hlad .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-hlad .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-hlad .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-hlad .tm-arielli p:last-child{margin:0;}
+.tmcat-hlad .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-hlad .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-hlad .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-hlad .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-hlad .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-hlad .tm-faq-item p{margin:0;}
+.tmcat-hlad .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-hlad .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-hlad .tm-footer p:last-child{margin:0;}
+.tmcat-hlad .tm-footer strong{color:#fff;}
+.tmcat-hlad .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-hlad h2{font-size:20px;margin-top:32px;}
+.tmcat-hlad .tm-toc ol{columns:1;}
+.tmcat-hlad .tm-tldr,.tmcat-hlad .tm-footer,.tmcat-hlad .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> В Техмарт има над 230 хладилника от 12 марки: Liebherr, Samsung, LG, Whirlpool, Bosch, Gorenje, Indesit, AEG, TCL, CHiQ и собствената ни марка Arielli. Цените започват от около 100 € за мини бар и стигат до около 4 400 € за хладилник за вграждане. Средната цена на комбиниран хладилник с фризер е около 530 €.</p>
+<p>Най-търсеният тип е <a href="https://techmart.bg/kombinirani-hladilnici-s-frizer">комбиниран хладилник с фризер</a>. Около 70% от моделите ни са с No Frost, тоест никога не се размразяват ръчно. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Можете да ги разгледате и в някой от 14-те ни магазина в страната.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#vidove-hladilnici">Видове хладилници и цени</a></li>
+<li><a href="#kolko-litra">Колко литра са ви нужни</a></li>
+<li><a href="#razmeri">Размери и място в кухнята</a></li>
+<li><a href="#no-frost">No Frost или статичен</a></li>
+<li><a href="#energien-klas">Енергиен клас и разход на ток</a></li>
+<li><a href="#tehnologii">Технологии, които си струват</a></li>
+<li><a href="#marki">Марки хладилници в Техмарт</a></li>
+<li><a href="#dostavka">Доставка и монтаж</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="vidove-hladilnici">Видове хладилници и колко струват</h2>
+<p>Изборът започва от типа. Той определя размера, обема и цената. Ето какво има в Техмарт и в какъв ценови диапазон:</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Тип</th><th>За кого е</th><th>Ширина</th><th>Цени в Техмарт</th></tr>
+<tr><td><a href="https://techmart.bg/kombinirani-hladilnici-s-frizer">Комбиниран с фризер</a></td><td>Семейства от 2 до 5 души; най-универсалният избор</td><td class="tm-num">55–70 см</td><td class="tm-num">239 – 1 300 €</td></tr>
+<tr><td><a href="https://techmart.bg/hladilnici-s-gorna-kamera">С горна камера</a></td><td>Малки домакинства, наем, вила; най-добра цена за литър</td><td class="tm-num">50–70 см</td><td class="tm-num">178 – 1 100 €</td></tr>
+<tr><td><a href="https://techmart.bg/hladilnici-side-by-side">Side by Side</a></td><td>Големи семейства и големи кухни; диспенсър за вода и лед</td><td class="tm-num">около 90 см</td><td class="tm-num">559 – 2 560 €</td></tr>
+<tr><td><a href="https://techmart.bg/hladilnici-za-vgrazhdane">За вграждане</a></td><td>Кухни с единен вид; уредът се скрива зад фасада</td><td class="tm-num">ниша 56 см</td><td class="tm-num">389 – 4 430 €</td></tr>
+<tr><td><a href="https://techmart.bg/hladilnici-s-edna-vrata">С една врата</a></td><td>Вила, офис, второ жилище или само за хладилна част</td><td class="tm-num">50–60 см</td><td class="tm-num">170 – 1 175 €</td></tr>
+<tr><td><a href="https://techmart.bg/mini-barove">Мини бар</a></td><td>Хотелска стая, офис, детска стая</td><td class="tm-num">40–50 см</td><td class="tm-num">100 – 155 €</td></tr>
+<tr><td><a href="https://techmart.bg/vinoohladiteli">Виноохладител</a> и <a href="https://techmart.bg/hladilni-vitrini">хладилна витрина</a></td><td>Вино у дома; напитки в заведение или магазин</td><td class="tm-num">различна</td><td class="tm-num">от около 600 €</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Цените са към декември 2026 г. и се променят с промоциите. Актуалната цена е на страницата на всеки модел.</p>
+
+<div class="tm-grid">
+<div class="tm-card"><b>Комбиниран с фризер</b><span>Хладилната част е горе, фризерът с чекмеджета е долу. Обикновено около 2/3 от обема е за хладилна част. Удобен е, защото най-често ползваното е на нивото на очите.</span><span class="tm-meta">138 модела · средна цена около 530 €</span></div>
+<div class="tm-card"><b>С горна камера</b><span>Фризерът е отгоре, с отделна врата. По-прост и по-евтин, с добър обем за парите. Фризерната част обикновено е по-малка, отколкото при комбинирания.</span><span class="tm-meta">40 модела · средна цена около 305 €</span></div>
+<div class="tm-card"><b>Side by Side</b><span>Хладилник и фризер един до друг, с две вертикални врати, обикновено над 500 литра. Много модели правят лед и студена вода. Вижте дали са с вързване към водопровода или с резервоар.</span><span class="tm-meta">21 модела · средна цена около 1 420 €</span></div>
+<div class="tm-card"><b>За вграждане</b><span>Монтира се в шкаф на кухнята и не се вижда. Купува се по размера на нишата, не по външния размер. Вижте раздела за размерите по-долу.</span><span class="tm-meta">28 модела · средна цена около 920 €</span></div>
+</div>
+<p>Търсите само място за замразяване? Вижте самостоятелните <a href="https://techmart.bg/frizeri">фризери</a>, хоризонтални и вертикални.</p>
+
+<h2 id="kolko-litra">Колко литра хладилник ви трябва</h2>
+<p><strong>Правилото е около 100–150 литра на човек в домакинството.</strong> Ако пазарувате веднъж седмично или готвите много у дома, вземете от по-горната граница.</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Домакинство</th><th>Общ обем</th><th>Подходящ тип</th></tr>
+<tr><td>1 човек, вила, офис</td><td class="tm-num">до 200 л</td><td>С една врата, с горна камера, мини бар</td></tr>
+<tr><td>2 души</td><td class="tm-num">200 – 300 л</td><td>С горна камера или комбиниран до 180 см</td></tr>
+<tr><td>3–4 души</td><td class="tm-num">300 – 400 л</td><td>Комбиниран 185–203 см</td></tr>
+<tr><td>5+ души или голямо седмично пазаруване</td><td class="tm-num">400 – 600 л</td><td>Широк комбиниран (70 см) или Side by Side</td></tr>
+</tbody>
+</table>
+<p>Гледайте отделно и <strong>обема на фризера</strong>. За 2–3 души стигат 60–90 л. Ако замразявате зеленчуци от градината или месо на едро, търсете над 100 л или добавете отделен <a href="https://techmart.bg/frizeri">фризер</a>.</p>
+
+<h2 id="razmeri">Размери: ще влезе ли хладилникът в кухнята</h2>
+<p><strong>Мерете преди да изберете.</strong> Най-честата грешка е хладилник, който не влиза в нишата или вратата му не се отваря докрай.</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Размер</th><th>Стандартни стойности</th></tr>
+<tr><td>Ширина</td><td>55 и 60 см са най-честите; 70 см за по-голям обем; около 90 см за Side by Side</td></tr>
+<tr><td>Височина</td><td>85 см (под плот); 140–160 см (с горна камера); 175–203 см (комбинирани)</td></tr>
+<tr><td>Дълбочина</td><td>Обикновено 55–68 см без дръжките; при Side by Side до около 75 см</td></tr>
+<tr><td>Ниша за вграждане</td><td>Ширина 56 см; височина 82, 88, 102, 122, 140, 158 или 178 см</td></tr>
+</tbody>
+</table>
+
+<h3>Какво още да проверите</h3>
+<ul class="tm-list">
+<li><strong>Пространство за въздух:</strong> оставете около 5 см отзад и отстрани и около 10 см отгоре, освен ако инструкцията не казва друго. Притиснат хладилник работи по-натоварено и харчи повече ток.</li>
+<li><strong>Отваряне на вратата:</strong> до стена вратата се нуждае от място, за да се отвори над 90°. Иначе чекмеджетата не излизат. При повечето модели посоката на отваряне се сменя.</li>
+<li><strong>Пътят до кухнята:</strong> премерете входната врата, асансьора и тесните коридори. Side by Side често минава само без вратите.</li>
+<li><strong>Къде ще стои:</strong> не до фурна, радиатор или на пряко слънце. За неотоплена вила или гараж вижте климатичния клас (вижте въпросите по-долу).</li>
+</ul>
+
+<h2 id="no-frost">No Frost или статичен хладилник</h2>
+<p><strong>No Frost е по-добрият избор за повечето хора.</strong> Вентилатор движи студения въздух в камерата, затова не се образува лед и хладилникът не се размразява ръчно. Температурата е по-равномерна, а продуктите не залепват във фризера.</p>
+<p><strong>Статичният (капков) хладилник</strong> е по-евтин и обикновено по-тих, а храната изсъхва малко по-бавно. Минусът е, че фризерът се размразява на ръка, обикновено веднъж или два пъти в годината.</p>
+<p>Има и междинни варианти. <strong>Low Frost</strong> прави по-малко лед и се размразява по-рядко. Моделите с <strong>No Frost само във фризера</strong> пазят хладилната част по-влажна, което е добре за зеленчуците. Около 70% от хладилниците в Техмарт са с No Frost.</p>
+
+<h2 id="energien-klas">Енергиен клас и колко ток харчи хладилникът</h2>
+<p>Хладилникът работи 24 часа, 365 дни. Затова енергийният клас при него тежи повече, отколкото при всеки друг уред. От 2021 г. в ЕС важи скалата от <strong>A до G</strong>. Тя е по-строга от старата: хладилник, който беше A+++, днес обикновено е в клас D или E. Повечето добри модели сега са в класове <strong>C–E</strong>, а A и B са най-икономичните.</p>
+<p>На етикета е посочен <strong>годишният разход в kWh</strong>. По него сравнявате реално. Ориентировъчен пример за комбиниран хладилник около 350 л при цена около 0,14 €/kWh:</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Енергиен клас</th><th>Разход годишно</th><th>Сметка годишно</th></tr>
+<tr><td>A</td><td class="tm-num">около 110 kWh</td><td class="tm-num">около 15 €</td></tr>
+<tr><td>C</td><td class="tm-num">около 165 kWh</td><td class="tm-num">около 23 €</td></tr>
+<tr><td>E</td><td class="tm-num">около 250 kWh</td><td class="tm-num">около 35 €</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Изчислението е ориентировъчно. Точният разход е на енергийния етикет на модела, а цената зависи от вашия тарифен план.</p>
+<p>За 10–15 години живот на хладилника разликата между клас E и C е около 150–200 €. Ако двата модела се различават по цена с по-малко от това, по-икономичният се изплаща.</p>
+<p>На етикета е и <strong>шумът в dB</strong> с клас от A до D. Под 40 dB е тих хладилник. За отворена кухня към хола търсете 35–37 dB.</p>
+
+<h2 id="tehnologii">Технологии, които си струва да имате</h2>
+<div class="tm-grid">
+<div class="tm-card"><b>Инверторен компресор</b><span>Компресорът променя оборотите си, вместо да се включва и изключва. Харчи по-малко ток, по-тих е и обикновено издържа по-дълго.</span></div>
+<div class="tm-card"><b>Зона за свежест (около 0 °C)</b><span>Отделно чекмедже, в което месото, рибата и зеленчуците се пазят свежи няколко пъти по-дълго. Различните марки я наричат различно, например BioFresh при Liebherr.</span></div>
+<div class="tm-card"><b>Бързо охлаждане и бързо замразяване</b><span>Временно засилва охлаждането след голямо пазаруване, за да не се затопли храната, която вече е вътре.</span></div>
+<div class="tm-card"><b>Ваканционен режим</b><span>Когато сте на път, хладилната част работи на минимум, а фризерът продължава нормално. Пести ток.</span></div>
+<div class="tm-card"><b>Диспенсър за вода и лед</b><span>Има го при повечето Side by Side. Моделите с вързване към водопровода трябва да стоят близо до кран.</span></div>
+<div class="tm-card"><b>Wi-Fi и приложение</b><span>Променяте температурата от телефона и получавате известие при отворена врата или прекъснат ток.</span></div>
+</div>
+
+<h2 id="marki">Марки хладилници в Техмарт</h2>
+<p>Имаме хладилници от 12 марки във всички ценови класове. Ето с какво е известна всяка от тях:</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Марка</th><th>С какво е известна</th><th>Модели</th></tr>
+<tr><td><a href="https://techmart.bg/arielli">Arielli</a></td><td>Собствената марка на Техмарт; най-широк избор от мини бар до Side by Side на достъпни цени</td><td class="tm-num">65</td></tr>
+<tr><td><a href="https://techmart.bg/lg">LG</a></td><td>Инверторни компресори, Side by Side и големи комбинирани модели</td><td class="tm-num">34</td></tr>
+<tr><td><a href="https://techmart.bg/liebherr">Liebherr</a></td><td>Немски специалист само по охлаждане; дълъг живот, BioFresh, много модели за вграждане</td><td class="tm-num">33</td></tr>
+<tr><td><a href="https://techmart.bg/samsung">Samsung</a></td><td>Модерен дизайн, Side by Side, умни функции и Wi-Fi</td><td class="tm-num">31</td></tr>
+<tr><td><a href="https://techmart.bg/whirlpool">Whirlpool</a></td><td>Голям избор за вграждане и надеждни комбинирани модели</td><td class="tm-num">23</td></tr>
+<tr><td><a href="https://techmart.bg/gorenje">Gorenje</a></td><td>Европейски уреди с добро съотношение цена–качество</td><td class="tm-num">17</td></tr>
+<tr><td><a href="https://techmart.bg/indesit">Indesit</a></td><td>Прости, практични модели на достъпна цена</td><td class="tm-num">12</td></tr>
+<tr><td><a href="https://techmart.bg/bosch">Bosch</a></td><td>Немско качество, тиха работа, модели за вграждане</td><td class="tm-num">9</td></tr>
+<tr><td>CHiQ, TCL, AEG, Tesla</td><td>Още варианти, от изгодни комбинирани модели до AEG за вграждане</td><td class="tm-num">16</td></tr>
+</tbody>
+</table>
+
+<div class="tm-arielli">
+<span class="tm-badge">Само в Техмарт</span>
+<p><strong>Arielli</strong> е собствената марка на Техмарт и марката с най-много хладилници при нас. Има ги във всички формати: мини барове, с горна камера, комбинирани с фризер, Side by Side, за вграждане и виноохладители.</p>
+<p>Работим директно с производителите, без посредници. Затова Arielli хладилниците са на цени, с които големите марки трудно се сравняват. Добър избор са за първи дом, наем, вила или ако просто не искате да плащате за името.</p>
+</div>
+
+<h2 id="dostavka">Доставка, качване и плащане</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> до всяка точка на страната при онлайн поръчка над 50 €. Срокът е до 5 работни дни.</li>
+<li><strong>Качване до етаж</strong> срещу такса в градовете, в които има магазин Техмарт.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната</strong>, където можете да видите хладилника на живо преди покупка. Вижте <a href="https://techmart.bg/store/">адресите на магазините</a>.</li>
+<li><strong>Гаранция:</strong> срокът зависи от марката и модела. Посочен е на страницата на всеки хладилник.</li>
+</ul>
+<p><strong>След доставка не включвайте хладилника веднага.</strong> Оставете го изправен поне 2–4 часа, за да се успокои маслото в компресора. Ако е пренасян легнал, изчакайте повече. Точното време е в инструкцията. След включване му трябват няколко часа, за да стигне до +4 °C в хладилната част и −18 °C във фризера.</p>
+
+<h2 id="vaprosi">Често задавани въпроси за хладилниците</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Кой хладилник да избера за семейство от 4 души?</h3><p>Комбиниран хладилник с фризер с общ обем 300–400 литра, висок 185–203 см и широк 60 см. За повече място вземете модел с ширина 70 см. В Техмарт такива хладилници има от около 400 €, а най-добрият баланс е между 500 и 800 €.</p></div>
+<div class="tm-faq-item"><h3>Кой е най-добрият хладилник?</h3><p>Няма един най-добър, има най-подходящ за вашата кухня и бюджет. За дълъг живот и прецизно охлаждане гледайте Liebherr. За модерни функции и Side by Side гледайте Samsung и LG. За най-добра цена гледайте Arielli. Сравнявайте по обем, енергиен клас, шум и дали е No Frost.</p></div>
+<div class="tm-faq-item"><h3>Струва ли си No Frost?</h3><p>Да, за повечето домакинства. Не се образува лед, хладилникът не се размразява ръчно и температурата е по-равномерна. Статичният модел има смисъл, ако бюджетът е основен или хладилникът е за вила, където не се ползва постоянно.</p></div>
+<div class="tm-faq-item"><h3>Колко ток харчи хладилникът на месец?</h3><p>Модерен комбиниран хладилник харчи между 9 и 21 kWh на месец, тоест около 1,3–3 € при цена около 0,14 €/kWh. Точният годишен разход е на енергийния етикет. Разделете го на 12 за месечния.</p></div>
+<div class="tm-faq-item"><h3>На каква температура да е хладилникът?</h3><p>Около +4 °C в хладилната част и −18 °C във фризера. Това са препоръчителните стойности за безопасно съхранение. По-ниската температура в хладилната част само увеличава разхода на ток.</p></div>
+<div class="tm-faq-item"><h3>Може ли хладилникът да стои в неотоплена вила или гараж?</h3><p>Зависи от климатичния клас на етикета. Клас SN работи при 10–32 °C, N при 16–32 °C, ST при 16–38 °C, а T при 16–43 °C. Много модели са комбинация, например SN–T. При температура под долната граница фризерът може да спре да замразява правилно.</p></div>
+<div class="tm-faq-item"><h3>Колко звезди трябва да има фризерът?</h3><p>Четири звезди (****) означава −18 °C или по-студено и възможност да замразявате пресни продукти. С три звезди (***) фризерът само съхранява вече замразена храна. Повечето комбинирани хладилници са четиризвездни.</p></div>
+<div class="tm-faq-item"><h3>Колко години издържа хладилникът?</h3><p>Обикновено 10–15 години, а при качествените марки и правилна употреба и повече. Помагат място с добра вентилация, чисти уплътнения на вратите и почистване на решетката отзад веднъж годишно.</p></div>
+<div class="tm-faq-item"><h3>Мога ли да сменя посоката на отваряне на вратата?</h3><p>При повечето свободностоящи модели може. Пише „сменяема посока на отваряне на вратата“ в характеристиките. При Side by Side и при някои модели с дисплей на вратата това не става.</p></div>
+<div class="tm-faq-item"><h3>Колко време чака хладилникът преди включване?</h3><p>Поне 2–4 часа изправен след доставка, повече ако е пренасян легнал. Точното време е в инструкцията на модела. Не слагайте храна, докато не стигне работната си температура.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Хладилници в Техмарт:</strong> над 230 модела от Liebherr, Samsung, LG, Whirlpool, Bosch, Gorenje, Indesit, AEG, TCL, CHiQ и Arielli. Комбинирани с фризер, Side by Side, с горна камера, с една врата, за вграждане, мини барове и виноохладители.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>
