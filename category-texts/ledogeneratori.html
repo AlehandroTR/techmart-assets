@@ -1,0 +1,175 @@
+<div class="tmcat-ledo">
+<style>
+.tmcat-ledo{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-ledo h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-ledo h2:first-of-type{margin-top:8px;}
+.tmcat-ledo h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-ledo p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-ledo p strong,.tmcat-ledo li strong{color:var(--tm-dark);}
+.tmcat-ledo a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-ledo a:hover{text-decoration:underline;}
+.tmcat-ledo ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-ledo ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-ledo .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-ledo .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-ledo .tm-tldr p:last-child{margin:0;}
+.tmcat-ledo .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-ledo .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-ledo .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-ledo .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-ledo table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-ledo table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-ledo table.tm-table tr{display:table-row!important;}
+.tmcat-ledo table.tm-table th,.tmcat-ledo table.tm-table td{display:table-cell!important;}
+.tmcat-ledo table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-ledo table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-ledo table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-ledo table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-ledo table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-ledo .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-ledo .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-ledo .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-ledo .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-ledo .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-ledo .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-ledo .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-ledo .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-ledo .tm-arielli p:last-child{margin:0;}
+.tmcat-ledo .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-ledo .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-ledo .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-ledo .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-ledo .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-ledo .tm-faq-item p{margin:0;}
+.tmcat-ledo .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-ledo .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-ledo .tm-footer p:last-child{margin:0;}
+.tmcat-ledo .tm-footer strong{color:#fff;}
+.tmcat-ledo .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-ledo h2{font-size:20px;margin-top:32px;}
+.tmcat-ledo .tm-toc ol{columns:1;}
+.tmcat-ledo .tm-tldr,.tmcat-ledo .tm-footer,.tmcat-ledo .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> В Техмарт има около 10 ледогенератора от 4 марки: Arielli, Sencor, Oliver Voltz и Gorenje. Всички са настолни модели, които се пълнят с вода на ръка и не се свързват към водопровода. Цените са от около 80 € до около 225 €, а типичната цена е около 125 €.</p>
+<p>Повечето модели правят около 12 кг лед за 24 часа, а първата партида е готова за 6–15 минути. Най-много модели има от собствената ни марка <a href="https://techmart.bg/arielli">Arielli</a>. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Можете да ги разгледате и в някой от 14-те ни магазина в страната.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#kak-raboti">Как работи ледогенераторът</a></li>
+<li><a href="#sravnenie">Ледогенератор или формички</a></li>
+<li><a href="#kapacitet">Колко лед ви трябва</a></li>
+<li><a href="#izbor">Какво да проверите преди покупка</a></li>
+<li><a href="#funkcii">Функции, които си струват</a></li>
+<li><a href="#marki">Марки ледогенератори в Техмарт</a></li>
+<li><a href="#upotreba">Първо включване и поддръжка</a></li>
+<li><a href="#dostavka">Доставка и плащане</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="kak-raboti">Как работи настолният ледогенератор</h2>
+<p><strong>Ледогенераторът замразява вода директно върху охладени метални пръти и пуска готовия лед в кошница.</strong> Наливате вода в резервоара, натискате бутона и след 6–15 минути падат първите парчета. След това цикълът се повтаря, докато кошницата се напълни или водата свърши.</p>
+<p>Ледът е с форма на куршум, с вдлъбнатина в средата. Не е класическо кубче, но изстудява напитката също толкова бързо. Повечето модели имат два размера: малък и голям. Малкият лед се прави по-бързо, големият се топи по-бавно в чашата.</p>
+<p>Важно е да знаете едно нещо. <strong>Кошницата за лед не е фризер.</strong> Ледът в нея бавно се топи, а водата се връща в резервоара и се замразява отново. Ако искате да пазите лед за по-дълго, преместете го в торбичка във фризера.</p>
+
+<h2 id="sravnenie">Ледогенератор, формички или хладилник с лед</h2>
+<p>Има три начина да имате лед у дома. Ето кога всеки от тях има смисъл:</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Вариант</th><th>Кога е подходящ</th><th>Скорост</th><th>Цена в Техмарт</th></tr>
+<tr><td><a href="https://techmart.bg/ledogeneratori">Настолен ледогенератор</a></td><td>Гости, лято, вила, офис, каравана; когато ви трябва много лед бързо</td><td class="tm-num">лед за 6–15 мин</td><td class="tm-num">около 80 – 225 €</td></tr>
+<tr><td>Формички във фризера</td><td>Рядко ползване, по няколко кубчета на ден</td><td class="tm-num">няколко часа</td><td class="tm-num">почти без разход</td></tr>
+<tr><td><a href="https://techmart.bg/hladilnici-side-by-side">Хладилник Side by Side</a> с диспенсър за лед</td><td>Ако и без това сменяте хладилника и имате място за широк модел</td><td class="tm-num">постоянен запас</td><td class="tm-num">според модела</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Цените са към декември 2026 г. и се променят с промоциите. Актуалната цена е на страницата на всеки модел.</p>
+<p>Ледогенераторът е отделен уред, който не заема място във <a href="https://techmart.bg/frizeri">фризера</a>. Включвате го само когато ви трябва и после го прибирате в шкафа.</p>
+
+<h2 id="kapacitet">Колко лед ви трябва</h2>
+<p><strong>За дом и малки събирания стигат около 12 кг лед на денонощие, колкото правят повечето модели.</strong> Това число е максимумът за 24 часа непрекъсната работа. За една вечер реално ще имате по-малко, затова пуснете уреда 1–2 часа преди гостите да дойдат.</p>
+<ul class="tm-list">
+<li><strong>Кошница:</strong> обикновено събира между 0,5 и 1 кг лед. Когато се напълни, уредът спира и светва индикатор.</li>
+<li><strong>Резервоар:</strong> обикновено 1,3–2 литра. Ако го пълните често, търсете по-голям.</li>
+<li><strong>Ориентир:</strong> за една напитка отиват 3–5 парчета лед. За парти с 15–20 души сложете готовия лед в хладилна чанта или във фризера, докато уредът прави следващите партиди.</li>
+</ul>
+
+<h2 id="izbor">Какво да проверите преди покупка</h2>
+<h3>Размер и място на плота</h3>
+<p><strong>Повечето ледогенератори заемат място колкото малка микровълнова фурна.</strong> Премерете плота и оставете свободни около 10–15 см около вентилационните отвори. Уредът изхвърля топъл въздух, а ако е притиснат до стена, прави лед по-бавно. Не го слагайте до котлон, фурна или на пряко слънце.</p>
+<h3>Мощност и разход на ток</h3>
+<p><strong>Настолен ледогенератор обикновено е между 100 и 150 W.</strong> Час работа харчи около 0,1–0,15 kWh. При цена около 0,14 €/kWh това е около 1,5–2 евроцента на час, тоест под 0,50 € за цели 24 часа. Изчислението е ориентировъчно. Точната мощност е в характеристиките на модела.</p>
+<h3>Шум</h3>
+<p><strong>Ледогенераторът се чува, особено когато пада ледът.</strong> Работи компресор, вентилатор и малка помпа. За кухня или тераса това не пречи, но в спалня или в малък офис може да е досадно.</p>
+<h3>Материал и цвят</h3>
+<p>Корпусът е от пластмаса или с метални панели от инокс. Иноксът се почиства лесно и стои добре до други уреди от неръждаема стомана. Цветът е въпрос на вкус, затова вижте снимките на всеки модел.</p>
+
+<h2 id="funkcii">Функции, които си струват</h2>
+<div class="tm-grid">
+<div class="tm-card"><b>Два размера лед</b><span>Малък лед за коктейли и бързо изстудяване. Голям за уиски и напитки, които не искате да се разреждат бързо.</span></div>
+<div class="tm-card"><b>Самопочистване</b><span>Някои модели пускат вода през системата по програма. Това улеснява поддръжката, но не замества ръчното почистване на резервоара.</span></div>
+<div class="tm-card"><b>Индикатори</b><span>Светлина за празен резервоар и за пълна кошница. Уредът спира сам и не работи на сухо.</span></div>
+<div class="tm-card"><b>Прозорец на капака</b><span>Виждате колко лед има, без да отваряте. Така студеният въздух не излиза и ледът се топи по-бавно.</span></div>
+<div class="tm-card"><b>Лопатка и кошница</b><span>Кошницата се изважда, а с лопатката ледът се взима без ръце. Проверете, че са включени в комплекта.</span></div>
+</div>
+
+<h2 id="marki">Марки ледогенератори в Техмарт</h2>
+<p>В момента имаме ледогенератори от 4 марки. Ето какво предлага всяка:</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Марка</th><th>Какво предлага</th><th>Модели</th></tr>
+<tr><td><a href="https://techmart.bg/arielli">Arielli</a></td><td>Собствената марка на Техмарт; няколко модела в различни цветове на достъпни цени</td><td class="tm-num">4</td></tr>
+<tr><td>Sencor</td><td>Европейска марка за малки уреди; модели в инокс и черно</td><td class="tm-num">3</td></tr>
+<tr><td>Oliver Voltz</td><td>Компактни ледогенератори за дома</td><td class="tm-num">2</td></tr>
+<tr><td><a href="https://techmart.bg/gorenje">Gorenje</a></td><td>Европейски производител на домакински уреди</td><td class="tm-num">1</td></tr>
+</tbody>
+</table>
+
+<div class="tm-arielli">
+<span class="tm-badge">Само в Техмарт</span>
+<p><strong>Arielli</strong> е собствената марка на Техмарт и марката с най-много ледогенератори при нас. Има няколко модела в различни цветове, за да изберете според кухнята.</p>
+<p>Работим директно с производителите, без посредници. Затова Arielli уредите са на по-ниски цени. Добър избор са, ако искате лед за лятото, вилата или гостите, без да плащате за името.</p>
+</div>
+
+<h2 id="upotreba">Първо включване и поддръжка</h2>
+<p><strong>След доставка оставете ледогенератора изправен няколко часа, преди да го включите.</strong> В него има компресор, като в хладилник. Точното време е в инструкцията, а ако е пренасян легнал, изчакайте повече.</p>
+<ul class="tm-list">
+<li><strong>Преди първия лед:</strong> измийте резервоара и кошницата. Изхвърлете първите една-две партиди.</li>
+<li><strong>Каква вода:</strong> само чиста питейна вода. Филтрираната или бутилираната дава по-чист лед и по-малко котлен камък. Не наливайте газирана вода, сок или мляко.</li>
+<li><strong>Водата не стои дни наред:</strong> ако няма да ползвате уреда, източете резервоара през отвора отдолу и го оставете с отворен капак да изсъхне.</li>
+<li><strong>Редовно почистване:</strong> почиствайте вътрешността според инструкцията, а при твърда вода махайте и котления камък. Така ледът няма страничен вкус и уредът работи по-дълго.</li>
+</ul>
+
+<h2 id="dostavka">Доставка и плащане</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> до всяка точка на страната при онлайн поръчка над 50 €. Срокът е до 5 работни дни.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната</strong>, където можете да видите уреда на живо. Вижте <a href="https://techmart.bg/store/">адресите на магазините</a>.</li>
+<li><strong>Гаранция:</strong> срокът зависи от марката и модела. Посочен е на страницата на всеки ледогенератор.</li>
+</ul>
+
+<h2 id="vaprosi">Често задавани въпроси за ледогенераторите</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Струва ли си да купя ледогенератор?</h3><p>Да, ако често имате гости, пиете студени напитки през лятото или имате вила. Уредът прави лед за минути, а не за часове като формичките. Ако ви трябват по няколко кубчета седмично, формичките във фризера стигат.</p></div>
+<div class="tm-faq-item"><h3>За колко време прави лед ледогенераторът?</h3><p>Първата партида е готова за около 6–15 минути. Времето зависи от размера на леда, от температурата на водата и от температурата в стаята. Със студена вода и в хладно помещение става по-бързо.</p></div>
+<div class="tm-faq-item"><h3>Колко лед прави на ден?</h3><p>Повечето модели правят около 12 кг лед за 24 часа непрекъсната работа. Кошницата събира по-малко, обикновено до около 1 кг, затова готовият лед трябва да се прехвърля, ако ви трябва повече.</p></div>
+<div class="tm-faq-item"><h3>Трябва ли ледогенераторът да се включва към водопровода?</h3><p>Не. Моделите в Техмарт са настолни и се пълнят на ръка от резервоар. Включват се само в обикновен контакт.</p></div>
+<div class="tm-faq-item"><h3>Защо ледът се топи в кошницата?</h3><p>Защото кошницата не се охлажда като фризер. Разтопената вода се връща в резервоара и уредът я замразява отново. За по-дълго съхранение преместете леда във фризера.</p></div>
+<div class="tm-faq-item"><h3>Колко ток харчи ледогенераторът?</h3><p>Обикновено между 100 и 150 W, тоест около 0,1–0,15 kWh на час. При цена около 0,14 €/kWh това е ориентировъчно до 2 евроцента на час работа.</p></div>
+<div class="tm-faq-item"><h3>Колко място трябва на плота?</h3><p>Освен самия уред оставете около 10–15 см свободно около вентилационните отвори. Без въздух уредът прави лед по-бавно и се натоварва. Точните размери са в характеристиките на всеки модел.</p></div>
+<div class="tm-faq-item"><h3>Мога ли да оставя водата в резервоара?</h3><p>За ден-два при редовна употреба да, но не за по-дълго. Ако няма да ползвате ледогенератора, източете водата и оставете уреда да изсъхне. Така не се образуват неприятна миризма и налепи.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Ледогенератори в Техмарт:</strong> около 10 настолни модела от Arielli, Sencor, Oliver Voltz и Gorenje, на цени от около 80 € до около 225 €. Лед за 6–15 минути и около 12 кг на денонощие при повечето модели.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>
