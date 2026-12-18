@@ -1,0 +1,205 @@
+<div class="tmcat-konv">
+<style>
+.tmcat-konv{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-konv h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-konv h2:first-of-type{margin-top:8px;}
+.tmcat-konv h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-konv p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-konv p strong,.tmcat-konv li strong{color:var(--tm-dark);}
+.tmcat-konv a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-konv a:hover{text-decoration:underline;}
+.tmcat-konv ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-konv ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-konv .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-konv .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-konv .tm-tldr p:last-child{margin:0;}
+.tmcat-konv .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-konv .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-konv .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-konv .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-konv table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-konv table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-konv table.tm-table tr{display:table-row!important;}
+.tmcat-konv table.tm-table th,.tmcat-konv table.tm-table td{display:table-cell!important;}
+.tmcat-konv table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-konv table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-konv table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-konv table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-konv table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-konv .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-konv .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-konv .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-konv .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-konv .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-konv .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-konv .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-konv .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-konv .tm-arielli p:last-child{margin:0;}
+.tmcat-konv .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-konv .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-konv .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-konv .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-konv .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-konv .tm-faq-item p{margin:0;}
+.tmcat-konv .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-konv .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-konv .tm-footer p:last-child{margin:0;}
+.tmcat-konv .tm-footer strong{color:#fff;}
+.tmcat-konv .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-konv h2{font-size:20px;margin-top:32px;}
+.tmcat-konv .tm-toc ol{columns:1;}
+.tmcat-konv .tm-tldr,.tmcat-konv .tm-footer,.tmcat-konv .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> В категория „Конвектори“ на Техмарт има около 42 продукта от 6 марки: ELDOM, TESY, Atlantic, AENO, Delonghi и Bosch, включително крачета за свободностоящ монтаж. Самите конвектори струват от около 35 € до около 300 €, а типичната цена е около 140 €. Най-често срещаната мощност е 2 kW, която стига за стая от около 15–20 м².</p>
+<p>Част от моделите се управляват през Wi-Fi от телефона, а при TESY и ELDOM има и модели с електронен термостат. Конвекторът е удобен за допълнително или временно отопление, но климатикът отоплява 3–4 пъти по-евтино. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Конвекторите могат да се видят и в 14-те магазина Техмарт.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#kak-raboti">Как работи конвекторът</a></li>
+<li><a href="#moshtnost">Каква мощност за колко квадрата</a></li>
+<li><a href="#termostat">Термостат: механичен или електронен</a></li>
+<li><a href="#montazh">Стенен или на крачета</a></li>
+<li><a href="#tok">Колко ток харчи конвекторът</a></li>
+<li><a href="#funkcii">Функции, които си струват</a></li>
+<li><a href="#marki">Марки конвектори в Техмарт</a></li>
+<li><a href="#dostavka">Доставка и безопасност</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="kak-raboti">Как работи конвекторът и кога е добър избор</h2>
+<p><strong>Конвекторът загрява въздуха с нагревател в долната си част, а топлият въздух излиза отгоре и обикаля стаята сам, без вентилатор.</strong> Затова работи тихо и затопля стаята равномерно, но по-бавно от вентилаторна печка.</p>
+<p>Конвекторът е добър избор, когато:</p>
+<ul class="tm-list">
+<li>отоплявате стая, която ползвате понякога – детска, гостна, кабинет, вила;</li>
+<li>искате тихо допълнително отопление към климатика в най-студените дни;</li>
+<li>трябва ви отопление в баня, коридор или помещение без място за климатик;</li>
+<li>търсите евтина покупка и не отоплявате цяла зима всеки ден.</li>
+</ul>
+<p>Ако стаята се отоплява всеки ден през целия сезон, сметката за ток бързо надминава цената на <a href="https://techmart.bg/invertorni-klimatici">инверторен климатик</a>. Той дава около 3–4 kWh топлина за всеки 1 kWh ток, а конвекторът – точно 1 kWh.</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Вид конвектор</th><th>Какво предлага</th><th>Цени в Техмарт</th></tr>
+<tr><td>С механичен термостат</td><td>Прост, евтин, за стая, която се ползва рядко</td><td class="tm-num">от около 35 €</td></tr>
+<tr><td>С електронен термостат</td><td>По-точна температура, дисплей, често таймер и програма</td><td class="tm-num">от около 100 €</td></tr>
+<tr><td>С Wi-Fi</td><td>Управление от телефона, графици, следене на разхода при някои модели</td><td class="tm-num">от около 120 €</td></tr>
+<tr><td>Със стъклен панел или дизайн</td><td>За видимо място в хол или офис</td><td class="tm-num">от около 180 €</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Цените са ориентировъчни, към декември 2026 г., и се променят с промоциите. Крачетата за подов монтаж се продават отделно при част от моделите и са в същата категория, от около 11 €.</p>
+
+<h3>Конвектор, вентилаторна печка или климатик</h3>
+<table class="tm-table">
+<tbody>
+<tr><th>Уред</th><th>Колко бързо затопля</th><th>Шум</th><th>Топлина от 1 kWh ток</th></tr>
+<tr><td>Конвектор</td><td>Средно бързо, равномерно</td><td>Практически безшумен</td><td class="tm-num">1 kWh</td></tr>
+<tr><td><a href="https://techmart.bg/ventilatorni-pechki">Вентилаторна печка</a></td><td>За минути, но само близо до уреда</td><td>Чува се вентилаторът</td><td class="tm-num">1 kWh</td></tr>
+<tr><td><a href="https://techmart.bg/klimatici">Климатик</a> на отопление</td><td>Бързо, в цялата стая</td><td>Тих на ниска скорост</td><td class="tm-num">около 3–4 kWh</td></tr>
+</tbody>
+</table>
+<p>Изводът е прост: за стая, която се отоплява всеки ден, климатикът е най-икономичен. Конвекторът е подходящ като допълнение или за помещения, където климатик няма как да се сложи. Вентилаторната печка е за кратко и бързо затопляне.</p>
+
+<h2 id="moshtnost">Каква мощност конвектор за колко квадрата</h2>
+<p><strong>Ориентировъчно смятайте около 100 W на квадратен метър, тоест 2 kW за стая от около 15–20 м² с нормална изолация и височина около 2,6 м.</strong></p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Мощност</th><th>Площ при нормална изолация</th><th>Типично помещение</th></tr>
+<tr><td>1–1,5 kW</td><td class="tm-num">до около 10–15 м²</td><td>Баня, малка детска, кабинет</td></tr>
+<tr><td>2 kW</td><td class="tm-num">около 15–20 м²</td><td>Спалня, гостна</td></tr>
+<tr><td>2,5 kW</td><td class="tm-num">около 20–25 м²</td><td>Голяма спалня, малък хол</td></tr>
+<tr><td>3 kW</td><td class="tm-num">около 25–30 м²</td><td>Хол, помещение без друго отопление</td></tr>
+</tbody>
+</table>
+<p>Добавете мощност за ъглова стая, последен етаж, стара дограма или сграда без изолация. В добре изолирано жилище стигат и около 60–80 W/м². За голям хол често е по-добре два по-малки конвектора в различни краища, отколкото един голям – топлината се разпределя по-равномерно.</p>
+
+<h2 id="termostat">Термостат: механичен или електронен</h2>
+<p><strong>Електронният термостат държи температурата по-точно и затова харчи по-малко ток от механичния при същия комфорт.</strong></p>
+<ul class="tm-list">
+<li><strong>Механичен термостат:</strong> въртите копче със скала, без градуси. Температурата се колебае с по-голям диапазон. Подходящ е за евтин конвектор за рядка употреба.</li>
+<li><strong>Електронен термостат:</strong> задавате точни градуси на дисплей. Конвекторът се включва и изключва по-плавно, без прегряване на стаята.</li>
+<li><strong>Седмична програма:</strong> например 21 °C сутрин и вечер, 17 °C докато сте на работа. Всеки градус по-малко пести около 5–7% от разхода за отопление.</li>
+<li><strong>Режим против замръзване:</strong> поддържа около 5–7 °C в празна вила или гараж.</li>
+</ul>
+
+<h2 id="montazh">Стенен монтаж или на крачета</h2>
+<p><strong>Повечето конвектори могат да се монтират на стената или да стоят на пода с крачета; проверете кое от двете е в комплекта.</strong></p>
+<ul class="tm-list">
+<li><strong>На стената:</strong> най-добре под прозорец, където спира студения въздух от стъклото. Спазвайте разстоянията до пода и до перваза от инструкцията.</li>
+<li><strong>На крачета:</strong> конвекторът се мести от стая в стая. Крачетата за ELDOM, TESY и Atlantic се продават отделно в тази категория.</li>
+<li><strong>В баня:</strong> търсете влагозащита поне IP24 и спазвайте зоните около ваната и душа. Контактът не трябва да е под конвектора.</li>
+<li><strong>Разстояния:</strong> не слагайте мебели, пердета или сушащо се пране пред и над конвектора. Повечето модели имат знак „Не покривай“.</li>
+</ul>
+
+<h2 id="tok">Колко ток харчи конвекторът</h2>
+<p><strong>Конвектор 2 kW харчи 2 kWh за всеки час, в който нагревателят е включен, или около 0,28 € на час при цена 0,14 €/kWh.</strong> Термостатът го включва и изключва, затова реалният разход е по-нисък от максималния.</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Пример: стая около 18 м²</th><th>Ток на ден</th><th>Сметка за 30 дни</th></tr>
+<tr><td>Конвектор 2 kW, 8 часа, работи около половината време</td><td class="tm-num">около 8 kWh</td><td class="tm-num">около 34 €</td></tr>
+<tr><td>Същото, с 1 °C по-ниска температура</td><td class="tm-num">около 7,5 kWh</td><td class="tm-num">около 32 €</td></tr>
+<tr><td>Инверторен климатик със SCOP около 4 за същата топлина</td><td class="tm-num">около 2 kWh</td><td class="tm-num">около 8–9 €</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Изчислението е ориентировъчно. Реалният разход зависи от изолацията, външната температура, зададените градуси и тарифата ви.</p>
+<p>Конвекторът няма енергиен клас като хладилниците. Всички електрически конвектори превръщат 100% от тока в топлина. Пестите с правилната мощност, точния термостат, програмата и затворените врати.</p>
+
+<h2 id="funkcii">Функции, които си струват</h2>
+<div class="tm-grid">
+<div class="tm-card"><b>Wi-Fi управление</b><span>Има при ELDOM, TESY и Atlantic. Пускате отоплението от телефона преди да се приберете и не грее празна стая.</span></div>
+<div class="tm-card"><b>Отворен прозорец</b><span>При част от електронните модели конвекторът усеща рязко падане на температурата и спира, докато проветрявате.</span></div>
+<div class="tm-card"><b>Детско заключване</b><span>Заключва бутоните, за да не се сменят настройките случайно.</span></div>
+<div class="tm-card"><b>Защита от прегряване</b><span>Изключва нагревателя, ако конвекторът е покрит или въздухът не циркулира. Проверете я в характеристиките.</span></div>
+</div>
+
+<h2 id="marki">Марки конвектори в Техмарт</h2>
+<table class="tm-table">
+<tbody>
+<tr><th>Марка</th><th>С какво е известна</th><th>Продукти</th></tr>
+<tr><td><a href="https://techmart.bg/eldom">ELDOM</a></td><td>Български производител; най-широк избор, от прости 2 kW до Wi-Fi модели Galant до 3 kW</td><td class="tm-num">16</td></tr>
+<tr><td><a href="https://techmart.bg/tesy">TESY</a></td><td>Български производител; модели с механичен термостат и серия Cloud с електронно управление и Wi-Fi</td><td class="tm-num">14</td></tr>
+<tr><td>Atlantic</td><td>Френска марка; модели 2 и 2,5 kW, включително с Wi-Fi и в дизайнерска серия</td><td class="tm-num">6</td></tr>
+<tr><td>AENO</td><td>Отоплителни панели със стъклен фронт и управление през приложение</td><td class="tm-num">3</td></tr>
+<tr><td><a href="https://techmart.bg/delonghi">Delonghi</a></td><td>Свободностоящи конвектори</td><td class="tm-num">2</td></tr>
+<tr><td><a href="https://techmart.bg/bosch">Bosch</a></td><td>Конвектор 2,5 kW</td><td class="tm-num">1</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Броят включва и крачетата за конвектори на съответната марка.</p>
+
+<h2 id="dostavka">Доставка, плащане и безопасност</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> до всяка точка на страната при онлайн поръчка над 50 €. Срокът е до 5 работни дни.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната</strong> – вижте <a href="https://techmart.bg/store/">адресите на магазините</a>.</li>
+<li><strong>Гаранция:</strong> посочена е на страницата на всеки модел.</li>
+</ul>
+<p><strong>При първо включване</strong> е нормално конвекторът да мирише леко за няколко минути – изгаря защитното покритие на нагревателя. Проветрете стаята. Включвайте конвектора директно в контакт, не в разклонител, и не го оставяйте да работи под пране или завивки. Веднъж в сезона почистете праха от решетките с прахосмукачка.</p>
+<p>За бързо затопляне на малко помещение вижте <a href="https://techmart.bg/ventilatorni-pechki">вентилаторните печки</a>, а всички уреди за отопление са в категория <a href="https://techmart.bg/klimatici-i-otoplenie">Климатици и отопление</a>.</p>
+
+<h2 id="vaprosi">Често задавани въпроси за конвекторите</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Колко квадрата отоплява конвектор 2000 W?</h3><p>Около 15–20 м² при нормална изолация и стандартна височина на тавана. В стара сграда без изолация или ъглова стая – по-скоро 12–15 м².</p></div>
+<div class="tm-faq-item"><h3>Колко ток харчи конвектор на месец?</h3><p>Конвектор 2 kW, който грее 8 часа на ден и работи около половината от времето, харчи около 8 kWh на ден. Това са около 34 € за 30 дни при 0,14 €/kWh (ориентировъчно).</p></div>
+<div class="tm-faq-item"><h3>Конвектор или климатик – кое е по-евтино за отопление?</h3><p>Климатикът. Инверторният климатик дава 3–4 пъти повече топлина за същия ток. Конвекторът е по-евтин като покупка и е удобен за стаи, които се отопляват рядко.</p></div>
+<div class="tm-faq-item"><h3>Конвектор или вентилаторна печка?</h3><p>Конвекторът е тих и затопля стаята равномерно, но по-бавно. Вентилаторната печка затопля малко помещение за минути, но шуми. За дълго отопление изберете конвектор, за кратко – вентилаторна печка.</p></div>
+<div class="tm-faq-item"><h3>Може ли конвектор в баня?</h3><p>Да, ако е с влагозащита поне IP24 и е монтиран извън зоните около ваната и душа според инструкцията. Контактът трябва да е на безопасно място.</p></div>
+<div class="tm-faq-item"><h3>Изсушава ли въздуха конвекторът?</h3><p>Конвекторът не премахва влагата, но топлият въздух има по-ниска относителна влажност. Затова при постоянно отопление може да ви се стори сух. <a href="https://techmart.bg/ovlazhniteli">Овлажнител</a> помага.</p></div>
+<div class="tm-faq-item"><h3>Безопасно ли е конвекторът да работи през нощта?</h3><p>Да, ако е с термостат и защита от прегряване, не е покрит и е включен директно в контакт. Не сушете пране върху него.</p></div>
+<div class="tm-faq-item"><h3>Какъв конвектор да взема за вила?</h3><p>Модел с електронен термостат и режим против замръзване, който пази около 5–7 °C, докато вилата е празна. С Wi-Fi можете да вдигнете температурата от телефона ден преди да пристигнете. Ако ще местите конвектора между стаите, вземете го с крачета.</p></div>
+<div class="tm-faq-item"><h3>Включени ли са крачетата?</h3><p>При част от моделите не са. Ако ще ползвате конвектора на пода, проверете комплектацията на страницата на модела. Крачетата за ELDOM, TESY и Atlantic са в същата категория.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Конвектори в Техмарт:</strong> 42 продукта от ELDOM, TESY, Atlantic, AENO, Delonghi и Bosch – конвектори с механичен и електронен термостат, с Wi-Fi и стъклени панели, от около 35 €, и крачета за подов монтаж.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>

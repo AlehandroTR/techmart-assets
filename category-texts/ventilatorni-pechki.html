@@ -1,0 +1,173 @@
+<div class="tmcat-vpech">
+<style>
+.tmcat-vpech{--tm-red:#e30613;--tm-dark:#1a1a1a;--tm-gray:#555;--tm-bg:#f7f7f8;--tm-border:#e8e8ea;line-height:1.55;color:var(--tm-dark);font-size:15px;}
+.tmcat-vpech h2{font-size:24px;font-weight:700;color:var(--tm-dark);margin:40px 0 12px;padding:0;line-height:1.25;}
+.tmcat-vpech h2:first-of-type{margin-top:8px;}
+.tmcat-vpech h3{font-size:17px;font-weight:700;color:var(--tm-dark);margin:24px 0 8px;padding:0;line-height:1.3;}
+.tmcat-vpech p{font-size:15px;color:var(--tm-gray);margin:0 0 12px;}
+.tmcat-vpech p strong,.tmcat-vpech li strong{color:var(--tm-dark);}
+.tmcat-vpech a{color:var(--tm-red);text-decoration:none;font-weight:600;}
+.tmcat-vpech a:hover{text-decoration:underline;}
+.tmcat-vpech ul.tm-list{margin:0 0 14px;padding:0 0 0 20px;}
+.tmcat-vpech ul.tm-list li{font-size:15px;color:var(--tm-gray);margin:0 0 6px;}
+.tmcat-vpech .tm-tldr{background:var(--tm-bg);border-left:4px solid var(--tm-red);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 20px;}
+.tmcat-vpech .tm-tldr p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-vpech .tm-tldr p:last-child{margin:0;}
+.tmcat-vpech .tm-toc{border:1px solid var(--tm-border);border-radius:10px;padding:14px 18px;margin:0 0 8px;}
+.tmcat-vpech .tm-toc b{display:block;font-size:14px;margin-bottom:6px;color:var(--tm-dark);}
+.tmcat-vpech .tm-toc ol{margin:0;padding:0 0 0 20px;columns:2;column-gap:28px;}
+.tmcat-vpech .tm-toc li{font-size:14px;margin:0 0 4px;break-inside:avoid;}
+.tmcat-vpech table.tm-table{display:block!important;overflow-x:auto!important;width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:14px;-webkit-overflow-scrolling:touch;}
+.tmcat-vpech table.tm-table tbody{display:table!important;width:100%;}
+.tmcat-vpech table.tm-table tr{display:table-row!important;}
+.tmcat-vpech table.tm-table th,.tmcat-vpech table.tm-table td{display:table-cell!important;}
+.tmcat-vpech table.tm-table th{background:var(--tm-dark);color:#fff;text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap;}
+.tmcat-vpech table.tm-table td{padding:10px 14px;border-bottom:1px solid var(--tm-border);color:var(--tm-gray);vertical-align:top;}
+.tmcat-vpech table.tm-table tr:nth-child(even) td{background:var(--tm-bg);}
+.tmcat-vpech table.tm-table td:first-child{font-weight:700;color:var(--tm-dark);}
+.tmcat-vpech table.tm-table td.tm-num{white-space:nowrap;}
+.tmcat-vpech .tm-note{font-size:13px;color:#777;margin-top:-6px;}
+.tmcat-vpech .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0;}
+.tmcat-vpech .tm-card{background:var(--tm-bg);border:1px solid var(--tm-border);border-radius:10px;padding:16px 18px;}
+.tmcat-vpech .tm-card b{display:block;font-size:15px;color:var(--tm-dark);margin-bottom:5px;}
+.tmcat-vpech .tm-card span{display:block;font-size:14px;color:var(--tm-gray);}
+.tmcat-vpech .tm-card .tm-meta{margin-top:8px;font-size:13px;color:var(--tm-dark);font-weight:600;}
+.tmcat-vpech .tm-arielli{background:#fff;border:2px solid var(--tm-red);border-radius:10px;padding:18px 20px;margin:14px 0;}
+.tmcat-vpech .tm-arielli p{margin:0 0 8px;color:var(--tm-dark);}
+.tmcat-vpech .tm-arielli p:last-child{margin:0;}
+.tmcat-vpech .tm-badge{display:inline-block;background:var(--tm-red);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px;margin-bottom:8px;letter-spacing:.3px;}
+.tmcat-vpech .tm-faq{border:1px solid var(--tm-border);border-radius:10px;overflow:hidden;margin:14px 0;}
+.tmcat-vpech .tm-faq-item{padding:14px 18px;border-bottom:1px solid var(--tm-border);background:#fff;}
+.tmcat-vpech .tm-faq-item:last-child{border-bottom:none;}
+.tmcat-vpech .tm-faq-item h3{font-size:15px;margin:0 0 6px;}
+.tmcat-vpech .tm-faq-item p{margin:0;}
+.tmcat-vpech .tm-footer{background:var(--tm-dark);color:#fff;border-radius:10px;padding:20px 22px;margin:32px 0 8px;}
+.tmcat-vpech .tm-footer p{color:#ddd;margin:0 0 8px;}
+.tmcat-vpech .tm-footer p:last-child{margin:0;}
+.tmcat-vpech .tm-footer strong{color:#fff;}
+.tmcat-vpech .tm-updated{font-size:12px;color:#999;margin:10px 0 0;}
+@media (max-width:767px){
+.tmcat-vpech h2{font-size:20px;margin-top:32px;}
+.tmcat-vpech .tm-toc ol{columns:1;}
+.tmcat-vpech .tm-tldr,.tmcat-vpech .tm-footer,.tmcat-vpech .tm-arielli{padding:14px 16px;}
+}
+</style>
+
+<div class="tm-tldr">
+<p><strong>Накратко:</strong> В Техмарт има около 14 вентилаторни печки от 5 марки: TESY, Arielli, Philips, Electrolux и Rowenta. Цените са от около 18 € до около 128 €, а типичната цена е около 56 €. Повечето модели са с мощност около 2 kW и затоплят малка стая или баня за минути.</p>
+<p>Има модели с обикновен нагревател и с керамичен (PTC) нагревател, хоризонтални и вертикални, както и модел за баня. При 2 kW вентилаторната печка харчи около 0,28 € на час при цена на тока около 0,14 €/kWh. Доставката е безплатна при онлайн поръчка над 50 € и отнема до 5 работни дни. Печките могат да се видят и в 14-те магазина Техмарт.</p>
+</div>
+
+<div class="tm-toc">
+<b>В това ръководство</b>
+<ol>
+<li><a href="#za-kakvo">За какво е вентилаторната печка</a></li>
+<li><a href="#vidove">Видове и цени</a></li>
+<li><a href="#keramichna">Керамична (PTC) или обикновена</a></li>
+<li><a href="#moshtnost">Мощност и разход на ток</a></li>
+<li><a href="#bezopasnost">Безопасност</a></li>
+<li><a href="#marki">Марки в Техмарт</a></li>
+<li><a href="#dostavka">Доставка и плащане</a></li>
+<li><a href="#vaprosi">Често задавани въпроси</a></li>
+</ol>
+</div>
+
+<h2 id="za-kakvo">За какво е вентилаторната печка</h2>
+<p><strong>Вентилаторната печка е за бързо и кратко затопляне: баня сутрин, стая преди лягане, бюро в студен офис.</strong> Вентилатор издухва въздуха през нагревател, затова топлината се усеща веднага, още в първата минута.</p>
+<p>За постоянно отопление тя не е икономична. Всеки 1 kWh ток дава 1 kWh топлина, както при конвектора. Инверторен <a href="https://techmart.bg/klimatici">климатик</a> дава 3–4 пъти повече топлина за същия ток. За тихо и по-равномерно отопление на стая за часове вижте <a href="https://techmart.bg/konvektori">конвекторите</a>.</p>
+
+<h2 id="vidove">Видове вентилаторни печки и колко струват</h2>
+<table class="tm-table">
+<tbody>
+<tr><th>Вид</th><th>За какво е</th><th>Цени в Техмарт</th></tr>
+<tr><td>Компактна с обикновен нагревател</td><td>Кратко затопляне, рядка употреба, вила</td><td class="tm-num">около 18–25 €</td></tr>
+<tr><td>Керамична (PTC) или с по-тих вентилатор</td><td>По-честа употреба, спалня, детска, офис</td><td class="tm-num">около 55–130 €</td></tr>
+<tr><td>Вертикална (колона)</td><td>Разпръсква въздуха по-високо, заема малко място на пода</td><td class="tm-num">според модела</td></tr>
+<tr><td>За баня</td><td>Монтира се според инструкцията, далеч от ваната и душа</td><td class="tm-num">около 64 €</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Цените са ориентировъчни, към декември 2026 г., и се променят с промоциите. Актуалната цена е на страницата на всеки модел.</p>
+
+<div class="tm-grid">
+<div class="tm-card"><b>Две степени на мощност</b><span>Обикновено около 1 kW и 2 kW. По-ниската степен е за поддържане, по-високата – за бързо затопляне.</span></div>
+<div class="tm-card"><b>Термостат</b><span>Изключва нагревателя, когато стаята стигне зададената температура. Така печката не грее излишно.</span></div>
+<div class="tm-card"><b>Режим „вентилатор“</b><span>Много модели духат и без нагряване. През лятото работят като малък вентилатор.</span></div>
+<div class="tm-card"><b>Осцилация</b><span>Печката се върти наляво-надясно и разпределя топлия въздух в по-широк сектор.</span></div>
+</div>
+
+<h2 id="keramichna">Керамична (PTC) или обикновена</h2>
+<p><strong>Керамичният нагревател е по-безопасен и по-приятен за честа употреба, а обикновеният е по-евтин и стига за рядко ползване.</strong></p>
+<ul class="tm-list">
+<li><strong>Керамичен (PTC) нагревател:</strong> сам ограничава температурата си, когато въздушният поток намалее. Не се нажежава до червено и изгаря по-малко прах, затова мирише по-малко. Подходящ е за спалня, детска и за ежедневна употреба.</li>
+<li><strong>Обикновен нагревател:</strong> загрява бързо и е най-евтиният вариант. Подходящ е за баня сутрин или за вила, където се ползва от време на време.</li>
+<li><strong>Шум:</strong> всяка вентилаторна печка се чува. Моделите с по-голям и по-бавен вентилатор са по-тихи. Ако шумът е важен, гледайте стойността в dB и модели с тих режим.</li>
+</ul>
+
+<h2 id="moshtnost">Мощност и колко ток харчи</h2>
+<p><strong>Печка 2 kW на пълна мощност харчи 2 kWh на час, тоест около 0,28 € при цена 0,14 €/kWh.</strong> С термостат реалният разход е по-нисък, защото нагревателят се изключва, когато стаята се затопли.</p>
+
+<table class="tm-table">
+<tbody>
+<tr><th>Употреба</th><th>Ток</th><th>Ориентировъчна сметка</th></tr>
+<tr><td>Баня, 30 минути на ден, 2 kW</td><td class="tm-num">около 1 kWh на ден</td><td class="tm-num">около 4,20 € на месец</td></tr>
+<tr><td>Стая, 2 часа вечер, средно 1,5 kW</td><td class="tm-num">около 3 kWh на ден</td><td class="tm-num">около 12,60 € на месец</td></tr>
+<tr><td>Цял ден, 8 часа, средно 1 kW</td><td class="tm-num">около 8 kWh на ден</td><td class="tm-num">около 34 € на месец</td></tr>
+</tbody>
+</table>
+<p class="tm-note">Изчислението е ориентировъчно, при цена около 0,14 €/kWh и 30 дни.</p>
+<p>Една печка 2 kW затопля добре помещение до около 15–20 м². В по-голяма стая тя създава топла зона около себе си, но не затопля цялото пространство.</p>
+
+<h2 id="bezopasnost">Безопасност: какво да проверите</h2>
+<p><strong>Вентилаторната печка е мощен уред и трябва да се включва директно в контакт, на стабилна повърхност, далеч от завеси и мебели.</strong></p>
+<ul class="tm-list">
+<li><strong>Защита от прегряване:</strong> изключва печката, ако въздухът не може да излиза свободно.</li>
+<li><strong>Защита при падане:</strong> много подови модели се изключват, ако бъдат съборени. Важно е при деца и домашни любимци.</li>
+<li><strong>Без разклонители:</strong> 2 kW натоварват сериозно кабела. Евтините разклонители и удължители могат да прегреят.</li>
+<li><strong>Разстояние:</strong> поне около 1 м от пердета, легло, дрехи и хартия. Никога не сушете пране върху печката.</li>
+<li><strong>В баня:</strong> само модел, предназначен за баня, монтиран според инструкцията и далеч от ваната и душа. Обикновената подова печка не е за баня.</li>
+</ul>
+
+<h2 id="marki">Марки вентилаторни печки в Техмарт</h2>
+<table class="tm-table">
+<tbody>
+<tr><th>Марка</th><th>Какво предлага</th><th>Модели</th></tr>
+<tr><td><a href="https://techmart.bg/tesy">TESY</a></td><td>Български производител; хоризонтални и вертикални модели, керамични (PTC) и модел за баня</td><td class="tm-num">6</td></tr>
+<tr><td><a href="https://techmart.bg/arielli">Arielli</a></td><td>Компактни модели на достъпна цена</td><td class="tm-num">3</td></tr>
+<tr><td><a href="https://techmart.bg/philips">Philips</a></td><td>Модели от сериите 2000, 3000 и 5000</td><td class="tm-num">3</td></tr>
+<tr><td><a href="https://techmart.bg/electrolux">Electrolux</a></td><td>Компактна вентилаторна печка</td><td class="tm-num">1</td></tr>
+<tr><td><a href="https://techmart.bg/rowenta">Rowenta</a></td><td>Модел Atlas Silence с акцент върху тихата работа</td><td class="tm-num">1</td></tr>
+</tbody>
+</table>
+
+<div class="tm-arielli">
+<span class="tm-badge">Само в Техмарт</span>
+<p><strong>Arielli</strong> е собствената марка на Техмарт. Вентилаторните печки Arielli са компактни модели за бързо затопляне на малка стая или баня сутрин.</p>
+<p>Купуваме директно от производителите, без посредници, затова цените са по-ниски.</p>
+</div>
+
+<h2 id="dostavka">Доставка, плащане и гаранция</h2>
+<ul class="tm-list">
+<li><strong>Безплатна доставка</strong> до всяка точка на страната при онлайн поръчка над 50 €. Срокът е до 5 работни дни.</li>
+<li><strong>Покупка на изплащане</strong> с кредитния калкулатор на страницата на всеки модел.</li>
+<li><strong>14 магазина в страната</strong> – вижте <a href="https://techmart.bg/store/">адресите на магазините</a>.</li>
+<li><strong>Гаранция:</strong> посочена е на страницата на всеки модел.</li>
+</ul>
+<p>При първото включване печката може да мирише леко няколко минути – изгаря защитното покритие на нагревателя. Почиствайте решетките от прах с прахосмукачка, когато печката е изключена и изстинала. Всички уреди за отопление са в категория <a href="https://techmart.bg/klimatici-i-otoplenie">Климатици и отопление</a>.</p>
+
+<h2 id="vaprosi">Често задавани въпроси за вентилаторните печки</h2>
+<div class="tm-faq">
+<div class="tm-faq-item"><h3>Колко ток харчи вентилаторна печка?</h3><p>Печка 2 kW на пълна мощност харчи 2 kWh на час, около 0,28 € при 0,14 €/kWh. На по-ниската степен (около 1 kW) – наполовина.</p></div>
+<div class="tm-faq-item"><h3>Колко квадрата затопля вентилаторна печка 2000 W?</h3><p>Помещение до около 15–20 м² за кратко затопляне. За по-голяма стая или постоянно отопление е по-подходящ климатик или конвектор.</p></div>
+<div class="tm-faq-item"><h3>Керамичната вентилаторна печка по-икономична ли е?</h3><p>Не харчи по-малко ток за същата топлина – всички електрически печки превръщат тока в топлина почти напълно. Предимствата на керамичната са безопасността, по-малката миризма и по-равномерната работа.</p></div>
+<div class="tm-faq-item"><h3>Конвектор или вентилаторна печка?</h3><p>Вентилаторната печка затопля за минути, но шуми и е за кратко. Конвекторът е тих и е по-добър за отопление на стая за часове.</p></div>
+<div class="tm-faq-item"><h3>Може ли вентилаторна печка в баня?</h3><p>Само модел, предназначен за баня и монтиран според инструкцията. Обикновените подови печки не са за влажни помещения.</p></div>
+<div class="tm-faq-item"><h3>Безопасно ли е печката да работи през нощта?</h3><p>По-добре не оставяйте печката без надзор цяла нощ. Ако ви трябва отопление през нощта, конвектор или климатик с термостат е по-подходящ избор.</p></div>
+<div class="tm-faq-item"><h3>Защо печката мирише при включване?</h3><p>При първо включване изгаря защитното покритие на нагревателя. По-късно миризмата идва от изгорял прах, особено след дълъг престой. Почистете решетките и проветрете.</p></div>
+</div>
+
+<div class="tm-footer">
+<p><strong>Вентилаторни печки в Техмарт:</strong> 14 модела от TESY, Arielli, Philips, Electrolux и Rowenta – компактни и керамични, хоризонтални и вертикални, и модел за баня, от около 18 € до около 128 €.</p>
+<p>Безплатна доставка над 50 €, покупка на изплащане и 14 магазина в страната.</p>
+</div>
+<p class="tm-updated">Последна актуализация: декември 2026 г.</p>
+</div>
