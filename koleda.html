@@ -1,10 +1,9 @@
 <!DOCTYPE html>
 <html lang="bg">
 <head>
+<meta charset="utf-8">
 <meta name="robots" content="noindex">
 <meta property="og:title" content="Весела Коледа от Магнум и Техмарт">
-
-<meta charset="utf-8">
 <title>Коледна картичка от Магнум и Техмарт</title>
 <meta name="claude:search" content="Интерактивна 3D коледна картичка от Магнум-Д и Техмарт. Зимна вечер с елха, къщички, пълна луна и Дядо Коледа с шейна. Зрителят пали лампичките, върти елхата и докосва играчките, за да открие осем пожелания, а накрая има заря. Christmas greeting card, e-card, 3D tree with Santa sleigh.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -331,7 +330,7 @@ addEventListener('resize',size);size();
 let lit=0,want=0,spin=.25,vel=0,drag=null,moved=0,mx=0,my=0,found=0,fire=0,nextF=0,T0=0,sT=calm?4.6:.6,last=0,hover=null;
 const say=(m,s)=>{const w=$('wish');w.style.opacity=0;setTimeout(()=>{w.textContent=m;if(s){const k=document.createElement('small');k.textContent=s;w.append(k)}w.style.opacity=1},calm?0:220)};
 const light=()=>{want=want?0:1;$('lit').lastElementChild.textContent=want?'Загасете елхата':'Запалете елхата';$('lit').setAttribute('aria-pressed',!!want);say(want?'Докоснете играчка с пожелание.':'Елхата чака някой да я запали.',want?'Елхата се върти с плъзгане.':'');if(want)chime([0,4,7,12])};
-$('lit').onclick=light;
+let autoT=0,autoAt=-1e9;$('lit').onclick=()=>{clearTimeout(autoT);if(performance.now()-autoAt<2500)return;light()};
 const bp=new T.Vector3;
 const pick=(X,Y)=>{let best=null,bd=Math.max(26,H*.034);for(const b of balls){b.children[0].getWorldPosition(bp);const front=bp.z>-.15;bp.project(cam);const d=Math.hypot((bp.x+1)/2*W-X,(1-bp.y)/2*H-Y);if(front&&d<bd){bd=d;best=b}}return best};
 const ray=new T.Raycaster,m2=new T.Vector2;
@@ -378,7 +377,7 @@ let slow=0,seen=0;
 const frame=n=>{requestAnimationFrame(frame);if(window.cardStop||document.hidden)return;const raw=(n-last)/1000||0,dt=Math.min(.05,raw);last=n;step(dt);draw();
 if(raw<.5&&++seen>40){slow=slow*.95+raw*.05;if(slow>.030&&PR>.8&&seen>110){PR=Math.max(.8,PR*.8);if(PR<1.05)bloom.enabled=PR>.85||!phone;slow=.02;seen=0;size()}}};
 requestAnimationFrame(frame);
-setTimeout(()=>{if(!want&&!found)light()},7000);
+autoT=setTimeout(()=>{if(!want&&!found){autoAt=performance.now();light()}},7000);
 window.card={step,draw,light,tap,pick,balls,cam,setS:v=>sT=v};
 </script>
 </body>
